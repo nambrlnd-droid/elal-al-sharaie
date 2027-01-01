@@ -5,9 +5,9 @@
     "edition": "منشورات المكتبة الحيدرية، نجف، ۱۳۸۵ق ـ ۱۹۶۶م",
     "status": "partial-transcription",
     "source": "https://alhawzaonline.com/almaktaba-almakroaa/book/140-hadith/0020-ill%20shrae3/01/01.pdf",
-    "note": "ترتیب و شماره مسلسل از ابتدای متن همین نسخه محاسبه شده است؛ داده‌های واردشده هنوز تمام کتاب را پوشش نمی‌دهند. Chapters 7-9 transcribed from the OpenITI text reproduced by Babel Madina; collation against scan remains pending. Chapters 10-12 transcribed from OpenITI/Babel Madina chapter pages; author commentary in chapter 10 is not counted as a separate hadith. Chapters 13-17 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapter 18 is a single long textual report/disputation as indexed by the source. Chapters 22-26 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 27-37, 39-40, and 42 transcribed from OpenITI/Babel Madina chapter pages; chapters 38 and 41 were not added in this batch because the displayed text required further continuation checks. Collation against the print scan remains pending. Chapters 38, 41, and 43-53 have now been added from the OpenITI/Babel Madina chapter pages; collation against the printed scan remains pending. Chapters 54–100 of volume one have been batch-transcribed from the complete OpenITI text. Original local item labels are retained; printed-edition collation remains pending. Chapters 101–150 of volume one have been batch-transcribed from the complete OpenITI text. Chapter 137 has no separately identified heading in this source segment and is not included in this batch.",
+    "note": "ترتیب و شماره مسلسل از ابتدای متن همین نسخه محاسبه شده است؛ داده‌های واردشده هنوز تمام کتاب را پوشش نمی‌دهند. Chapters 7-9 transcribed from the OpenITI text reproduced by Babel Madina; collation against scan remains pending. Chapters 10-12 transcribed from OpenITI/Babel Madina chapter pages; author commentary in chapter 10 is not counted as a separate hadith. Chapters 13-17 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapter 18 is a single long textual report/disputation as indexed by the source. Chapters 22-26 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 27-37, 39-40, and 42 transcribed from OpenITI/Babel Madina chapter pages; chapters 38 and 41 were not added in this batch because the displayed text required further continuation checks. Collation against the print scan remains pending. Chapters 38, 41, and 43-53 have now been added from the OpenITI/Babel Madina chapter pages; collation against the printed scan remains pending. Chapters 54–100 of volume one have been batch-transcribed from the complete OpenITI text. Original local item labels are retained; printed-edition collation remains pending. Chapters 101–150 of volume one have been batch-transcribed from the complete OpenITI text. Chapter 137 has no separately identified heading in this source segment and is not included in this batch. Chapters 151–200 of volume one have been batch-transcribed from OpenITI where numbered text entries are present. Chapters 160, 175, 176, and 178 contain no separately recognized numbered entry in this source structure; chapter headings 193 and 196 were not found in the extracted structure and remain pending verification.",
     "additionalSource": "https://babelmadina.com/livre/ilal",
-    "additionalSourceNote": "Chapters 7-8 transcribed from OpenITI text reproduced by Babel Madina; the page attributes the text to the 1385-1966 edition and states CC BY-NC-SA 4.0. Requires collation against the print scan before marking fully verified. Chapters 13-17 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 22-26 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. This batch adds chapters 27-37, 39-40, and 42 from OpenITI/Babel Madina. Chapters 38 and 41 were held back pending full-text review; printed-scan collation remains pending. This batch adds chapters 38, 41, and 43-53 from OpenITI/Babel Madina. Printed-scan collation remains pending. Batch import of volume-one chapters 54–100 (107 entries) from the OpenITI completed text. The local item numbers follow source markers, including gaps where present; printed-scan collation remains pending. Batch import of volume-one chapters 101–150 adds 133 entries from OpenITI. Chapter 137 was not separately identifiable in the source structure and remains pending verification; printed-scan collation remains pending."
+    "additionalSourceNote": "Chapters 7-8 transcribed from OpenITI text reproduced by Babel Madina; the page attributes the text to the 1385-1966 edition and states CC BY-NC-SA 4.0. Requires collation against the print scan before marking fully verified. Chapters 13-17 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 22-26 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. This batch adds chapters 27-37, 39-40, and 42 from OpenITI/Babel Madina. Chapters 38 and 41 were held back pending full-text review; printed-scan collation remains pending. This batch adds chapters 38, 41, and 43-53 from OpenITI/Babel Madina. Printed-scan collation remains pending. Batch import of volume-one chapters 54–100 (107 entries) from the OpenITI completed text. The local item numbers follow source markers, including gaps where present; printed-scan collation remains pending. Batch import of volume-one chapters 101–150 adds 133 entries from OpenITI. Chapter 137 was not separately identifiable in the source structure and remains pending verification; printed-scan collation remains pending. Batch import of volume-one chapters 151–200 adds 131 entries. Four chapter headings in this range had no separately recognized numbered entry, and two chapter headings were not present in the parsed structure; these have not been fabricated."
   },
   "chapters": [
     {
@@ -754,6 +754,226 @@
       "id": "v1-c150",
       "number": 150,
       "title": "العلة ms194 التي من أجلها رد النبي صلى الله عليه وآله من كان دفع؛ إليه سورة (براءة) وبعث عليا (عليه السلام) مكانه"
+    },
+    {
+      "id": "v1-c151",
+      "number": 151,
+      "title": "العلة التي من أجلها أمر خالد بن الوليد بقتل أمير المؤمنين \" ع \""
+    },
+    {
+      "id": "v1-c152",
+      "number": 152,
+      "title": "علة إثبات الأئمة صلوات الله عليهم"
+    },
+    {
+      "id": "v1-c153",
+      "number": 153,
+      "title": "العلة التي من أجلها لا تخلو الأرض من حجة؛ الله عز وجل على خلقه"
+    },
+    {
+      "id": "v1-c154",
+      "number": 154,
+      "title": "العلة التي من أجلها سد رسول الله صلى الله عليه وآله الأبواب كلها؛ إلى المسجد، وترك باب علي عليه السلام"
+    },
+    {
+      "id": "v1-c155",
+      "number": 155,
+      "title": "العلة التي من أجلها يجب أن يكون الامام معروف؛ القبيلة، معروف الجنس، معروف النسب، معروف البيت؛ والعلة التي من أجلها يجب أن يكون الامام أعلم الخلق وأسخى الخلق؛ وأشجع الخلق وأعف الخلق معصوما من الذنوب"
+    },
+    {
+      "id": "v1-c156",
+      "number": 156,
+      "title": "العلة التي من أجلها صارت الإمامة في ولد الحسين؛ دون ms211 الحسن صلوات الله عليهما"
+    },
+    {
+      "id": "v1-c157",
+      "number": 157,
+      "title": "العلة التي من أجلها لا يسع الأمة إلا معرفة الامام؛ بعد النبي صلى الله عليه وآله ويسعهم أن لا يعرفوا الأئمة الذين كانوا قبله"
+    },
+    {
+      "id": "v1-c158",
+      "number": 158,
+      "title": "العلة التي من أجلها سار أمير المؤمنين \" ع \" بالمن؛ والكف ويسير القائم بالبسط والسبي"
+    },
+    {
+      "id": "v1-c159",
+      "number": 159,
+      "title": "العلة التي من أجلها صالح الحسن بن علي صلوات الله عليه؛ معاوية بن أبي سفيان وداهنه ولم يجاهده"
+    },
+    {
+      "id": "v1-c161",
+      "number": 161,
+      "title": "العلة التي من أجلها لم يدفن الحسن بن علي بن؛ أبى طالب \" ع \" مع رسول الله (صلى الله عليه وآله"
+    },
+    {
+      "id": "v1-c162",
+      "number": 162,
+      "title": "العلة التي من أجلها صار يوم عاشوراء أعظم الأيام مصيبة"
+    },
+    {
+      "id": "v1-c163",
+      "number": 163,
+      "title": "علة إقدام أصحاب الحسين \" ع \" على القتل"
+    },
+    {
+      "id": "v1-c164",
+      "number": 164,
+      "title": "العلة التي من أجلها يقتل القائم \" ع \" ذراري قتلة؛ الحسين عليه السلام بفعال آبائها"
+    },
+    {
+      "id": "v1-c165",
+      "number": 165,
+      "title": "العلة التي من أجلها سمى علي بن الحسين زين العابدين"
+    },
+    {
+      "id": "v1-c166",
+      "number": 166,
+      "title": "العلة التي من أجلها سمى علي بن الحسين \" ع \" السجاد"
+    },
+    {
+      "id": "v1-c167",
+      "number": 167,
+      "title": "العلة التي من أجلها سمى علي بن الحسين \" ع \" ذا الثفنات"
+    },
+    {
+      "id": "v1-c168",
+      "number": 168,
+      "title": "العلة التي من أجلها سمى أبو جعفر محمد بن علي \" ع \" الباقر"
+    },
+    {
+      "id": "v1-c169",
+      "number": 169,
+      "title": "العلة التي من أجلها سمى أبو عبد الله جعفر بن محمد؛ عليهما السلام: الصادق"
+    },
+    {
+      "id": "v1-c170",
+      "number": 170,
+      "title": "العلة التي من أجلها سمى موسى \" ع \" الكاظم"
+    },
+    {
+      "id": "v1-c171",
+      "number": 171,
+      "title": "العلة التي من أجلها قيل بالوقف على موسى بن جعفر \" ع \""
+    },
+    {
+      "id": "v1-c172",
+      "number": 172,
+      "title": "العلة التي من أجلها سمى علي بن موسى الرضا \" ع \""
+    },
+    {
+      "id": "v1-c173",
+      "number": 173,
+      "title": "العلة التي من أجلها قبل الرضا \" ع \" من المأمون ولاية عهده"
+    },
+    {
+      "id": "v1-c174",
+      "number": 174,
+      "title": "علة قتل المأمون للرضا \" ع \" بالسم"
+    },
+    {
+      "id": "v1-c177",
+      "number": 177,
+      "title": "العلة التي من أجلها لم يجعل الله تعالى الأنبياء؛ والأئمة عليهم السلام في جمع أحوالهم غالبين"
+    },
+    {
+      "id": "v1-c179",
+      "number": 179,
+      "title": "علة الغيبة"
+    },
+    {
+      "id": "v1-c180",
+      "number": 180,
+      "title": "علة دفاع الله عز وجل عن أهل المعاصي"
+    },
+    {
+      "id": "v1-c181",
+      "number": 181,
+      "title": "علة كون الشتاء والصيف"
+    },
+    {
+      "id": "v1-c182",
+      "number": 182,
+      "title": "علل الشرايع وأصول الاسلام"
+    },
+    {
+      "id": "v1-c183",
+      "number": 183,
+      "title": "علة الغائط ونتنه"
+    },
+    {
+      "id": "v1-c184",
+      "number": 184,
+      "title": "علة نظر الانسان إلى سفله وقت التغوط"
+    },
+    {
+      "id": "v1-c185",
+      "number": 185,
+      "title": "العلة التي من أجلها نهى عن التغوط تحت الأشجار المثمرة؛ والعلة التي من أجلها يكون للأشجار عليها الثمار أنسا؛ والعلة التي من أجلها سميت: سدرة المنتهى"
+    },
+    {
+      "id": "v1-c186",
+      "number": 186,
+      "title": "علة التوقي عن البول"
+    },
+    {
+      "id": "v1-c187",
+      "number": 187,
+      "title": "العلة التي من أجلها يكره طول الجلوس على الخلاء"
+    },
+    {
+      "id": "v1-c188",
+      "number": 188,
+      "title": "العلة التي من أجلها يكره صب الماء على المتوضى"
+    },
+    {
+      "id": "v1-c189",
+      "number": 189,
+      "title": "العلة التي من أجلها جعل الوضوء"
+    },
+    {
+      "id": "v1-c190",
+      "number": 190,
+      "title": "العلة التي من أجلها صار المسح ببعض الرأس وبعض الرجلين"
+    },
+    {
+      "id": "v1-c191",
+      "number": 191,
+      "title": "العلة التي من أجلها توضأ الجوارح الأربع دون غيرها"
+    },
+    {
+      "id": "v1-c192",
+      "number": 192,
+      "title": "العلة التي من أجلها يستحب فتح العيون عند الوضوء"
+    },
+    {
+      "id": "v1-c194",
+      "number": 194,
+      "title": "العلة التي من أجلها يكره استعمال الماء الذي تسخنه الشمس"
+    },
+    {
+      "id": "v1-c195",
+      "number": 195,
+      "title": "العلة التي من أجلها وجب الغسل من الجنابة؛ ولم يجب من البول والغائط"
+    },
+    {
+      "id": "v1-c197",
+      "number": 197,
+      "title": "العلة التي من أجلها يجب الوضوء مما يخرج ولا يجب مما يدخل"
+    },
+    {
+      "id": "v1-c198",
+      "number": 198,
+      "title": "علة الوضوء قبل الطعام وبعده"
+    },
+    {
+      "id": "v1-c199",
+      "number": 199,
+      "title": "العلة التي من أجلها يغسل بالاشنال من الغمر؛ خارج الفم دون داخله"
+    },
+    {
+      "id": "v1-c200",
+      "number": 200,
+      "title": "علة النهى عن البول في الماء النقيع"
     }
   ],
   "hadiths": [
@@ -3388,6 +3608,1054 @@
       "globalNumber": 329,
       "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
       "arabic": "حدثنا أحمد بن محمد بن إسحاق الدينوري قال: أخبرنا أبو القاسم عبد الله بن محمد بن عبد العزيز قال: حدثنا أحمد بن منصور قال حدثنا أبو سلمة قال: حدثنا حماد بن سلمة، عن سماك بن حرب عن أنس بن مالك: ان النبي صلى الله عليه وآله بعث ببراءة إلى أهل مكة مع أبي بكر فبعث عليا \" ع \" وقال لا يبلغها إلا رجل من أهل بيتي. وقد رويت في هذا المعنى أخبارا كثيرة أوردت منها في هذا الباب ما يستغني به عما لم أورده."
+    },
+    {
+      "id": "v1-c151-h1",
+      "chapterId": "v1-c151",
+      "number": 1,
+      "globalNumber": 330,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا علي بن إبراهيم، عن أبيه، عن ابن أبي عمير عمن ذكره عن أبي عبد الله \" ع \" قال: لما منع أبو بكر فاطمة عليها السلام فدكا وأخرج وكيلها جاء أمير المؤمنين \" ع \" إلى المسجد وأبو بكر جالس وحوله المهاجرون والأنصار فقال يا أبا بكر لم منعت فاطمة عليها السلام ما جعله رسول الله صلى الله عليه وآله لها ووكيلها فيه منذ سنين؟ فقال أبو بكر: هذا فئ للمسلمين فإن أتت بشهود عدول وإلا فلا حق لها فيه قال يا أبا بكر تحكم فينا بخلاف ما تحكم في المسلمين؟ قال، لا قال أخبرني لو كان في يد المسلمين شئ فادعيت انا فيه ممن كنت تسأل البينة؟ قال إياك كنت أسأل قال فإذا كان في يدي شئ فادعى فيه المسلمون تسألني فيه البينة؟ قال فسكت أبو بكر، فقال عمر هذا فئ للمسلمين ولسنا من خصومتك في شئ، فقال أمير المؤمنين \" ع \" لأبي بكر يا أبا بكر تقر بالقرآن؟ قال بلى، قال فأخبرني عن قول الله عز وجل: (إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهيرا) أفينا أو في غيرنا نزلت؟ قال فيكم، قال فأخبرني لو أن شاهدين من المسلمين شهدا على فاطمة عليها السلام بفاحشة ما كنت صانعا؟ قال كنت أقيم عليها الحد كما أقيم على نساء المسلمين، قال كنت اذن عند الله من الكافرين قال ولم؟ قال لأنك كنت ترد شهادة الله وتقبل شهادة غيره لان الله عز وجل قد شهد لها بالطهارة فإذا رددت شهادة الله وقبلت شهادة غيره كنت عند الله من الكافرين، قال فبكى الناس وتفرقوا ودمدموا، فلما رجع أبو بكر إلى منزله بعث إلى عمر فقال ويحك يا بن الخطاب اما رأيت عليا وما فعل بنا والله لئن قعد مقعدا آخر ليفسدن هذا الامر علينا ولا نتهنأ بشئ ما دام حيا قال عمر: ماله إلا خالد بن الوليد فبعثوا إليه فقال له أبو بكر نريد أن نحملك على أمر عظيم قال احملني على ما شئت ولو على قتل علي، قال فهو قتل علي، قال فصر بجنبه فإذا أنا سلمت فاضرب عنقه فبعثت أسماء بنت عميس وهي أم محمد بن أبي بكر خادمتها فقالت اذهبي إلى فاطمة فاقرئيها السلام فإذا دخلت من الباب فقولي (ان الملا يأتمرون بك ليقتلوك فأخرج إني لك من الناصحين) فإن فهمتها وإلا فأعيديها مرة أخرى فجاءت فدخلت وقالت ان مولاتي تقول: يا بنت رسول الله كيف أنتم، ثم قرأت هذه الآية (ان الملا يأتمرون بك ليقتلوك) الآية فلما أرادت ان تخرج قرأتها فقال لها أمير المؤمنين اقرأي مولاتك منى السلام وقولي لها ان الله عز وجل يحول بينهم وبين ما يريدون إن شاء الله، فوقف خالد بن الوليد بجنبه فلما أراد ان يسلم لم يسلم وقال يا خالد لا تفعل ما أمرتك السلام عليكم ورحمة الله وبركاته فقال أمير المؤمنين \" ع \" ما هذا الامر الذي أمرك به ثم نهاك قبل ان يسلم: قال أمرني بضرب عنقك وإنما امرني بعد التسليم، فقال أو كنت فاعلا؟ فقال إي والله لو لم ينهنى لفعلت، قال: فقام أمير المؤمنين \" ع \" فاخذ بمجامع ثوب خالد ثم ضرب به الحائط وقال لعمر: يا بن صهاك والله لولا عهد من رسول الله وكتاب من الله سبق لعلمت أينا أضعف جندا وأقل عددا."
+    },
+    {
+      "id": "v1-c152-h1",
+      "chapterId": "v1-c152",
+      "number": 1,
+      "globalNumber": 331,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن يعقوب بن يزيد عن صفوان بن يحيى، عن منصور بن حازم قال: قلت لأبي عبد الله \" ع \" انى ناظرت قوما فقلت ألستم تعلمون ان رسول الله صلى الله عليه وآله هو الحجة من الله على الخلق فحين ذهب رسول الله من كان الحجة من بعده فقالوا القرآن فنظرت في القرآن فإذا هو يخاصم فيه المرجئ، والحروري والزنديق الذي لا يؤمن حتى يغلب الرجل خصمه فعرفت ان القرآن لا يكون حجة إلا بقيم فما قال فيه من شئ كان حقا قلت لهم فمن قيم القرآن؟ قالوا قد كان عبد الله بن مسعود وفلان يعلم وفلان، قلت كله؟ قالوا لا فلم أجد أحدا يقال له انه يعرف ذلك كله إلا علي بن أبي طالب \" ع \" وإذا كان الشئ بين القوم، قال هذا لا أدري وقال هذا لا أدرى وقال هذا لا أدرى وقال هذا أنا أدرى، فاشهد ان علي بن أبي طالب كان قيم القرآن وكانت طاعته مفروضة وكان حجة بعد رسول الله صلى الله عليه وآله على الناس كلهم وانه ما قال في القرآن فهو حق، فقال رحمك الله، فقبلت رأسه، وقلت: ان علي بن أبي طالب لم يذهب حتى ترك حجة من بعده كما ترك رسول الله صلى الله عليه وآله حجة من بعده، وان الحجة من بعد علي \" ع \" الحسن بن علي \" ع \" واشهد على الحسن بن علي \" ع \" انه كان الحجة وان طاعته مفترضة فقال رحمك الله فقبلت رأسه وقلت: اشهد على الحسن بن علي انه لم يذهب حتى ترك حجة من بعده كما ترك رسول الله صلى الله عليه وآله وأبوه صلى الله عليهما وان الحجة من بعد الحسن الحسين بن علي عليهما السلام وكانت طاعته مفترضة فقال رحمك الله فقبلت رأسه وقلت واشهد على الحسين ابن علي \" ع \" انه لم يذهب حتى ترك حجة من بعده وكان الحجة من بعده علي ابن الحسين \" ع \" وكانت طاعته مفترضة، فقال رحمك الله فقبلت رأسه وقلت أشهد على علي بن الحسين انه لم يذهب حتى ترك حجة من بعده وان الحجة من بعده محمد بن علي أبو جعفر وكانت طاعته مفترضة فقال رحمك الله قلت أصلحك الله أعطني رأسك فقبلت رأسه فضحك فقلت أصلحك الله قد علمت أن أباك لم يذهب حتى ترك حجة من بعده كما ترك أبوه فاشهد بالله إنك أنت الحجة من بعده وان طاعتك مفترضة، فقال: كف رحمك الله، قلت: أعطني رأسك اقبله فضحك، قال: سلني عما شئت فلا أنكرك بعد اليوم ابدا."
+    },
+    {
+      "id": "v1-c152-h2",
+      "chapterId": "v1-c152",
+      "number": 2,
+      "globalNumber": 332,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا إبراهيم بن هاشم قال: حدثنا إسماعيل بن مرار قال: حدثني يونس بن عبد الرحمان، عن يونس بن يعقوب قال: كان عند أبي عبد الله \" ع \" جماعة من أصحابه فيهم: حمران بن أعين، ومؤمن الطاق، وهشام بن سالم، والطيار، وجماعة من أصحابه فيهم: هشام بن الحكم وهو شاب، فقال أبو عبد الله يا هشام قال: لبيك يا بن رسول الله، قال: ألا تخبرني كيف صنعت بعمرو بن عبيد وكيف سألته؟ قال هشام: جعلت فداك يا بن رسول الله انى أجلك واستحييك ولا يعمل لساني بين يديك فقال أبو عبد الله \" ع \" إذا أمرتكم بشئ فافعلوه. قال هشام: بلغني ما كان فيه عمرو بن عبيد وجلوسه في مسجد البصرة وعظم ذلك علي فخرجت إليه ودخلت البصرة يوم الجمعة فأتيت مسجد البصرة فإذا أنا بحلقة كبيرة وإذا انا بعمرو بن عبيد وعليه شملة سوداء متزر بها من صوف وشملة مرتد بها والناس يسألونه فاستفرجت الناس فأفرجوا لي ثم قعدت في آخر القوم على ركبتي ثم قلت: أيها العالم أنا رجل غريب تأذن لي فأسألك عن مسأله؟ فقال نعم، قلت له: أولك عين يا بنى أي شئ هذا من السؤال وشئ تراه كيف تسأل عنه فقلت هكذا مسألتي فقال يا بنى سل وإن كانت مسألتك حمقاء قلت أجبني فيها قال: فقال لي سل قال: قلت ألك عين قال نعم قال قلت فما ترى بها قال أرى بها الألوان والاشخاص قال: قلت فلك أنف قال نعم قلت فما تصنع به قال أشم به الرائحة قال: قلت ألك فم قال نعم قال: قلت فما تصنع به قال أعرف به المطاعم على اختلافها قال: قلت ألك لسان قال نعم قلت فما تصنع به قال أتكلم به قال: قلت ألك اذن قال نعم قال: قلت فما تصنع بها قال اسمع بها الأصوات قال قلت ألك يدان قال نعم قال: قلت فما تصنع بهما قال أبطش بهما واعرف بهما اللين من الخشن قال: قلت ألك رجلان قال نعم قال: قلت فما تصنع بهما قال انتقل بهما من مكان إلى مكان قال: قلت ألك قلب قال نعم قال: قلت فما تصنع به قال أميز به كلما ورد على هذه الجوارح قال: قلت أفليس في هذه الجوارح غنى عن القلب قال لا، قلت: وكيف ذلك وهي صحيحة سليمة قال يا بنى إن الجوارح إذا شكت في شئ شمته أو رأته أو ذاقته أو سمعته ردته إلى القلب فيستيقن اليقين ويبطل الشك قال: قلت فإنما أقام الله القلب لشك الجوارح قال نعم قال: قلت فلا بد من القلب وإلا لم تستيقن الجوارح قال نعم قال قلت له يا أبا مروان ان الله لم يترك جوارحك حتى جعل لها إماما يصحح لها الصحيح وتتيقن به ما شككت فيه ويترك هذا الخلق كلهم في حيرتهم وشكهم واختلافهم لا يقيم لهم إماما يردون إليه شكهم وحيرتهم ويقيم لك إماما لجوارحك ترد إليه حيرتك وشكك قال فسكت، ولم يقل لي شيئا قال ثم التفت إلي فقال: أنت هشام فقلت لا فقال لي بالله ألست هو فقلت لا فقال أمن جلسائه قلت لا، قال فمن أين أنت؟ قلت من أهل الكوفة قال: فإذا أنت هو قال ثم ضمني إليه واقعدني في مجلسه وزال عن مجلسه وما نطق حتى قمت: فضحك أبو عبد الله \" ع \" ثم قال يا هشام من علمك هذا؟ قال: فقلت يا بن رسول الله جرى على لساني، قال يا هشام هذا والله مكتوب في صحف إبراهيم وموسى."
+    },
+    {
+      "id": "v1-c153-h1",
+      "chapterId": "v1-c153",
+      "number": 1,
+      "globalNumber": 333,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أحمد بن محمد بن عيسى عن محمد بن سنان، عن نعمان الرازي قال: كنت جالسا انا وبشير الدهان عند أبي عبد الله \" ع \" فقال: لما انقضت نبوة آدم وانقطع اكله أوحى الله عز وجل إليه ان يا آدم قد انقضت نبوتك وانقطع اكلك فانظر إلى ما عندك من العلم والايمان وميراث النبوة وأثرة العلم والاسم الأعظم فاجعله في العقب من ذريتك عند هبة الله فانى لم ادع الأرض بغير عالم يعرف به طاعتي وديني ويكون نجاة لمن أطاعه، 2 - أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن محمد بن عيسى بن عبيد عن الحسن بن محبوب، عن هشام بن سالم عن أبي إسحاق الهمداني قال: حدثني الثقة من أصحابنا انه سمع أمير المؤمنين \" ع \" يقول: اللهم لا تخل الأرض من حجة لك على خلقك ظاهر أو خاف مغمور لئلا تبطل حججك وبيناتك."
+    },
+    {
+      "id": "v1-c153-h2",
+      "chapterId": "v1-c153",
+      "number": 3,
+      "globalNumber": 334,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا محمد بن يحيى، عن محمد بن الحسن بن أبي الخطاب عن الحسن بن محبوب، عن يعقوب السراج قال: قلت لأبي عبد الله \" ع \" تبقى الأرض بلا عالم حي ظاهر يفزع إليه الناس في حلالهم وحرامهم؟ فقال لي إذا لا يعبد الله يا أبا يوسف."
+    },
+    {
+      "id": "v1-c153-h3",
+      "chapterId": "v1-c153",
+      "number": 4,
+      "globalNumber": 335,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن محمد بن عيسى بن عبيد عن محمد بن سنان وصفوان بن يحيى وعبد الله بن المغيرة وعلي بن النعمان كلهم عن عبد الله بن مسكان، عن أبي بصير، عن أبي عبد الله \" ع \" قال: إن الله لا يدع الأرض إلا وفيها عالم يعلم الزيادة والنقصان فإذا زاد المؤمنون شيئا ردهم وإذا نقصوا أكمله لهم فقال: خذوه كاملا ولولا ذلك لالتبس على المؤمنين أمرهم، ولم يفرق بين الحق والباطل."
+    },
+    {
+      "id": "v1-c153-h4",
+      "chapterId": "v1-c153",
+      "number": 5,
+      "globalNumber": 336,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن قال: حدثنا محمد بن الحسن الصفار، عن محمد بن عيسى، عن محمد بن الفضل، عن أبي حمزة قال قلت لأبي عبد الله \" ع \" تبقى الأرض بغير إمام؟ قال لو بقيت الأرض بغير إمام لساخت."
+    },
+    {
+      "id": "v1-c153-h5",
+      "chapterId": "v1-c153",
+      "number": 6,
+      "globalNumber": 337,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا الحسين بن أحمد رحمه الله قال: حدثنا أحمد بن إدريس، عن عبد الله بن محمد، عن ابن الخشاب، عن جعفر بن محمد، عن كرام قال: قال أبو عبد الله \" ع \" لو كان الناس رجلين لكان أحدهما الامام، وقال: ان آخر من يموت الامام لئلا يحتج أحدهم على الله عز وجل تركه بغير حجة لله عليه."
+    },
+    {
+      "id": "v1-c153-h6",
+      "chapterId": "v1-c153",
+      "number": 7,
+      "globalNumber": 338,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن الحسن بن موسى الخشاب عن عبد الرحمان بن أبي نجران، عن عبد الكريم وغيره عن أبي عبد الله \" ع \" ان جبرئيل نزل على محمد صلى الله عليه وآله يخبر عن ربه عز وجل فقال له يا محمد لم اترك الأرض إلا وفيها عالم يعرف طاعتي وهداي، ويكون نجاة فيما بين قبض النبي إلى خروج النبي الآخر ولم أكن اترك إبليس يضل الناس وليس في الأرض حجة وداع إلي وهاد إلى سبيلي وعارف بأمري وانى قد قضيت لكل قوم هاديا أهدى به السعداء ويكون حجة على الأشقياء."
+    },
+    {
+      "id": "v1-c153-h7",
+      "chapterId": "v1-c153",
+      "number": 8,
+      "globalNumber": 339,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن محمد بن عيسى، عن سعد بن أبي خلف، عن الحسن بن زياد عن أبي عبد الله \" ع \": قال: الأرض لا تكون إلا وفيها عالم يصلحهم ولا يصلح الناس إلا ذلك."
+    },
+    {
+      "id": "v1-c153-h8",
+      "chapterId": "v1-c153",
+      "number": 9,
+      "globalNumber": 340,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسين رحمه الله قال: حدثنا محمد بن الحسن الصفار، محمد بن عيسى، عن صفوان بن يحيى، عن ابن مسكان، عن الحسن بن زياد، عن أبي عبد الله \" ع \" قال: لا يصلح الناس إلا بامام ولا تصلح الأرض إلا بذلك."
+    },
+    {
+      "id": "v1-c153-h9",
+      "chapterId": "v1-c153",
+      "number": 10,
+      "globalNumber": 341,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن محمد بن عيسى عن محمد بن سنان عن أبي عمارة بن الطيار قال: سمعت أبا عبد الله \" ع \" يقول: لو لم يبق في الأرض إلا رجلان لكان أحدهما الحجة."
+    },
+    {
+      "id": "v1-c153-h10",
+      "chapterId": "v1-c153",
+      "number": 11,
+      "globalNumber": 342,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن محمد بن عيسى رفعه إلى أبى حمزة، عن أبي جعفر \" ع \" قال: والله ما ترك الله الأرض منذ قبض الله آدم إلا وفيها إمام يهتدى به إلى الله وهو حجة الله على عباده، ولا تبقى الأرض بغير حجة لله على عباده."
+    },
+    {
+      "id": "v1-c153-h11",
+      "chapterId": "v1-c153",
+      "number": 12,
+      "globalNumber": 343,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا عبد الله بن جعفر الحميري، عن السندي بن محمد، عن العلا بن رزين، عن محمد بن مسلم عن أبي جعفر \" ع \" قال: لا تبقى الأرض بغير إمام ظاهر أو باطن."
+    },
+    {
+      "id": "v1-c153-h12",
+      "chapterId": "v1-c153",
+      "number": 13,
+      "globalNumber": 344,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا عبد الله بن جعفر الحميري، عن إبراهيم بن هاشم، عن محمد بن حفص عن ميثم بن أسلم عن ذريح المحاربي عن أبي عبد الله \" ع \" قال: سمعته يقول، والله ما ترك الله الأرض منذ قبض آدم إلا وفيها إمام يهتدى به إلى الله عز وجل وهو حجة الله عز وجل على العباد، من تركه هلك ومن لزمه نجا، حقا على الله عز وجل."
+    },
+    {
+      "id": "v1-c153-h13",
+      "chapterId": "v1-c153",
+      "number": 14,
+      "globalNumber": 345,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا محمد بن يحيى عن عبد الله بن محمد بن عيسى عن محمد بن إبراهيم عن زيد الشحام عن داود بن العلا عن أبي حمزة الثمالي قال: قال ما خلت الدنيا منذ خلق الله السماوات والأرض من امام عدل إلى أن تقوم الساعة حجة لله فيها على خلقه."
+    },
+    {
+      "id": "v1-c153-h14",
+      "chapterId": "v1-c153",
+      "number": 15,
+      "globalNumber": 346,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا محمد ابن الحسين بن أبي الخطاب والهيثم بن أبي مسروق النهدي، عن أبي داود سليمان ابن سفيان المسترق عن أحمد بن عمر الخلال عن أبي الحسن قال: قلت تبقى الأرض بغير إمام فانا نروي عن أبي عبد الله عليه السلام أنه قال: لا تبقي إلا أن يسخط الله على العباد، فقال لا، لا تبقى لو بقيت إذا لساخت."
+    },
+    {
+      "id": "v1-c153-h15",
+      "chapterId": "v1-c153",
+      "number": 16,
+      "globalNumber": 347,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رحمه الله قال: حدثنا سعد بن عبد الله عن محمد ابن الحسين بن أبي الخطاب ومحمد بن عيسى بن عبيد، عن محمد بن الفضيل الصيرفي عن أبي حمزة الثمالي قال: قلت لأبي عبد الله \" ع \" تبقى الأرض بغير إمام؟ قال لو بقيت بغير إمام لساخت."
+    },
+    {
+      "id": "v1-c153-h16",
+      "chapterId": "v1-c153",
+      "number": 17,
+      "globalNumber": 348,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن أحمد بن محمد بن عيسى وعلي بن إسماعيل بن عيسى عن العباس بن معروف، عن علي بن مهزيار عن محمد بن القاسم عن محمد بن الفضيل عن أبي الحسن الرضا \" ع \" قال: قلت له تكون الأرض ولا إمام فيها؟ فقال: لا، إذا لساخت بأهلها."
+    },
+    {
+      "id": "v1-c153-h17",
+      "chapterId": "v1-c153",
+      "number": 18,
+      "globalNumber": 349,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله بن محمد بن الحسين بن أبي الخطاب عن النضر بن سويد عن محمد بن الفضيل عن أبي حمزة الثمالي قال: قلت لأبي عبد الله \" ع \" تبقى الأرض بغير إمام؟ فقال: لا، لو بقيت الأرض بغير إمام لساخت 19 - أبى رحمه الله قال: حدثنا سعد بن عبد الله عن عباد بن سليمان عن سعد بن سعد الأشعري عن أحمد بن عمر عن أبي الحسن الرضا \" ع \" قال: قلت له هل تبقى الأرض بغير إمام؟ قال لا، قلت: فانا نروي عن أبي عبد الله \" ع \" أنه قال: لا تبقى الأرض بغير إمام إلا أن يسخط الله على العباد، فقال لا تبقى اذن لساخت."
+    },
+    {
+      "id": "v1-c153-h18",
+      "chapterId": "v1-c153",
+      "number": 20,
+      "globalNumber": 350,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا جعفر بن محمد بن مسرور قال: حدثنا الحسين بن عامر، عن المعلى بن محمد النصري عن الحسن بن علي الوشا قال: قلت لأبي الحسن الرضا \" ع \" هل تبقى الأرض بغير إمام؟ فقال لا فقلت إنا نروي انها لا تبقى إلا أن يسخط الله على العباد، فقال لا تبقى اذن لساخت."
+    },
+    {
+      "id": "v1-c153-h19",
+      "chapterId": "v1-c153",
+      "number": 21,
+      "globalNumber": 351,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن الحسن بن علي الدينوري ومحمد بن أحمد بن أبي قتادة، عن أحمد بن هلال، عن سعيد بن سليمان ابن جعفر الجعفري قال: سألت الرضا \" ع \" فقلت تخلو الأرض من حجة فقال: لو خلت الأرض طرفة من حجة لساخت بأهلها."
+    },
+    {
+      "id": "v1-c153-h20",
+      "chapterId": "v1-c153",
+      "number": 22,
+      "globalNumber": 352,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أحمد بن محمد بن عيسى ومحمد بن الحسين بن أبي الخطاب ومحمد بن عيسى بن عبيد عن محمد بن سنان وعلي بن النعمان عن عبد الله بن مسكان عن أبي بصير عن أبي عبد الله \" ع \" قال: إن الله عز وجل لم يدع الأرض إلا وفيها عالم يعلم الزيادة والنقصان في الأرض فإذا زاد المؤمنون شيئا ردهم وإذا نقصوا اكمله لهم فقال خذوه كاملا ولولا ذلك لالتبس على المؤمنين أمورهم ولم يفرقوا بين الحق والباطل."
+    },
+    {
+      "id": "v1-c153-h21",
+      "chapterId": "v1-c153",
+      "number": 23,
+      "globalNumber": 353,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن يعقوب بن يزيد عن محمد بن أبي عمير عن منصور بن يونس عن إسحاق بن عمار عن أبي عبد الله \" ع \" قال: سمعته يقول إن الأرض لا تخلو إلا وفيها عالم كلما زاد المؤمنون شيئا ردهم وان نقصوا شيئا تممه لهم."
+    },
+    {
+      "id": "v1-c153-h22",
+      "chapterId": "v1-c153",
+      "number": 24,
+      "globalNumber": 354,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن محمد رحمه الله، عن أبيه عن أحمد بن محمد بن عيسى ومحمد بن عبد الجبار عن عبد الله بن محمد الحجال عن ثعلبة بن ميمون عن إسحاق ابن عمار عن أبي عبد الله \" ع \" قال إن الأرض لا تخلو من أن يكون فيها من يعلم الزيادة والنقصان فإذا جاء المسلمون بزيادة طرحها وإذا جاؤوا بالنقصان اكمله لهم فلولا ذلك اختلط على المسلمين أمورهم."
+    },
+    {
+      "id": "v1-c153-h23",
+      "chapterId": "v1-c153",
+      "number": 25,
+      "globalNumber": 355,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن أحمد بن محمد ومحمد ابن عبد الجبار عن محمد بن خالد البرقي عن فضالة بن أيوب عن شعيب عن أبي حمزة قال: قال أبو عبد الله \" ع \" لن تبقى الأرض إلا وفيها من يعرف الحق فإذا زاد الناس فيه قال قد زادوا وإذا نقصوا منه قال قد نقصوا وإذا جاؤوا به صدقهم ولو لم يكن كذلك لم يعرف الحق من الباطل."
+    },
+    {
+      "id": "v1-c153-h24",
+      "chapterId": "v1-c153",
+      "number": 26,
+      "globalNumber": 356,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رحمه الله قال: حدثنا الحسين بن الحسن بن أبان عن الحسين بن معبد عن النضر بن سويد عن يحيى بن عمران الحلبي عن شعيب الحذاء عن أبي حمزة الثمالي عن أبي جعفر \" ع \" قال: إن الأرض لا تبقى إلا ومنافيها من يعرف الحق فإذا زاد الناس قال: قد زادوا، وإذا نقصوا منه قال: قد نقصوا، ولولا أن ذلك كذلك لم يعرف الحق من الباطل."
+    },
+    {
+      "id": "v1-c153-h25",
+      "chapterId": "v1-c153",
+      "number": 27,
+      "globalNumber": 357,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا علي بن إبراهيم عن أبيه عن يحيى بن أبي عمران الهمداني عن يونس عن إسحاق بن عمار عن محمد بن مسلم عن أبي مسلم عن أبي جعفر \" ع \" قال: إن الله لم يدع الأرض إلا وفيها عالم يعلم الزيادة والنقصان من دين الله تعالى فإذا زاد المؤمنون شيئا ردهم وإذا نقصوا اكمله ولولا ذلك لالتبس على المسلمين أمرهم."
+    },
+    {
+      "id": "v1-c153-h26",
+      "chapterId": "v1-c153",
+      "number": 28,
+      "globalNumber": 358,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رحمه الله قال: حدثنا الحسين بن الحسن بن أبان عن الحسين بن سعيد عن علي بن أسباط عن سليم مولى طربال عن إسحاق ابن عمار قال: سمعت أبا عبد الله \" ع \" يقول: إن الأرض لن تخلو إلا وفيها عالم كلما زاد المؤمنون شيئا ردهم وإذا انقصوا أكمله لهم فقال خذوه كاملا ولولا ذلك لألتبس على المؤمنين أمورهم ولم يفرقوا بين الحق والباطل."
+    },
+    {
+      "id": "v1-c153-h27",
+      "chapterId": "v1-c153",
+      "number": 29,
+      "globalNumber": 359,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن يعقوب بن يزيد ومحمد بن عيسى بن عبيد عن محمد بن أبي عمير، عن منصور بن يونس عن إسحاق ابن عمار عن أبي عبد الله \" ع \" قال سمعته يقول إن الأرض لا تخلو إلا وفيها عالم كلما زاد المؤمنون شيئا ردهم وان نقصوا شيئا تممه لهم."
+    },
+    {
+      "id": "v1-c153-h28",
+      "chapterId": "v1-c153",
+      "number": 30,
+      "globalNumber": 360,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أحمد بن محمد بن عيسى ومحمد بن عبد الجبار، عن عبد الله بن محمد الحجال عن ثعلبة بن ميمون عن إسحاق بن عمار قال: قال أبو عبد الله \" ع \" الأرض لا تخلو من أن يكون فيها من يعلم الزيادة والنقصان فإذا جاء المسلمون بزيادة طرحها وإذا جاؤوا بالنقصان اكمله لهم ولولا ذلك لأختلط على المسلمين أمورهم."
+    },
+    {
+      "id": "v1-c153-h29",
+      "chapterId": "v1-c153",
+      "number": 31,
+      "globalNumber": 361,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أحمد بن محمد بن عيسى ومحمد بن عبد الجبار، عن محمد بن خالد البرقي، عن فضالة بن أيوب، عن شعيب الحذاء، عن أبي حمزة الثمالي قال: قال أبو عبد الله \" ع \" لن تبقى الأرض إلا وفيها رجل منا يعرف الحق، فإذا زاد الناس فيه قال قد زادوا، وإذا نقصوا قال قد نقصوا، وإذا جاؤوا به صدقهم، ولو لم يكن كذلك لم يعرف الحق من الباطل."
+    },
+    {
+      "id": "v1-c153-h30",
+      "chapterId": "v1-c153",
+      "number": 32,
+      "globalNumber": 362,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا محمد بن عيسى ابن عبيد عن علي بن إسماعيل الميثمي، عن ثعلبة بن ميمون، عن عبد الأعلى مولى آل سام عن أبي جعفر \" ع \" قال: سمعته يقول، ما ترك الله الأرض بغير عالم ينقص ما زاد الناس، ويزيد ما نقصوا، ولولا ذلك لأختلط على الناس أمورهم."
+    },
+    {
+      "id": "v1-c154-h1",
+      "chapterId": "v1-c154",
+      "number": 1,
+      "globalNumber": 363,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن أحمد الشيباني رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي قال: حدثنا محمد بن إسماعيل البرمكي قال: حدثنا عبد الله بن أحمد عن سليمان بن حفص المروزي، عن عمرو بن ثابت، عن سعد بن طريف، عن سعيد بن جبير، عن ابن عباس قال: لما سد رسول الله صلى الله عليه وآله الأبواب الشارعة إلى المسجد إلا باب علي \" ع \" ضج أصحابه من ذلك فقالوا يا رسول الله لم سددت أبوابنا وتركت باب هذا الغلام؟ فقال إن الله تبارك وتعالى أمرني بسد أبوابكم وترك باب علي، فإنما انا متبع لما يوحى إلي من ربى."
+    },
+    {
+      "id": "v1-c154-h2",
+      "chapterId": "v1-c154",
+      "number": 2,
+      "globalNumber": 364,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر العلوي رحمه الله قال: حدثنا جعفر ابن محمد بن مسعود عن أبيه قال حدثنا نصر بن أحمد البغدادي قال: حدثنا عيسى ابن مهران قال: حدثنا محول قال: أخبرنا عبد الرحمان بن الأسود، عن محمد بن عبيد الله بن أبي رافع، عن أبيه وعمه، عن أبيهما، عن أبي رافع قال: إن رسول صلى الله عليه وآله خطب الناس فقال: يا أيها الناس، ان الله عز وجل أمر موسى وهارون ان يبنيا لقومها بمصر بيوتا وأمرهما ان لا يبيت في مسجد هما جنب ولا يقرب فيه النساء إلا هارون وذريته، وان عليا \" ع \" مني بمنزلة هارون من موسى فلا يحل لاحد ان يقرب النساء في مسجدي ولا يبيت فيه جنب إلا علي وذريته فمن ساءه ذلك فهاهنا، وضرب بيده نحو الشام."
+    },
+    {
+      "id": "v1-c154-h3",
+      "chapterId": "v1-c154",
+      "number": 3,
+      "globalNumber": 365,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر العلوي رحمه الله قال: حدثنا جعفر بن محمد بن مسعود، عن أبيه قال: حدثنا نصر بن أحمد البغدادي قال: حدثنا محمد بن عبيد بن عتبة قال: حدثنا إسماعيل بن أبان عن سالم بن أبي عمرة عن معروف بن خربوذ، عن أبي الطفيل، عن حذيفة بن أسيد الغفاري قال: إن النبي صلى الله عليه وآله قام خطيبا فقال: ان رجالا لا يجدون في أنفسهم ان أسكن عليا في المسجد وأخرجهم، والله ما أخرجتهم وأسكنته بل الله أخرجهم وأسكنه، ان الله عز وجل أوحى إلى موسى وأخيه ان تبوؤا لقومكما بمصر بيوتا واجعلوا بيوتكم قبلة وأقيموا الصلاة، ثم أمر موسى ان لا يسكن مسجده ولا ينكح فيه ولا يدخله جنب إلا هارون وذريته، وان عليا مني بمنزلة هارون من موسى وهو أخي دون أهلي ولا يحل لاحد أن ينكح فيه النساء، إلا علي وذريته فمن ساءه فهاهنا وأشار بيده نحو الشام."
+    },
+    {
+      "id": "v1-c155-h1",
+      "chapterId": "v1-c155",
+      "number": 1,
+      "globalNumber": 366,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن موسى بن المتوكل قال: حدثنا علي بن الحسين السعد آبادي عن أحمد بن أبي عبد الله البرقي عن أبيه عن الحسن بن علي بن أبي حمزة عن أبيه قال: سأل ضرار هشام بن الحكم عن الدليل على الامام بعد النبي صلى الله عليه وآله فقال هشام: الدلالة عليه ثمان دلالات، أربعة منها في نعت نسبه، وأربعة في نعت نفسه أما الأربعة التي في نعت نسبه فان يكون معروف القبيلة معروف الجنس معروف النسب معروف البيت وذلك أنه إذا لم يكن معروف القبيلة معروف الجنس معروف النسب معروف البيت جاز أن يكون في أطراف الأرض وفي كل جنس من الناس فلما لم يجز أن يكون إلا هكذا ولم نجد جنسا في العالم أشهر من جنس محمد صلى الله عليه وآله وهو جنس العرب الذي منه صاحب الملة والدعوة الذي ينادى باسمه في كل يوم وليلة خمس مرات على الصوامع والمساجد في جميع الأماكن أشهد أن لا إله إلا الله وأن محمدا رسول الله، ووصل دعوته إلى كل بر و فاجر من عالم وجاهل معروف غير منكر في كل يوم وليلة فلم يجز أن يكون الدليل في أشهر الأجناس، ولما لم يجز أن يكون إلا في هذا الجنس لشهرته فلم يجز إلا أن يكون في هذه القبيلة التي منها صاحب الملة دون سائر القبائل من العرب، ولما لم يجز إلا أن يكون في هذا البيت الذي هو بيت النبي لقرب نسبه من النبي صلى الله عليه وآله إشارة إليه دون غيره من أهل بيته، ثم إن يكون إشارة إليه اشتركت أهل هذا البيت وادعيت فيه فإذا وقعت الدعوة فيه وقع الاختلاف والفساد بينهم ولا يجوز إلا أن يكون من النبي صلى الله عليه وآله إشارة إلى رجل من أهل بيته دون غيره لئلا يختلف فيه أهل البيت انه أفضلهم وأعلمهم واصلحهم لذلك الامر، وأما الأربعة التي في نعت نفسه فان يكون أعلم الخلق وأسخى الخلق وأشجع الخلق واعف الخلق واعصمهم من الذنوب صغيرها وكبيرها لم تصبه فترة ولا جاهلية ولا بد من أن يكون في كل زمان قايم بهذه الصفة إلى أن تقوم الساعة فقال عبد الله بن يزيد الأباضي وكان حاضرا من أين زعمت يا هشام انه لابد أن يكون اعلم الخلق؟ قال إن لم يكن عالما لم يؤمن ان ينقلب شرايعه واحكامه فيقطع من يجب عليه الحد ويحد من يجب عليه القطع وتصديق ذلك فوق الله عز وجل: (أفمن يهدي إلى الحق أحق ان يتبع أمن لا يهدى إلا أن يهدى فما لكم كيف تحكمون) قال فمن أين زعمت أنه لابد من أن يكون معصوما من جميع الذنوب؟ قال إن لم يكن معصوما لم يؤمن ان يدخل فيما دخل فيه غيره من الذنوب فيحتاج إلى من يقيم عليه الحد كما يقيمه على غيره، وإذا دخل في الذنوب لم يؤمن ان يكتم على جاره وحبيبه وقريبه وصديقه وتصديق ذلك قول الله عز وجل: (إني جاعلك للناس - إماما قال: ومن ذريتي - قال: لا ينال عهدي الظالمين) قال له فمن أين زعمت أنه لا بد أن يكون أشجع الخلق؟ قال لأنه قيمهم الذي يرجعون إليه في الحرب فان هرب فقد باء بغضب من الله ولا يجوز ان يبوء الامام بغضب من الله وذلك قوله عز وجل: (إذا لقيتم الذين كفروا زحفا فلا تولوهم الادبار ومن يولهم يومئذ دبره إلا متحرفا لقتال أو متحيزا إلى فئة فقد باء بغضب من الله ومأواه جهنم وبئس المصير) قال فمن أين زعمت أنه لابد أن يكون أسخى الخلق؟ قال: لأنه ان لم يكن سخيا لم يصلح للإمامة لحاجة الناس إلى نواله وفضله والقسمة بينهم بالسوية وليجعل الحق في موضعه لأنه إذا كان سخيا لم يتق نفسه إلى أخذ شئ من حقوق الناس والمسلمين ولا يفضل نصيبه في القسمة على أحد من رعيته وقد قلنا إنه معصوم فإذا لم يكن أشجع وأعلم الخلق وأسخى الخلق واعف الخلق لم يجز أن يكون إماما."
+    },
+    {
+      "id": "v1-c155-h2",
+      "chapterId": "v1-c155",
+      "number": 2,
+      "globalNumber": 367,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه قال: حدثني علي بن إبراهيم عن أبيه عن ابن أبي عمير قال: ما سمعت ولا استفدت من هشام بن الحكم في طول صحبتي له شيئا أحسن من هذا الكلام في صفة عصمة الامام فانى سألته يوما عن الامام أهو معصوم؟ فقال نعم، قلت له فما صفة العصمة فيه وبأي شئ تعرف؟ فقال إن جميع الذنوب لها أربعة أوجه ولا خامس لها: الحرص والحسد والغضب والشهوة فهذه منفية عنه لا يجوز أن يكون حريصا على هذه الدنيا وهي تحت خاتمه لأنه خازن المسلمين فعلى ماذا يحرص ولا يجوز أن يكون حسودا لان الإنسان إنما يحسد من فوقه وليس فوقه أحد فكيف يحسد من هو دونه ولا يجوز ان يغضب لشئ من أمور الدنيا إلا أن يكون غضبه لله عز وجل فان الله فرض عليه إقامة الحدود وان لا تأخذه في الله لومة لايم، ولا رأفة في دينه حتى يقيم حدود الله ولا يجوز له يتبع الشهوات ويؤثر الدنيا على الآخرة لان الله عز وجل قد حبب إليه الآخرة كما حبب إلينا الدنيا، فهو ينظر إلى الآخرة كما ننظر إلى الدنيا فهل رأيت أحدا ترك وجها حسنا لوجه قبيح وطعاما طيبا لطعام مر وثوبا لينا لثوب خشن ونعمة دائمة باقية لدنيا زائلة فانية؟"
+    },
+    {
+      "id": "v1-c156-h1",
+      "chapterId": "v1-c156",
+      "number": 1,
+      "globalNumber": 368,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا عبد الله بن جعفر الحميري عن علي بن إسماعيل عن سعدان عن بعض رجاله، عن أبي عبد الله \" ع \" قال: لما علقت فاطمة \" ع \" بالحسين صلوات الله عليه قال لها رسول الله يا فاطمة ان الله قد وهب لك غلاما اسمه الحسين تقتله أمتي قالت فلا حاجة لي فيه قال إن الله عز وجل قد وعدني فيه ان يجعل الأئمة من ولده، قالت: قد رضيت يا رسول الله."
+    },
+    {
+      "id": "v1-c156-h2",
+      "chapterId": "v1-c156",
+      "number": 2,
+      "globalNumber": 369,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن الحسن بن موسى الخشاب عن علي بن حسان الواسطي، عن عمه عبد الرحمان بن كثير قال: قلت لأبي عبد الله \" ع \" ماعنى الله عز وجل بقوله (إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهيرا) قال: نزلت في النبي وأمير المؤمنين والحسن والحسين وفاطمة عليهم السلام فلما قبض الله عز وجل نبيه كان أمير المؤمنين ثم الحسن ثم الحسين عليهم السلام ثم وقع تأويل هذه الآية (وأولوا الأرحام بعضهم أولى ببعض في كتاب الله) وكان علي بن الحسين عليهما السلام إماما ثم جرت في الأئمة من ولده الأوصياء عليهم السلام فطاعتهم طاعة الله ومعصيتهم معصية الله عز وجل."
+    },
+    {
+      "id": "v1-c156-h3",
+      "chapterId": "v1-c156",
+      "number": 3,
+      "globalNumber": 370,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن الحسن رحمه الله قال: حدثنا أحمد بن يحيى قال: حدثنا بكر بن عبد الله بن حبيب قال: حدثنا تميم بن بهلول قال: حدثنا علي بن حسان الواسطي عن عبد الرحمان بن كثير الهاشمي قال: قلت لأبي عبد الله \" ع \" جعلت فداك من أين جاء لولد الحسين الفضل على ولد الحسن وهما يجريان في شرع واحد فقال لا أريكم تأخذون به، ان جبرئيل \" ع \" نزل على محمد صلى الله عليه وآله وما ولد الحسين بعد فقال له يولد لك غلام تقتله أمتك من بعدك فقال يا جبرئيل لا حاجة لي فيه فخاطبه ثلاثا ثم دعا عليا فقال له ان جبرئيل \" ع \" يخبرني عن الله عز وجل انه يولد لك غلام تقتله أمتك من بعدك فقال لا حاجة لي فيه يا رسول الله فخاطب عليا \" ع \" ثلاثا ثم قال إنه يكون فيه وفي ولده الإمامة والوراثة والخزانة، فأرسل إلى فاطمة عليها السلام ان الله يبشرك بغلام تقتله أمتي من بعدي فقالت فاطمة ليس لي حاجة فيه يا أبة فخاطبها ثلاثا ثم أرسل إليها لابد أن يكون فيه الإمامة والوراثة والخزانة فقالت له رضيت عن الله عز وجل فعلقت وحملت بالحسين فحملت ستة أشهر ثم وضعته ولم يعش مولود قط لستة أشهر غير الحسين بن علي وعيسى بن مريم عليهما السلام فكفلته أم سلمة وكان رسول الله يأتيه في كل يوم فيضع لسانه في فم الحسين \" ع \" فيمصه حتى يروى فأنبت الله تعالى لحمه من لحم رسول الله صلى الله عليه وآله ولم يرضع من فاطمة عليها السلام ولا من غيرها لبنا قط فلما انزل الله تبارك وتعالى فيه (وحمله وفصاله ثلاثون شهرا حتى إذا بلغ أشده وبلغ أربعين سنة قال رب أوزعني ان اشكر نعمتك التي أنعمت علي وعلى والدي وان اعمل صالحا ترضاه وأصلح لي في ذريتي) فلو قال أصلح لي ذريتي كانوا كلهم أئمة لكن خص هكذا."
+    },
+    {
+      "id": "v1-c156-h4",
+      "chapterId": "v1-c156",
+      "number": 4,
+      "globalNumber": 371,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن أحمد وعبد الله أبنى محمد ابن عيسى عن أبيهما عن عبد الله بن المغيرة عن عبد الله بن مسكان عن عبد الرحيم القصير عن أبي جعفر \" ع \" قال: سألته عن قول الله عز وجل (النبي أولى بالمؤمنين من أنفسهم وأزواجه أمهاتهم وأولوا الأرحام بعضهم أولى بعض في كتاب الله) فيمن نزلت؟ قال نزلت في الامرة ان هذه الآية جرت في الحسين بن علي وفي ولد الحسين من بعده فنحن أولى بالامر وبرسول الله صلى الله عليه وآله من المؤمنين والمهاجرين فقلت لولد جعفر فيها نصيب؟ قال: لا، قال فعددت عليه بطون بني عبد المطلب كل ذلك يقول لا، ونسيت ولد الحسن فدخلت عليه بعد ذلك فقلت هل لولد الحسن فيها نصيب فقال لا يا أبا عبد الرحمان ما لمحمدي فيها نصيب غيرنا."
+    },
+    {
+      "id": "v1-c156-h5",
+      "chapterId": "v1-c156",
+      "number": 5,
+      "globalNumber": 372,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن محمد بن عيسى بن عبيد عن حماد بن عيسى عن عبد العلي بن أعين قال: سمعت أبا عبد الله \" ع \" يقول، ان الله عز وجل خص عليا \" ع \" بوصية رسول الله صلى الله عليه وآله وما يصيبه له، فأقر الحسن والحسين له بذلك ثم وصيته للحسن وتسليم الحسين للحسن ذلك حتى افضى الامر إلى الحسين لا ينازعه فيه أحد له من السابقة مثل ماله واستحقها علي بن الحسين لقول الله عز وجل (وأولوا الأرحام بعضهم أولى ببعض في كتاب الله) فلا تكون بعد علي بن الحسين إلا في الأعقاب واعقاب الأعقاب."
+    },
+    {
+      "id": "v1-c156-h6",
+      "chapterId": "v1-c156",
+      "number": 6,
+      "globalNumber": 373,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا عبد الله بن جعفر الحميري، عن إبراهيم بن مهزيار عن علي بن مهزيار عن الحسين بن سعيد عن محمد بن سنان عن أبي سالم عن سودة بن كليب عن أبي بصير، عن أبي جعفر \" ع \" في قول الله عز وجل: (وجعلها كلمة باقية في عقبه) قال: في عقب الحسين \" ع \" فلما يزل هذا الامر منذ افضى إلى الحسين ينتقل من ولد إلى ولد لا يرجع إلى أخ ولا عم ولم يتم، يعلم أحد منهم إلا وله ولد وان عبد الله خرج من الدنيا ولا ولد له ولم يمكث بين ظهراني أصحابه إلا شهرا."
+    },
+    {
+      "id": "v1-c156-h7",
+      "chapterId": "v1-c156",
+      "number": 7,
+      "globalNumber": 374,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن قال: حدثنا الحسين بن الحسن بن أبان، عن الحسين بن سعيد عن القاسم بن محمد عن عبد الصمد بن بشير عن فضيل بن سكرة قال: دخلت على أبى عبد الله \" ع \" فقال يا فضيل أتدري في أي شئ كنت أنظر قبل؟ فقلت لا، قال كنت أنظر في كتاب فاطمة عليها السلام فليس ملك يملك إلا وهو مكتوب باسمه واسم أبيه فما وجدت لولد الحسن فيه شيئا."
+    },
+    {
+      "id": "v1-c156-h8",
+      "chapterId": "v1-c156",
+      "number": 8,
+      "globalNumber": 375,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أحمد بن محمد بن عيسى عن الحسين بن سعيد عن حماد بن عيسى عن إبراهيم بن عمر اليماني، عن أبي الطفيل عن أبي جعفر \" ع \" قال: قال رسول الله صلى الله عليه وآله لأمير المؤمنين اكتب ما أملي عليك قال يا نبي الله أو تخاف علي النسيان فقال لست أخاف عليك النسيان وقد دعوت الله لك ان يحفظك ولا ينسيك ولكن اكتب لشركائك قال: فقلت ومن شركائي يا نبي الله؟ قال الأئمة من ولدك بهم تسقى أمتي الغيث وبهم يستجاب دعائهم وبهم يصرف الله عنهم البلاء وبهم تنزل الرحمة من السماء وهذا أولهم وأومى إلى الحسن ثم أومى بيده إلى الحسين ثم قال: الأئمة من ولده."
+    },
+    {
+      "id": "v1-c156-h9",
+      "chapterId": "v1-c156",
+      "number": 9,
+      "globalNumber": 376,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه ا لله قال: حدثنا محمد بن يحيى عن محمد بن أحمد عن علي ابن محمد عن القاسم بن محمد عن سلمان بن داود المنقر عن محمد بن يحيى عن الحسين الواسطي عن يونس بن عبد الرحمان عن أبي فاختة عن أبي عبد الله \" ع \" قال: لا تكون الإمامة في أخوين بعد الحسن والحسين وهي جارية في الأعقاب في عقب الحسين عليه السلام."
+    },
+    {
+      "id": "v1-c156-h10",
+      "chapterId": "v1-c156",
+      "number": 10,
+      "globalNumber": 377,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن عبد الله البرقي عن أبيه عن جده عن أحمد ابن أبي عبد الله عن محمد بن عيسى عن محمد بن أبي يعقوب البلخي قال: سألت أبا الحسن الرضا \" ع \" قلت له لأي علة صارت الإمامة في ولد الحسين دون ولد الحسن عليهما السلام؟ قال: لان الله عز وجل جعلها في ولد الحسين ولم يجعلها في ولد الحسن والله لا يسأل عما يفعل."
+    },
+    {
+      "id": "v1-c156-h11",
+      "chapterId": "v1-c156",
+      "number": 11,
+      "globalNumber": 378,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا إبراهيم بن هارون الهاشمي قال: حدثنا محمد بن أحمد بن أبي الثلج قال حدثنا عيسى بن مهران قال: حدثنا منذر الشراك قال حدثنا إسماعيل ابن عليه قال أخبرني أسلم بن ميسرة العجلي عن أنس بن مالك عن معاذ بن جبل: ان رسول الله قال: إن الله عز وجل خلقني وعليا وفاطمة والحسن والحسين قبل ان يخلق الدنيا بسبعة آلاف عام قلت فأين كنتم يا رسول؟ قال: قدام العرش نسبح الله تعالى ونحمده ونقدسه ونمجده قلت: على أي مثال؟ قال أشباح نور حتى إذا أراد الله عز وجل ان يخلق صورنا صيرنا عمود نور ثم قذفنا في صلب آدم ثم أخرجنا إلى أصلاب الآباء وأرحام الأمهات ولا يصيبنا نجس الشرك ولا سفاح الكفر يسعد بنا قوم ويشق بنا آخرون، فلما صيرنا إلى صلب عبد المطلب أخرج ذلك النور فشقه نصفين فجعل نصفه في عبد الله ونصفه في أبى طالب ثم أخرج النصف الذي لي إلى آمنة والنصف إلى فاطمة بنت أسد فأخرجتني آمنة وأخرجت فاطمة عليا ثم أعاد عز وجل العمود إلي فخرجت منى فاطمة ثم أعاد عز وجل العمود إلى علي فخرج منه الحسن والحسين - يعنى من النصفين جميعا فما كان من نور علي فصار في ولد الحسن، وما كان من نوري صار في ولد الحسين فهو ينتقل في الأئمة من ولده إلى يوم القيامة."
+    },
+    {
+      "id": "v1-c156-h12",
+      "chapterId": "v1-c156",
+      "number": 12,
+      "globalNumber": 379,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن الحسن القطان قال: حدثنا أبو سعيد الحسن بن علي السكري قال: حدثنا أبو عبد الله محمد بن زكريا بن دينار الغلابي البصري قال: حدثنا علي بن حاتم قال حدثنا الربيع بن عبد الله قال: وقع بيني وبين عبد الله بن الحسن كلام في الإمامة فقال عبد الله بن الحسن إن الإمامة في ولد الحسن والحسين \" ع \" فقلت بل هي في ولد الحسين إلى يوم القيامة دون ولد الحسن فقال لي: وكيف صارت في ولد الحسين دون الحسن وهما سيدا شباب أهل الجنة وهما في الفضل سواء الا ان للحسن على الحسين فضلا بالكبر وكان الواجب أن تكون الإمامة اذن في الأفضل؟ فقلت له: ان موسى وهارون كانا نبيين مرسلين وكان موسى أفضل من هارون عليهما السلام فجعل الله عز وجل النبوة والخلافة في ولد هارون دون ولد موسى وكذلك جعل الله الإمامة في ولد الحسين دون ولد الحسن ليجري في هذه الأمة سنن من قبلها من الأمم حذو النعل بالنعل فما أجبت في أمر موسى وهارون عليهما السلام بشئ فهو جوابي في أمر الحسن والحسين عليهما السلام فانقطع، ودخلت على الصادق \" ع \" فلما بصر بي قال لي أحسنت يا ربيع فيما كلمت به عبد الله بن الحسن ثبتك الله."
+    },
+    {
+      "id": "v1-c157-h1",
+      "chapterId": "v1-c157",
+      "number": 1,
+      "globalNumber": 380,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أخبرني علي بن حاتم رضي الله عنه فيما كتب إلي قال: أخبرني القاسم ابن محمد قال حدثنا حمدان بن الحسين قال حدثنا الحسين بن الوليد عن ابن بكير عن حنان بن سدير قال: قلت لأبي عبد الله لأي علة لم يسعنا إلا أن نعرف كل إمام بعد النبي صلى الله عليه وآله ويسعنا ان لا نعرف كل إمام قبل النبي صلى الله عليه وآله؟ قال لاختلاف الشرايع"
+    },
+    {
+      "id": "v1-c158-h1",
+      "chapterId": "v1-c158",
+      "number": 1,
+      "globalNumber": 381,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال حدثنا سعد بن عبد الله قال حدثنا أحمد بن محمد بن عيسى عن الحسن بن علي بن فضال عن ثعلبة بن ميمون عن الحسن بن هارون قال كنت عند أبي عبد الله \" ع \" جالسا فسأله المعلى بن خنيس أيسير القائم بخلاف سيرة أمير المؤمنين فقال نعم وذلك أن عليا \" ع \" سار فيهم بالمن والكف لأنه علم أن شيعته سيظهر عليهم عدوهم من بعده وان القائم \" ع \" إذا قام سار فيهم بالبسط والسبي وذلك أنه يعلم أن شيعته لن يظهر عليهم من بعده ابدا."
+    },
+    {
+      "id": "v1-c159-h1",
+      "chapterId": "v1-c159",
+      "number": 1,
+      "globalNumber": 382,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن أحمد بن أبي عبد الله عن ابن فضال عن ثعلبة عن عمر بن أبي نصر عن سدير قال: قال أبو جعفر \" ع \" ومعنا ابني، يا سدير أذكر لنا أمرك الذي أنت عليه فإن كان فيه اغراق كففناك عنه وإن كان مقصرا أرشدناك قال فذهبت ان أتكلم فقال أبو جعفر \" ع \" أمسك حتى أكفيك ان العلم الذي وضع رسول الله صلى الله عليه وآله عند علي \" ع \" من عرفه كان مؤمنا ومن جحده كان كافرا، ثم كان من بعده الحسن \" ع \" قلت: كيف يكون بذلك المنزلة وقد كان منه ما كان دفعها إلى معاوية؟ فقال: اسكت فإنه أعلم بما صنع لولا ما صنع لكان أمر عظيم."
+    },
+    {
+      "id": "v1-c159-h2",
+      "chapterId": "v1-c159",
+      "number": 2,
+      "globalNumber": 383,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن محمد رحمه الله قال: حدثنا محمد بن موسى بن داود الدقاق قال حدثنا الحسن بن أحمد بن الليث قال: حدثنا محمد بن حميد قال حدثنا يحيى بن أبي بكير قال: حدثنا أبو العلا الخفاف، عن أبي سعيد عقيصا قال قلت للحسن بن علي بن أبي طالب يا بن رسول الله لم داهنت معاوية وصالحته وقد علمت أن الحق لك دونه وان معاوية ضال باغ؟ فقال: يا أبا سعيد ألست حجة الله تعالى ذكره على خلقه وإماما عليهم أبى \" ع \"؟ قلت بلى قال: ألست الذي قال رسول الله صلى الله عليه وآله لي ولأخي الحسن والحسين إمامان قاما أو قعدا؟ قلت بلى قال فانا إذن إمام لو قمت وأنا إمام إذ لو قعدت، يا أبا سعيد علة مصالحتي لمعاوية علة مصالحة رسول الله صلى الله عليه وآله لبني ضمرة وبني أشجع ولأهل مكة حين انصرف من الحديبية أولئك كفار بالتنزيل ومعاوية وأصحابه كفار بالتأويل، يا أبا سعيد إذا كنت إماما من قبل الله تعالى ذكره لم يجب ان يسفه رأيي فيما أتيته من مهادنة أو محاربة وإن كان وجه الحكمة فيما أتيته ملتبسا ألا ترى الخضر \" ع \" لما خرق السفينة وقتل الغلام وأقام الجدار سخط موسى \" ع \" فعله لاشتباه وجه الحكمة عليه حتى أخبره فرضى هكذا أنا، سخطتم علي بجهلكم بوجه الحكمة فيه ولولا ما أتيت لما ترك من شيعتنا على وجه الأرض أحد إلا قتل. قال محمد بن علي مصنف هذا الكتاب: قد ذكر محمد بن بحر الشيباني رضي الله عنه في كتابه المعروف بكتاب (الفروق بين الأباطيل والحقوق) في معنى موادعة الحسن بن علي بن أبي طالب \" ع \" لمعاوية فذكر سؤال سائل عن تفسير حديث يوسف بن مازن الراشي في هذا المعنى، والجواب عنه وهو الذي رواه أبو بكر محمد بن الحسن بن إسحاق بن خزيمة النيسابوري قال: حدثنا أبو طالب زيد ابن أحزم قال: حدثنا أبو داود قال حدثنا القاسم بن الفضل قال حدثنا يوسف ابن مازن الراشي قال: بايع الحسن بن علي صلوات الله عليه معاوية على أن لا يسميه أمير المؤمنين ولا يقيم عنده شهادة وعلى ان لا يتعقب على شيعة علي شيئا وعلى ان يفرق في أولاد من قتل مع أبيه يوم الجمل وأولاد من قتل مع أبيه بصفين الف ألف درهم وان يجعل ذلك من خراج دار أبجرد، قال ما الطف حيلة الحسن صلوات الله عليه هذه في اسقاطه إياه عن إمرة المؤمنين، قال يوسف فسمعت القاسم بن محيمة يقول: ما وفى معاوية للحسن بن علي صلوات الله عليه بشئ عاهده عليه، وانى قرأت كتاب الحسن \" ع \" إلى معاوية يعد عليه ذنوبه إليه والى شيعة علي \" ع \" فبدأ بذكر عبد الله بن يحيى الحضرمي ومن قتلهم معه. فنقول رحمك الله، ان ما قال يوسف بن مازن من أمر الحسن \" ع \" ومعاوية عند أهل التمييز والتحصيل تسمى المهادنة والمعاهدة ألا ترى كيف يقول ما وفى معاوية للحسن بن علي \" ع \" بشئ عاهده عليه وهادنه ولم يقل بشئ بايعه عليه والمبايعة على ما يدعيه المدعون على الشرايط التي ذكرناها ثم لم يف بها لم يلزم الحسن \" ع \" وأشد ماها هنا من الحجة على الخصوم معاهدته إياه أن لا يسميه أمير المؤمنين، والحسن \" ع \" عند نفسه لا محالة مؤمن فعاهده ان لا يكون عليه أميرا إذ الأمير هو الذي يأمر فيؤتمر له فاحتال الحسن صلوات الله عليه لاسقاط الايتمار لمعاوية إذا أمره أمرا على نفسه، والأمير هو الذي أمره مأمور من فوقه فدل على أن عز وجل لم يؤمره عليه ولا رسوله صلى الله عليه وآله امره عليه فقد قال النبي صلى الله عليه وآله لا يلين مفاء على مفيئ، يريدان من حكمه هو حكم هوازن الذين صاروا فيئا للمهاجرين والأنصار فهؤلاء طلقاء المهاجرين والأنصار بحكم إسعافهم النبي صلى الله عليه وآله فيئهم لموضع رضاعه وحكم قريش وأهل مكة حكم هوازن لمن أمره رسول الله صلى الله عليه وآله عليهم فهو التأمير من الله جل جلاله ورسوله صلى الله عليه وآله أو من الناس كما قالوا في غير معاوية ان الأمة اجتمعت فأمرت فلانا وفلانا وفلانا على أنفسهم فهو أيضا تأمير غير أنه من الناس لامن الله ولا رسوله وهو إن لم يكن تأميرا من الله ومن رسوله ولا تأميرا من المؤمنين فيكون أميرهم بتأميرهم فهو تأمير منه بنفسه والحسن صلوات الله عليه مؤمن من المؤمنين فلم يؤمر معاوية على نفسه بشرط عليه ان لا يسميه أمير المؤمنين فلم يلزمه ذلك الإيتمار له في شئ أمره به وفرغ صلوات الله عليه إذ خلص نفسه من الايجاب عليها الايتمار له عن أن يتخذ على المؤمنين الذين هم على الحقيقة مؤمنون وهم الذين كتب في قلوبهم الايمان ولأن هذه الطبقة لم يعتقدوا إمارته ووجوب طاعته على أنفسهم ولان الحسن \" ع \" أمير البررة وقاتل الفجرة كما قال النبي (ص) لعلي \" ع \" أمير المؤمنين علي أمير البررة وقاتل الفجرة فأوجب (صلى الله عليه وآله) انه ليس لبر من الأبرار ان يتأمر عليه وان التأمير على أمير الأبرار ليس ببر، هكذا يقتضى مراد رسول الله صلى الله عليه وآله ولو لم يشترط الحسن بن علي \" ع \" على معاوية هذه الشروط وسماه أمير المؤمنين وقد قال النبي صلى الله عليه وآله: قريش أئمة الناس أبرارها لابرارها وفجارها لفجارها وكل من اعتقد من قريش ان معاوية إمامه بحقيقة الإمامة من الله عز وجل اعتقد الايتمار له وجوبا عليه فقد اعتقد وجوب اتخاذ مال الله دولا وعباده خولا ودينه دخلا وترك أمر الله إياه إن كان مؤمنا فقد أمر الله عز وجل المؤمنين بالتعاون على البر والتقوى فقال (وتعاونوا على البر والتقوى ولا تعاونوا على الاثم والعدوان) فإن كان اتخاذ مال الله دولا وعباده خولا ودين الله دخلا من البر والتقوى جاز على تأويلك من اتخذه إماما وأمره على نفسه كما ترون التأمير على العباد، ومن إعتقد ان قهر مال الله على ما يقهر عليه وقهر دين الله على ما يسام وأهل دين الله على ما يسامون هو بقهر من اتخذهم خولا، وان لله من قبله مديلا في تخليص المال من الدول، والدين من الدغل، والعباد من الخول علم وسلم، وامن واتقى، ان البر مقهور في يد الفاجر، والأبرار مقهورون في أيدي الفجار بتعاونهم مع الفاجر على الاثم والعدوان، المزجور عنه، المأمور بضده وخلافه ومنافيه. وقد سئل سفيان الثوري عن العدوان ما هو؟ فقال: هو أن ينقل صدقة (بانقيا) إلى الحيرة فتفرق في أهل السهام بالحيرة وببانقيا أهل السهام وانا أقسم بالله قسما بارا ان حراسة سفيان ومعاوية بن مرة ومالك بن معول وخيثمة بن عبد الرحمان خشبة زيد بن علي بن الحسين بن علي بن أبي طالب \" ع \" بكناس الكوفة بأمر هشام بن عبد الملك من العدوان الذي زجر الله عز وجل عنه وان حراسة من سميتهم بخشبة زيد رضوان الله عليه الداعية بنقل صدقة بانقيا إلى الحيرة فان عذر عاذر من سميتهم بالعجز عن نصر البر الذي هو الامام من قبل الله عز وجل الذي فرض طاعته على العباد، على الفاجر الذي تأمر بإعانة الفجرة إياه، قلنا: لعمري ان العاجز معذور فيما عجز عنه ولكن ليس الجاهل بمعذور في ترك الطلب في ما فرض الله عز وجل عليه وايجابه على نفسه فرض طاعته وطاعة رسوله وطاعة أولي الامر وبأنه لا يجوز أن يكون سريرة ولاة الامر بخلاف علانيتهم كما لم يجز أن يكون سريرة النبي الذي هو أصل ولاة الامر وهم فرعه بخلاف علانيته، وان الله تعالى العالم بالسرائر والضمائر والمطلع على ما في صدور العباد لم يكل علم ما لم يعلمه العباد إلى العباد جل وعز عن تكليف العباد ما ليس في وسعهم وطوقهم إذ ذاك ظلم من المكلف وعبث منه وانه لا يجوز ان يجعل جل وتقدس اختيار من يستوى سريرته بعلانيته ومن لا يجوز ارتكاب الكبائر الموبقة والغصب والظلم منه إلى من لا يعلم السرائر والضمائر فلا يسع أحدا جهل هذه الأشياء وان وسع العاجز بعجزه ترك ما يعجز عنه فإنه لا يسعه الجهل بالامام البر الذي هو إمام الأبرار والعاجز بعجزه معذور والجاهل غير معذور، فلا يجوز أن لا يكون للأبرار إمام وإن كان مقهورا في قهر الفاجر والفجار، فمتى لم يكن للبر إمام بر قاهر أو مقهور فمات ميتة جاهلية إذا مات وليس يعرف إمامه. فان قلت: فما تأويل عهد الحسن \" ع \" وشرطه على معاوية بان لا يقيم عنده شهادة لايجاب الله عز وجل عليه إقامة شهادة بما علمه قبل شرطه على معاوية قيل إن لإقامة الشهادة شرايط وهي: حدودها التي لا يجوز تعديها لان من تعدى حدود الله عز وجل فقد ظلم نفسه، وأؤكد شرايطها إقامتها عند قاض فصل وحكم عدل ثم الثقة من الشاهد أن يقيمها عند من تجد شهادته حقا ويميت بها إثرة ويزيل بها ظلما فإذا لم يكن من يشهد عنده سقط عنه فرض إقامة الشهادة ولم يكن معاوية عند الحسن \" ع \" أميرا أقامه الله تعالى ورسوله صلى الله عليه وآله أو حاكما من ولاة الحكم، فلو كان حاكما من قبل الله وقبل رسوله ثم على الحسن \" ع \" ان الحكم هو الأمير والأمير هو الحكم وقد شرط عليه الحسن \" ع \" ان لا يؤمر حين شرط ألا يسميه أمير المؤمنين فكيف يقيم الشهادة عند من أزال عنه الامرة بشرط أن لا يسميه أمير المؤمنين وإذا أزال ذلك بالشرط أزال عنه الحكم لان الأمير هو الحاكم وهو المقيم للحاكم، ومن ليس له تأمير ولا تحاكم يحكم فحكمه هذر ولا تقام الشهادة عند من حكمه هذر. فان قلت: فما تأويل عهد الحسن \" ع \" على معاوية وشرطه عليه ألا يتعقب على شيعة علي \" ع \" شيئا؟ قيل إن الحسن \" ع \" علم أن القوم جوزوا لأنفسهم التأويل وسوغوا في تأويلهم إراقة ما أرادوا إراقته من الدماء وإن كان الله تعالى حقنه وحقن ما أرادوا حقنه وإن كان الله تعالى أراقه في حكمه فأراد الحسن \" ع \" ان يبين ان تأويل معاوية على شيعة علي \" ع \" بتعقبه عليهم ما يتعقبه زايل مضمحل فاسد، كما أن أزال إمرته عنه وعن المؤمنين بشرط ان لا يسميه أمير المؤمنين وان إمرته زالت عنه وعنهم وأفسد حكمه عليه وعليهم ثم سوغ الحسن \" ع \" بشرطه عليه ان لا يقيم عنده شهادة للمؤمنين القدوة منهم به في أن لا يقيموا عنده شهادة فيكون حينئذ داره دائرة، وقدرته قائمة لغير الحسن ولغير المؤمنين ويكون داره كدار بخت نصر وهو بمنزلة دانيال فيها، وكدار العزيز وهو كيوسف فيها. فان قال: دانيال ويوسف عليهما السلام كانا يحكمان لبخت نصر، والعزيز قلنا: لو أراد بخت نصر دانيال والعزيز يوسف، ان يريقا بشهادة عمار بن الوليد وعقبة بن أبي معيط، وشهادة أبى بردة بن أبي موسى، وشهادة عبد الرحمان بن الأشعث بن قيس دم حجر بن عدي ابن الأدبر وأصحابه رحمة الله عليهم، وان يحكما له بان زيادا اخوه وان دم حجر وأصحابه مراقة بشهادة من ذكرت، لما جاز أن يحكما لبخت نصر والعزيز والحكم بالعدل يرمى الحاكم به في قدرة عدل أو جاير ومؤمن أو كافر لا سيما إذا كان الحاكم مضطرا إلى أن يدين قدر الجائر الكافر، والمبطل والمحق بحكمه. فان قال: ولم خص الحسن \" ع \" عد الذنوب إليه والى شيعة علي \" ع \" وقدم امامها قتله عبد الله بن يحيى الحضرمي وأصحابه وقد قتل حجر وأصحابه وغيرهم؟ قلنا: لو قدم الحسن \" ع \" في عده على معاوية ذنوب حجر وأصحابه على عبد الله ابن يحيى الحضرمي وأصحابه لكان سؤالك قائما فتقول لم قدم حجرا على عبد الله ابن يحيى وأصحابه أهل الأخيار والزهد في الدنيا والاعراض عنها فأخبر معاوية بما كان عليه ابن يحيى وأصحابه من الحزق على أمير المؤمنين \" ع \" وشدة حبهم إياه وافاضتهم في ذكره وفضله فجاءهم فضرب أعناقهم صبرا، ومن انزل راهبا من صومعته فقتله بلا جناية منه إلى قاتله أعجب ممن يخرج قسا من ديره فيقتله لان صاحب الدير أقرب إلى بسط اليد لتناول ما معه على التشريط من صاحب الصومعة الذي هو بين السماء والأرض فتقديم الحسن \" ع \" العباد على العباد والزهاد على الزهاد ومصابيح البلاد على مصابيح البلاد لا يتعجب منه بل يتعجب لو قدم في الذكر مقصرا على مخبت ومقتصدا على مجتهد. فان قال: ما تأويل اختيار مال دارا بجرد على سائر الأموال لما اشترط ان يجعله لأولاد من قتل مع أبيه صلوات الله عليهم يوم الجمل وبصفين قيل لدار أبجرد خطب في شأن الحسن بخلاف جميع فارس، وقلنا: ان المال مالان الفيئ الذي ادعوا انه موقوف على المصالح الداعية إلى قوام الملة وعمارتها من تجييش الجيوش للدفع عن البيضة ولارزاق الأسارى ومال الصدقة الذي خص به أهل السهام وقد جرى في فتوح الأرضين بفارس والأهواز وغيرهما من البلدان مما فتح منها صلحا وما فتح منها عنوة وما أسلم أهلها عليها هنات هنات وأسباب وأسباب بايجاب الشرايط الدالة لها، وقد كتب ابن عبد العزيز إلى عبد الحميد بن زيد بن الخطاب وهو عامله على العراق أيدك الله هاش في السواد ما يركبون فيه البراذين ويتختمون بالذهب ويلبسون الطيالسة وخذ فضل ذلك فضعه في بيت المال، وكتب ابن الزبير إلى عامله جنبوا بيت مال المسلمين ما يؤخذ على المناظر والقناطر فإنه سحت فقصر المال عما كان فكتب إليهم ما للمال قد قصر فكتبوا إليه ان أمير المؤمنين نهانا عما يؤخذ على المناظر والقناطر فلذلك قصر المال فكتب إليهم عودوا إلى ما كنتم عليه هذا بعد قوله إنه سحت ولا بد أن يكون أولاد من قتل من أصحاب علي صلوات الله عليه بالجمل وبصفين من أهل الفيئ ومال المصلحة ومن أهل الصدقة والسهام وقد قال رسول الله صلى الله عليه وآله في الصدقة أمرت ان أخذها من أغنيائكم واردها في فقرائكم - بالكاف والميم ضمير من وجبت عليهم في أموالهم الصدقة ومن وجبت لهم الصدقة - فخاف الحسن \" ع \" ان كثيرا منهم لا يرى لنفسه أخذ الصدقة من كثير منهم ولا اكل صدقة كثير منهم إذا كانت غسالة ذنوبهم ولم يكن للحسن \" ع \" في مال الصدقة سهم. روى ابن حكيم بن معاوية بن حيدة القشيري عن أبيه عن جده ان رسول الله صلى الله عليه وآله قال: في كل أربعين من الإبل ابنة لبون ولا تفرق إبل عن حسابها من أتانا بها مؤتجرا فله اجرها ومن منعناها أخذناها منه وشطر إبله عزمة من عزمات ربنا ليس لمحمد وآل محمد فيها شئ وفي كل غنيمة خمس أهل الخمس بكتاب الله عز وجل وان منعوا فخص الحسن \" ع \" ما لعله كان عنده أعف وأنظف من مال أردشير خره لأنها حوصرت سبع سنين حتى اتخذ المحاصرون لها في مدة حصارهم إياها مصانع وعمارات ثم ميزوها من جملة ما فتحوها بنوع من الحكم وبين الأصطخر الأول والأصطخر الثاني هنات علمها الرباني الذي هو الحسن \" ع \" فاختار لهم أنظف ما عرف. فقد روي عن النبي صلى الله عليه وآله أنه قال في تفسير قوله تعالى: (وقفوهم إنهم مسؤولون) انه لا يجاوز قدما عبد حتى يسئل عن أربع: عن شبابه فيما أبلاه، وعن عمره فيما أفناه، وعن ماله من أين جمعه وفيما أنفقه، وعن حبنا أهل البيت، وكان الحسن والحسين عليهما السلام ابنا علي \" ع \" يأخذان من معاوية الأموال فلا ينفقان من ذلك على أنفسهما وعلى عيالهما ما تحمله الدابة بفيئها. قال شيبة بن نعامة: كان علي بن الحسين \" ع \" ينحل فلما مات نظروا فإذا هو يعول في المدينة أربعمائة بيت من حيث لم يقف الناس عليه. فان قال: فان هذا محمد بن إسحاق بن خزيمة النيسابوري قال: حدثنا أبو بشر الواسطي قال: حدثنا خالد بن داود، عن عامر قال: بايع الحسن بن علي \" ع \" معاوية على أن يسالم من سالم ويحارب من حارب، ولم يبايعه على أنه أمير المؤمنين. قلنا هذا حديث ينقض آخره أوله وانه لم يؤمره وإذا لم يؤمره لم يلزمه الايتمار له إذا أمره، وقد رويناه من غير وجه ما ينقض قوله يسالم من سالم ويحارب من حارب فلم نعلم فرقة من الأمة أشد على معاوية من الخوارج، وخرج على معاوية بالكوفة جويرية بن ذراع أو ابن وداع أو غيره من الخوارج، فقال معاوية للحسن اخرج إليهم وقاتلهم فقال: يأبى الله لي بذلك قال: فلم أليس هم أعداؤك وأعدائي قال نعم يا معاوية ولكن ليس من طلب الحق فأخطأه كمن طلب الباطل فوجده فاسكت معاوية، ولو كان ما رواه انه بايع على أن يسالم من سالم ويحارب من حارب لكان معاوية لا يسكت على ما حجه به الحسن \" ع \" ولأنه يقول له قد بايعتني على أن تحارب على من حاربت كاينا من كان وتسالم من سالمت كاينا من كان وإذا قال عامر في حديثه ولم يبايعه على أنه أمير المؤمنين قد ناقض لان الأمير هو الآمر والزاجر والمأمور هو المؤتمر والمنزجر فأبى تصرف الامر فقد أزال الحسن \" ع \" في موادعته معاوية الايتمار له فقد خرج من تحت أمره حين شرط ان لا يسميه أمير المؤمنين ولو انتبه معاوية بحيلة الحسن \" ع \" بما احتال عليه لقال له يا أبا محمد أنت مؤمن وانا أمير فإذا لم أكن أميرك لم أكن للمؤمنين أميرا وهذا حيلة منك تزيل أمرى عنك وتدفع حكمي لك وعليك، فلو كان قوله: يحارب من حارب مطلقا ولم يكن شرطه ان قاتلك من هو شر منك قاتلته وان قاتلك من هو خير منك في الشر وأنت أقرب منه إليه لم أقاتله ولان شرط الله على الحسن \" ع \" وعلى جميع عباده التعاون على البر والتقوى وترك التعاون على الاثم والعدوان وإن قتال من طلب الحق فأخطأه مع من طلب الباطل فوجده تعاون على الاثم والعدوان، والمبايع غير المبايع والمؤازر غير المؤازر. فان قال: هذا حديث أنس بن سيرين يرويه محمد بن إسحاق بن خزيمة قال حدثنا بشار قال: حدثنا ابن أبي عدي، عن ابن عون عن أنس بن سيرين قال: حدثنا الحسن بن علي \" ع \" يوم كلم فقال: ما بين جابرسا وجابلقا رجل جده نبي غيري وغير أخي وانى رأيت أن أصلح بين أمة محمد وكنت أحقهم بذلك فانا بايعنا معاوية ولعله فتنة لكم ومتاع إلى حين، قلنا ألا ترى إلى قول أنس كيف يقول يوم كلم الحسن ولم يقل يوم بايع إذ لم يكن عنده بيعة حقيقة وإنما كانت مهادنة كما يكون بين أولياء الله وأعدائه لا مبايعة تكون بين أوليائه وأوليائه فرأى الحسن \" ع \" رفع السيف مع العجز بينه وبين معاوية كما رأى رسول الله صلى الله عليه وآله رفع السيف بينه وبين أبي سفيان وسهل بن عمرو ولو لم يكن رسول الله مضطرا إلى تلك المصلحة والموادعة لما فعل. فان قال: قد ضرب رسول الله صلى الله عليه وآله بينه وبين سهل وأبى سفيان مدة ولم يجعل الحسن بينه وبين معاوية مدة قلنا بل ضرب الحسن \" ع \" أيضا بينه وبين معاوية مدة وان جهلناها ولم نعلمها وهي ارتفاع الفتنة وانتهاء مدتها وهو متاع إلى حين. فان قال: فان الحسن قال لجبير بن نفير حين قال له: ان الناس يقولون انك تريد الخلافة فقال: قد كان جماجم العرب في يدي يحاربون من حاربت ويسالمون من سالمت تركتها ابتغاء وجه الله وحقن دماء أمة محمد، ثم اثيرها ياتياس أهل الحجاز، قلنا: إن جبيرا كان دسيسا إلى الحسن \" ع \" دسه معاوية إليه يختبره هل في نفسه الإثارة وكان جبير يعلم أن الموادعة التي وادع معاوية غير مانعة من الإثارة التي اتهمه بها ولو لم يجز للحسن \" ع \" مع المهادنة التي هادن ان يطلب الخلافة لكان جبير يعلم ذلك فلا يسأله لأنه يعلم أن الحسن \" ع \" لا يطلب ما ليس له طلبه فلما اتهمه بطلب ماله طلبه دس إليه دسيسة هذا ليستبرئ برأيه وعلم أنه الصادق وابن الصادق وانه إذا أعطاه بلسانه انه لا يثيرها بعد تسكينه إياها فإنه وفى بوعده صادق في عهده فلما مقته قول جبير قال له: ياتياس أهل الحجاز والتياس بياع عسب الفحل الذي هو حرام. وأما قوله: بيدي جماجم العرب، فقد صدق \" ع \" ولكن كان من تلك الجماجم الأشعث بن قيس في عشرين ألفا ويزيدونهم، قال الأشعث: يوم رفع المصاحف وقع تلك المكيدة ان لم تجب إلى ما دعيت إليه لم يرم معك غدا يمانيان بسهم ولم يطعن يمانيان برمح ولا يضرب يمانيان بسيف وأومى بقوله إلى أصحابه أبناء الطمع وكان في تلك الجماجم شبث بن ربعي تابع كل ناعق ومثير كل فتنة وعمرو بن حريث الذي ظهر على علي صلوات الله عليه وبايع ضبة احتوشها مع الأشعث والمنذر بن الجارود الطاغي الباغي وصدق الحسن صلوات الله عليه انه كان بيده هذه الجماجم يحاربون من حارب ولكن محاربة للطمع ويسالمون من سالم لذلك وكان من حارب لله تعالى وابتغى القربة إليه والحظوة منه قليلا ليس فيهم عدد يتكافى أهل الحرب لله والنزاع لأولياء الله واستمداد كل مدد وكل عدد وكل شدة على حجج الله تعالى."
+    },
+    {
+      "id": "v1-c161-h1",
+      "chapterId": "v1-c161",
+      "number": 1,
+      "globalNumber": 384,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رضي الله عنه قال: حدثنا الحسين بن الحسن ابن أبان، عن الحسين بن سعيد، عن النضر بن سويد، عن هشام بن سالم، عن سليمان بن خالد، عن أبي عبد الله \" ع \" قال: إن الحسين بن علي \" ع \" أراد ان يدفن الحسن بن علي عليهما السلام مع رسول الله صلى الله عليه وآله وجمع جمعا فقال رجل سمع الحسن بن علي \" ع \" يقول: قول للحسن ألا يهرق في دما لولا ذلك ما انتهى الحسين \" ع \" حتى يدفنه مع رسول الله (صلى الله عليه وآله). وقال أبو عبد الله \" ع \" أول امرأة ركبت البغل بعد رسول الله صلى الله عليه وآله عائشة جاءت إلى المسجد فمنعت ان يدفن الحسن بن علي مع رسول الله (صلى الله عليه وآله)."
+    },
+    {
+      "id": "v1-c162-h1",
+      "chapterId": "v1-c162",
+      "number": 1,
+      "globalNumber": 385,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي بن بشار القزويني رضي الله عنه قال: حدثنا أبو الفرج المظفر بن أحمد القزويني قال: حدثنا محمد بن جعفر الكوفي الأسدي قال: حدثنا سهل بن زياد الآدمي قال: حدثنا سليمان بن عبد الله الخزاز الكوفي قال: حدثنا عبد الله بن الفضل الهاشمي قال: قلت لأبي عبد الله جعفر بن محمد الصادق \" ع \" يا بن رسول الله كيف صار يوم عاشوراء يوم مصيبة وغم وجزع وبكاء دون اليوم الذي قبض منه رسول الله صلى الله عليه وآله واليوم الذي ماتت فيه فاطمة عليها السلام واليوم الذي قتل فيه أمير المؤمنين \" ع \" واليوم الذي قتل فيه الحسن \" ع \" بالسم؟ فقال: ان يوم الحسن \" ع \" أعظم مصيبة من جميع سائر الأيام، وذلك أن أصحاب الكساء الذي كانوا أكرم الخلق على الله تعالى كانوا خمسة فلما مضى عنهم النبي صلى الله عليه وآله بقي أمير المؤمنين وفاطمة والحسن والحسين عليهم السلام فكان فيهم للناس عزاء وسلوة فلما مضت فاطمة عليها السلام كان في أمير المؤمنين والحسن والحسين للناس عزاء وسلوة فلما مضى منهم أمير المؤمنين \" ع \" كان للناس في الحسن والحسين عزاء وسلوة فلما مضى الحسن \" ع \" كان للناس في الحسين \" ع \" عزاء وسلوة، فلما قتل الحسين \" ع \" لم يكن بقي من أهل الكساء أحد للناس فيه بعده عزاء وسلوة فكان ذهابه كذهاب جميعهم كما كان بقاؤه كبقاء جميعهم فلذلك صار يومه أعظم مصيبة. قال عبد الله بن الفضل الهاشمي: فقلت له يا بن رسول الله فلم لم يكن للناس في علي بن الحسين عزاء وسلوة مثل ما كان لهم في آبائه عليهم السلام؟ فقال بلى ان علي بن الحسين كان سيد العابدين وإماما وحجة على الخلق بعد آبائه الماضين ولكنه لم يلق رسول الله صلى الله عليه وآله ولم يسمع منه وكان علمه وراثة عن أبيه عن جده عن النبي صلى الله عليه وآله وكان أمير المؤمنين وفاطمة والحسن والحسين عليهم السلام قد شاهدهم الناس مع رسول الله صلى الله عليه وآله في أحوال في آن يتوالى فكانوا متى نظروا إلى أحد منهم تذكروا حاله مع رسول الله صلى الله عليه وآله وقول رسول الله له وفيه، فلما مضوا فقد الناس مشاهدة الأكرمين على الله عز وجل ولم يكن في أحد منهم فقد جميعهم إلا في فقد الحسين \" ع \" لأنه مضى آخرهم فلذلك صار يومه أعظم الأيام مصيبة. قال عبد الله بن الفضل الهاشمي: فقلت له يا بن رسول الله فكيف سمت العامة يوم عاشوراء، يوم بركة فبكى \" ع \" ثم قال: لما قتل الحسين \" ع \" تقرب الناس بالشام إلى يزيد فوضعوا له الاخبار وأخذوا عليه الجوائز من الأموال فكان مما وضعوا له أمر هذا اليوم وانه يوم بركة ليعدل الناس فيه من الجزع والبكاء والمصيبة والحزن إلى الفرح والسرور والتبرك والاستعداد فيه حكم الله مما بيننا وبينهم قال: ثم قال \" ع \" يا بن عم وان ذلك لأقل ضررا على الاسلام وأهله وضعه قوم انتحلوا مودتنا وزعموا أنهم يدينون بموالاتنا ويقولون بإمامتنا زعموا ان الحسين \" ع \" لم يقتل وانه شبه للناس أمره كعيسى بن مريم فلا لائمة اذن على بنى أمية ولا عتب على زعمهم، يا بن عم من زعم أن الحسين \" ع \" لم يقتل فقد كذب رسول الله صلى الله عليه وآله وعليا وكذب من بعده الأئمة عليهم السلام في أخبارهم بقتله، ومن كذبهم فهو كافر بالله العظيم ودمه مباح لكل من سمع ذلك منه. قال عبد الله بن الفضل: فقلت له يا بن رسول الله فما تقول في قوم من شيعتك يقولون به؟ فقال \" ع \" ما هؤلاء من شيعتي وانى برئ منهم (كذا وكذا وكذا وكذا إبطال القرآن والجنة والنار) قال: فقلت فقول الله تعالى (ولقد علمتم الذين اعتدوا منكم في السبت فقلنا لهم كونوا قردة خاسئين) قال: إن أولئك مسخوا ثلاثة أيام ثم ماتوا ولم يتناسلوا، وان القردة اليوم مثل أولئك، وكذلك الخنازير وساير المسوخ، ما وجد منها اليوم من شئ فهو مثله لا يحل ان يؤكل لحمه. ثم قال \" ع \": لعن الله الغلاة والمفوضة فإنهم صغروا عصيان الله وكفروا به وأشركوا وضلوا و أضلوا قرار من إقامة الفرايض وأداء الحقوق."
+    },
+    {
+      "id": "v1-c162-h2",
+      "chapterId": "v1-c162",
+      "number": 2,
+      "globalNumber": 386,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن إبراهيم بن إسحاق قال: أخبرنا أحمد بن محمد الهمداني عن علي بن الحسن بن فضال، عن أبيه، عن أبي الحسن علي بن موسى الرضا \" ع \" قال: من ترك السعي في حوايجه يوم عاشوراء قضى الله له حوايج الدنيا والآخرة ومن كان يوم عاشوراء يوم مصيبته وحزنه وبكائه يجعل الله عز وجل يوم القيامة يوم فرحه وسروره وقرت بنا في الجنان عينه، ومن سمى يوم عاشوراء يوم بركة وادخر لمنزله شيئا لم يبارك له فيما ادخر وحشر يوم القيامة مع يزيد وعبيد الله ابن زياد وعمر بن سعد (لعنهم الله) إلى أسفل درك من النار."
+    },
+    {
+      "id": "v1-c162-h3",
+      "chapterId": "v1-c162",
+      "number": 3,
+      "globalNumber": 387,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا الحسين بن أحمد بن إدريس رحمه الله قال: حدثنا أبي، عن محمد ابن الحسين بن أبي الخطاب، عن نصر بن مزاحم، عن عمرو بن سعيد عن أرطأة بن حبيب عن فضيل الرسان عن جبلة المكية قالت: سمعت ميثم التمار (قدس الله روحه) يقول: والله لتقتل هذه الأمة ابن نبيها في المحرم لعشر يمضين منه وليتخذن أعداء الله ذلك اليوم يوم بركة وان ذلك لكائن قد سبق في علم الله تعالى ذكره أعلم ذلك بعد عهده إلي مولاي أمير المؤمنين \" ع \" ولقد أخبرني انه يبكي عليه كل شئ حتى الوحوش في الفلوات والحيتان في البحر والطير في السماء، ويبكى عليه الشمس والقمر والنجوم والسماء والأرض ومؤمنوا الإنس والجن وجميع ملائكة السماوات والأرضين ورضوان ومالك وحملة العرش، وتمطر السماء دما ورمادا. ثم قال: وجبت لعنة الله على قتلة الحسين \" ع \" كما وجبت على المشركين الذين يجعلون مع الله إلها آخر وكما وجبت على اليهود والنصارى والمجوس. قالت جبلة: فقلت له يا ميثم فكيف يتخذ الناس ذلك اليوم الذي قتل فيه الحسين \" ع \" يوم بركة؟ فبكى ميثم رضي الله عنه ثم قال: يزعمون لحديث يضعونه انه اليوم الذي تاب الله فيه على آدم وإنما تاب الله على آدم في ذي الحجة ويزعمون انه اليوم الذي قبل الله فيه توبة داود وإنما قبل الله عز وجل توبته في ذي الحجة، ويزعمون انه اليوم الذي إخرج الله فيه يونس من بطن الحوت وإنما أخرج الله عز وجل يونس من بطن الحوت في ذي الحجة، ويزعمون انه اليوم الذي استوت فيه سفينة نوح على الجودى وإنما استوت على الجودي يوم الثامن عشر من ذي الحجة، ويزعمون انه اليوم الذي فلق الله تعالى فيه البحر لبني إسرائيل وإنما كان ذلك في ربيع الأول ثم قال ميثم: يا جبلة، اعلمي ان الحسين بن علي \" ع \" سيد الشهداء يوم القيامة ولأصحابه على سائر الشهداء درجة، يا جبلة إذا نظرت السماء حمراء كأنها دم عبيط فاعلمي ان سيد الشهداء الحسين قد قتل. قالت جبلة فخرجت ذات يوم فرأيت الشمس على الحيطان كأنها الملاحف المعصفرة فصحت حينئذ وبكيت وقلت: قد والله قتل سيدنا الحسين عليه السلام."
+    },
+    {
+      "id": "v1-c163-h1",
+      "chapterId": "v1-c163",
+      "number": 1,
+      "globalNumber": 388,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن إبراهيم بن إسحاق رضي الله عنه قال: حدثنا عبد العزيز ابن يحيى الجلودي قال: حدثنا محمد بن زكريا الجوهري قال حدثنا جعفر بن محمد ابن عمارة عن أبيه عن أبي عبد الله \" ع \" قال: قلت له أخبرني عن أصحاب الحسين \" ع \" واقدامهم على الموت فقال إنهم كشف لهم الغطاء حتى رأوا منازلهم من الجنة فكان الرجل منهم يقدم على القتل ليبادر إلى حوراء يعانقها والى مكانه من الجنة."
+    },
+    {
+      "id": "v1-c164-h1",
+      "chapterId": "v1-c164",
+      "number": 1,
+      "globalNumber": 389,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن زياد بن جعفر الهمداني رضي الله عنه قال: حدثنا علي ابن إبراهيم، عن أبيه عن عبد السلام بن صالح الهروي قال: قلت لأبي الحسن علي ابن موسى الرضا \" ع \" يا بن رسول الله ما تقول في حديث روي عن الصادق \" ع \" أنه قال: إذا خرج القائم قتل ذراري قتلة الحسين \" ع \" بفعال آبائها فقال \" ع \" هو كذلك فقلت فقول الله عز وجل (ولا تزر وازرة وزر أخرى) ما معناه؟ فقال صدق الله في جميع أقواله لكن ذراري قتلة الحسين يرضون أفعال آبائهم ويفتخرون بها ومن رضى شيئا كان كمن أتاه ولو أن رجلا قتل في المشرق فرضي بقتله رجل في المغرب لكان الراضي عند الله شريك القاتل وإنما يقتلهم القايم إذا خرج لرضاهم بفعل آبائهم، قال: قلت له بأي شئ يبدء القايم فيهم إذا قام؟ قال يبدأ ببني شيبة ويقطع أيديهم لأنهم سراق بيت الله عز وجل."
+    },
+    {
+      "id": "v1-c165-h1",
+      "chapterId": "v1-c165",
+      "number": 1,
+      "globalNumber": 390,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا عبد الله بن النضر بن سمعان التميمي الخرقاني رضي الله عنه قال: حدثنا أبو القاسم جعفر بن محمد المكي قال: حدثنا أبو الحسن عبد الله بن محمد بن عمر الأطروش الحراني قال: حدثنا صالح بن زياد أبو سعيد الشوني قال: حدثنا أبو عثمان عبد الله بن ميمون السكري قال: حدثنا عبد الله بن معن الأودي قال: حدثنا عمران بن سليم قال: كان الزهري إذا حدث عن علي بن الحسين عليهما السلام قال حدثني زين العابدين علي بن الحسين، فقال له سفيان بن عيينة: ولم تقول له زين العابدين؟ قال: لانى سمعت سعيد بن المسيب يحدث عن ابن عباس، ان رسول الله صلى الله عليه وآله قال: إذا كان يوم القيامة ينادي مناد أين زين العابدين فكأني انظر إلى ولدي علي بن الحسين بن علي بن أبي طالب يخطو بين الصفوف."
+    },
+    {
+      "id": "v1-c165-h2",
+      "chapterId": "v1-c165",
+      "number": 2,
+      "globalNumber": 391,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه رضي الله عنه قال: حدثنا محمد بن يحيى العطار قال: حدثنا محمد بن يحيى بن عمران الأشعري قال: حدثني العباس ابن معروف عن محمد بن سهل الحراني، عن بعض أصحابنا عن أبي عبد الله \" ع \" قال: ينادي مناد يوم القيامة أين زين العابدين فكأني انظر إلى علي بن الحسين \" ع \" يخطو بين الصفوف."
+    },
+    {
+      "id": "v1-c165-h3",
+      "chapterId": "v1-c165",
+      "number": 3,
+      "globalNumber": 392,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن القاسم الأسترآبادي قال: حدثنا علي بن محمد بن سيار قال: حدثنا أبو يحيى محمد بن يزيد المنقري عن سفيان بن عيينة قال: قيل للزهري من أزهد الناس في الدنيا؟ قال: علي بن الحسين عليهما السلام حيث كان وقد قيل له فيما بينه وبين محمد بن الحنفية من المنازعة في صدقات علي بن أبي طالب \" ع \" لو ركبت إلى الوليد بن عبد الملك ركبه لكشف عنك من غرر شره وميله عليك بمحمد فان بينه وبينه خلة، قال وكان هو بمكة والوليد بها فقال: ويحك أفي حرم الله اسأل غير الله عز وجل، انى آنف ان اسأل الدنيا خالقها فكيف أسألها مخلوقا مثلي وقال الزهري لاجرم ان الله تعالى القى هيبته في قلب الوليد حتى حكم له على محمد بن الحنفية."
+    },
+    {
+      "id": "v1-c165-h4",
+      "chapterId": "v1-c165",
+      "number": 4,
+      "globalNumber": 393,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن القاسم الأسترآبادي قال: حدثنا علي بن محمد بن سيار عن أبي يحيى محمد بن يزيد المنقري عن سفيان بن عيينة قال: قلت للزهري لقيت علي بن الحسين \" ع \"؟ قال: نعم لقيته وما لقيت أحد أفضل منه والله ما علمت له صديقا في السر ولا عدوا في العلانية فقيل له وكيف ذلك؟ قال: لانى لم أر أحدا وإن كان يحبه إلا وهو لشدة معرفته بفضله يحسده ولا رأيت أحدا وإن كان يبغضه إلا وهو لشدة مداراته له يداريه."
+    },
+    {
+      "id": "v1-c165-h5",
+      "chapterId": "v1-c165",
+      "number": 5,
+      "globalNumber": 394,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "وبهذا الاسناد عن سفيان بن عيينة قال: رأى الزهري علي بن الحسين ليلة باردة مطيرة وعلى ظهره دقيق وحطب وهو يمشي فقال له يا بن رسول الله ما هذا؟ قال: أريد سفرا أعد له زادا أحمله إلى موضع حريز فقال الزهري: فهدا غلامي يحمله عنك فأبى، قال انا أحمله عنك فأني أرفعك عن حمله فقال علي بن الحسين لكني لا أرفع نفسي عما ينجيني في سفري ويحسن ورودي على ما أرد عليه أسألك بحق الله لما مضيت لحاجتك وتركتني، فانصرفت عنه فلما كان بعد أيام قلت له: يا بن رسول الله لست أرى لذلك السفر الذي ذكرته أثرا، قال بلى يا زهري ليس ما ظننته ولكنه الموت وله كنت استعد، إنما الاستعداد للموت تجنب الحرام وبذل الندى والخير."
+    },
+    {
+      "id": "v1-c165-h6",
+      "chapterId": "v1-c165",
+      "number": 6,
+      "globalNumber": 395,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن بن أحمد بن الوليد رحمه الله قال: حدثنا محمد ابن الحسن الصفار قال: حدثنا محمد بن الحسين بن أبي الخطاب، عن علي بن أسباط عن إسماعيل بن المنصور، عن بعض أصحابنا قال: لما وضع علي بن الحسين \" ع \" على السرير ليغسل نظر إلى ظهره وعليه مثل ركب الإبل مما كان يحمل على ظهره إلى منازل الفقراء والمساكين."
+    },
+    {
+      "id": "v1-c165-h7",
+      "chapterId": "v1-c165",
+      "number": 7,
+      "globalNumber": 396,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن بن أحمد بن الوليد (رض) قال: حدثنا محمد بن الحسن الصفار، عن علي بن إسماعيل، عن محمد بن عمر عن أبيه، عن علي بن المغيرة عن أبان بن تغلب قال: قلت لأبي عبد الله \" ع \" إني رأيت علي بن الحسين \" ع \" إذا قام في الصلاة غشى لونه لون آخر: فقال لي والله ان علي بن الحسين كان يعرف الذي يقوم بين يديه."
+    },
+    {
+      "id": "v1-c165-h8",
+      "chapterId": "v1-c165",
+      "number": 8,
+      "globalNumber": 397,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رضي الله عنه قال: حدثنا الحسين بن الحسن بن أبان عن الحسين بن سعيد، عن حماد بن عيسى قال: حدثني بعض أصحابنا، عن أبى حمزة الثمالي قال: رأيت علي بن الحسين عليهما السلام يصلى فسقط رداؤه عن أحد منكبيه قال: فلم يسوه حتى فرغ من صلاته قال: فسألته عن ذلك فقال ويحك أتدري بين يدي من كنت ان العبد لا يقبل من صلاته إلا ما أقبل عليه منها بقلبه وكان علي بن الحسين عليهما السلام ليخرج في الليلة الظلماء فيحمل الجراب فيه الصرر من الدنانير والدراهم حتى يأتي بابا بابا فيقرعه ثم يناول من يخرج إليه فلما مات علي بن الحسين عليهما السلام فقدوا ذلك فعلموا أن علي بن الحسين عليهما السلام الذي كان يفعل ذلك."
+    },
+    {
+      "id": "v1-c165-h9",
+      "chapterId": "v1-c165",
+      "number": 9,
+      "globalNumber": 398,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي قال: حدثنا محمد بن إسماعيل البرمكي قال: حدثنا الحسين بن الهيثم قال: حدثنا عباد بن يعقوب قال: حدثنا الحسن بن علي بن أبي حمزة، عن أبيه قال: سألت مولاة لعلي بن الحسين \" ع \" بعد موته فقلت صفي لي أمور علي بن الحسين \" ع \" فقال: أطنب أو أختصر؟ فقلت بل اختصري قالت: ما أتيته بطعام نهارا قط ولا فرشت له فراشا بليل قط."
+    },
+    {
+      "id": "v1-c165-h10",
+      "chapterId": "v1-c165",
+      "number": 10,
+      "globalNumber": 399,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر العلوي رضي الله عنه قال: حدثنا جعفر بن محمد بن مسعود عن أبيه قال: حدثنا محمد بن حاتم قال: حدثنا أبو معمر إسماعيل بن إبراهيم بن معمر قال: حدثنا عبد العزيز بن أبي حازم قال: سمعت أبا حازم يقول: ما رأيت هاشميا أفضل من علي بن الحسين وكان \" ع \" يصلي في اليوم والليلة الف ركعة حتى خرج بجبهته وآثار سجوده مثل (كركرة البعير)."
+    },
+    {
+      "id": "v1-c166-h1",
+      "chapterId": "v1-c166",
+      "number": 1,
+      "globalNumber": 400,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن محمد بن عصام الكليني رضي الله عنه قال: حدثنا محمد بن يعقوب الكليني رضي الله عنه قال حدثنا الحسين بن الحسن الحسني وعلي بن محمد ابن عبد الله جميعا عن إبراهيم بن إسحاق الأحمر، عن عبد الرحمان بن عبد الله الخزاعي عن نصر بن مزاحم المنقري، عن عمرو بن شمر، عن جابر بن يزيد الجعفي قال: قال أبو جعفر محمد بن الباقر \" ع \" ان أبى علي بن الحسين \" ع \" ما ذكر نعمة الله عليه إلا سجد، ولا قرأ آية من كتاب الله عز وجل وفيها سجود إلا سجد ولا دفع الله تعالى عنه سوء يخشاه أو كيد كايد إلا سجد، ولا فرغ من صلاة مفروضة إلا سجد، ولا وفق لاصلاح بين اثنين إلا سجد، وكان أثر السجود فجميع مواضع سجوده فسمى السجاد لذلك."
+    },
+    {
+      "id": "v1-c167-h1",
+      "chapterId": "v1-c167",
+      "number": 1,
+      "globalNumber": 401,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن محمد بن عصام الكليني رضي الله عنه قال: حدثنا محمد بن يعقوب الكليني قال: حدثنا علي بن محمد عن أبي علي محمد بن إسماعيل بن موسى بن جعفر بن محمد بن علي بن الحسين بن علي بن أبي طالب عن أبيه، عن آبائه عن محمد بن علي الباقر \" ع \" قال كان لأبي \" ع \" في موضع سجوده آثار ناتية وكان يقطعها في السنة مرتين في كل مرة خمس ثفنات، فسمي ذا الثفنات لذلك."
+    },
+    {
+      "id": "v1-c168-h1",
+      "chapterId": "v1-c168",
+      "number": 1,
+      "globalNumber": 402,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبو العباس محمد بن إبراهيم بن إسحاق الطالقاني رضي الله عنه قال: حدثنا عبد العزيز بن يحيى البصري بالبصرة قال حدثني المغيرة بن محمد قال حدثنا رجاء بن سلمة عن عمرو بن شمر قال: سألت جابر بن يزيد الجعفي فقلت له لم سمي الباقر باقرا؟ قال: لأنه بقر العلم بقرا - أي شقه شقا واظهره إظهارا ولقد حدثني جابر بن عبد الله الأنصاري انه سمع رسول الله صلى الله عليه وآله يقول: يا جابر إنك ستبقى حتى تلقى ولدي محمد بن علي بن الحسين بن علي بن أبي طالب المعروف في التوراة بباقر فإذا لقيته فاقرأه منى السلام، فلقيه جابر بن عبد الله الأنصاري في بعض سكك المدينة فقال له يا غلام من أنت؟ قال: انا محمد بن علي بن الحسين ابن علي بن أبي طالب، قال له جابر يا بني إقبل فاقبل ثم قال له إدبر فأدبر، فقال: شمائل رسول الله ورب الكعبة، ثم قال يا بنى رسول الله يقرؤك السلام فقال على رسول الله صلى الله عليه وآله السلام ما دامت السماوات والأرض وعليك يا جابر بما بلغت السلام فقال له جابر يا باقر أنت الباقر حقا أنت الذي تبقر العلم بقرا ثم كان جابر يأتيه فيجلس بين يديه فيعلمه وربما غلط جابر فيما يحدث به عن رسول الله صلى الله عليه وآله فيرد عليه ويذكره فيقبل ذلك منه ويرجع إلى قوله وكان يقول يا باقر يا باقر يا باقر أشهد بالله إنك قد أوتيت الحكم صبيا."
+    },
+    {
+      "id": "v1-c169-h1",
+      "chapterId": "v1-c169",
+      "number": 1,
+      "globalNumber": 403,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن محمد رضي الله عنه قال: حدثنا محمد بن هارون الصوفي قال: حدثنا أبو بكر عبيد الله بن موسى الحبال الطبري قال: حدثنا محمد ابن الحسين الخشاب قال: حدثنا محمد بن الحصين قال: حدثنا المفضل بن عمر عن ابن حمزة ثابت بن دينار الثمالي عن علي بن الحسين عن أبيه عن جده عليهما السلام قال: قال رسول صلى الله عليه وآله إذ ولد ابني جعفر بن محمد بن علي بن الحسين بن علي ابن أبي طالب فسموه الصادق، فإنه سيكون في ولده سمي له يدعي الإمامة بغير حقها ويسمى كذابا."
+    },
+    {
+      "id": "v1-c169-h2",
+      "chapterId": "v1-c169",
+      "number": 2,
+      "globalNumber": 404,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن أحمد السناني رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي قال: حدثنا محمد بن أبي بشير قال حدثنا الحسين بن الهيثم قال: حدثنا سليمان بن داود المنقري قال: كان حفص بن غياث إذا حدثنا عن جعفر ابن محمد قال: حدثني خير الجعافر جعفر بن محمد عليه السلام."
+    },
+    {
+      "id": "v1-c169-h3",
+      "chapterId": "v1-c169",
+      "number": 3,
+      "globalNumber": 405,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا الحسن بن محمد العلوي رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي عن محمد بن أبي بشير قال: حدثنا الحسين بن الهيثم، عن سليمان ابن داود المنقري قال كان علي بن غراب إذا حدثنا عن جعفر بن محمد يقول حدثني الصادق عن الله جعفر بن محمد \" ع \"."
+    },
+    {
+      "id": "v1-c169-h4",
+      "chapterId": "v1-c169",
+      "number": 4,
+      "globalNumber": 406,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن موسى بن المتوكل رضي الله عنه قال: حدثنا علي بن الحسين السعد آبادي عن أحمد بن محمد بن خالد عن أبيه قال: حدثنا أبو أحمد محمد بن زباد الأزدي قال سمعت مالك بن أنس فقيه المدينة يقول كنت ادخل إلى الصادق جعفر بن محمد عليهما السلام فيقدم لي مخدة ويعرف لي قدرا ويقول يا مالك إني أحبك فكنت أسر بذلك واحمد الله تعالى عليه قال وكان \" ع \" لا يخلو من أحد ثلاث خصال أما صايما واما قايما واما ذاكرا وكان من عظماء العباد وأكابر الزهاد الذين يخشون الله عز وجل وكان كثير الحديث طيب المجالسة كثير الفوائد فإذا قال قال رسول الله صلى الله عليه وآله أخضر مرة واصفر أخرى حتى ينكره من يعرفه ولقد حججت معه سنة فلما استوت به راحلته عند الاحرام كان كلماهم بالتلبية انقطع الصوت في حلقه وكاد ان يخر من راحلته فقلت قل يا بن رسول الله ولا بذلك من أن تقول فقال يا بن أبي عامر كيف أجسر ان أقول لبيك اللهم لبيك وأخشى أن يقول تعالى لي لا لبيك ولا سعديك."
+    },
+    {
+      "id": "v1-c170-h1",
+      "chapterId": "v1-c170",
+      "number": 1,
+      "globalNumber": 407,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن عبد الله الوراق رضي الله عنه قال حدثنا سعد بن عبد الله قال حدثنا أحمد بن أبي عبد الله البرقي، عن أبيه عن ربيع بن عبد الرحمان قال كان والله موسى بن جعفر \" ع \" من المتوسمين يعلم من يقف عليه بعد موته ويجحد الإمامة بعد إمامته وكان يكظم غيظه عليهم ولا يبدي لهم ما يعرفه منهم فسمى الكاظم لذلك."
+    },
+    {
+      "id": "v1-c171-h1",
+      "chapterId": "v1-c171",
+      "number": 1,
+      "globalNumber": 408,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن بن أحمد بن الوليد رضي الله عنه قال: حدثنا محمد بن يحيى العطار، عن أحمد بن الحسين بن سعيد، عن محمد بن جمهور عن أحمد ابن الفضل، عن يونس بن عبد الرحمان قال مات أبو الحسن \" ع \" وليس من قوامه أحد إلا وعنده المال الكثير فكان ذلك سبب وقفهم وجحودهم لموته وكان عند زياد القندي سبعون ألف دينار وعند علي بن أبي حمزة ثلاثون ألف دينار قال: فلما رأيت ذلك وتبين الحق وعرفت من أمر أبى الحسن الرضا \" ع \" ما علمت تكلمت ودعوة الناس إليه قال: فبعثا إلي وقالا لي ما يدعوك إلى هذا إن كنت تريد المال فنحن نغنيك وضمنا لي عشرة آلاف دينار وقالا لي كف فأبيت وقلت لهم إنا روينا عن الصادقين عليهم السلام انهم قالوا إذا ظهرت البدع فعلى العالم ان يظهر علمه فإن لم يفعل سلب منه نور الايمان وما كنت لأدع الجهاد في أمر الله على كل حال فناصباني وأضمرا لي العداوة."
+    },
+    {
+      "id": "v1-c171-h2",
+      "chapterId": "v1-c171",
+      "number": 2,
+      "globalNumber": 409,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "وبهذا الاسناد عن محمد بن جمهور عن أحمد بن حماد قال: أحد القوم عثمان بن عيسى وكان يكون بمصر وكان عنده مال كثير وستة جواري قال: فبعث إليه أبو الحسن الرضا عليه السلام فيهن وفي المال، قال: فكتب إليه ان أباك لم يمت قال فكتب إليه أن أبى قد مات وقد اقتسمنا ميراثه وقد صحت الاخبار بموته واحتج عليه فيه قال فكتب إليه ان لم يكن أبوك مات فليس لك من ذلك شئ وإن كان قد مات على ما تحكي فلم يأمرني بدفع شئ إليك وقد أعتقت الجواري وتزوجتهن. قال: محمد بن علي بن الحسين مصنف هذا الكتاب: لم يكن موسى بن جعفر عليهما السلام ممن يجمع المال ولكنه حصل في وقت الرشيد وكثر أعداؤه ولم يقدر على تفريق ما كان يجتمع إلا على القليل ممن يثق بهم في كتمان السر فاجتمعت هذه الأموال لأجل ذلك وأراد ان لا يتحقق على نفسه قول من كان يسعى به إلى الرشيد ويقول إنه يحمل إليه الأموال ويعتقد له الإمامة ويحمل على الخروج عليه ولولا ذلك لفرق ما اجتمع منه هذه الأموال على أنها لم تكن أموال الفقراء وإنما كانت أموالا تصله به مواليه لتكون له إكراما منهم له وبرا منهم به صلى الله عليه."
+    },
+    {
+      "id": "v1-c172-h1",
+      "chapterId": "v1-c172",
+      "number": 1,
+      "globalNumber": 410,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن علي بن إبراهيم رضي الله عنه قال: حدثني أبي، عن جدي إبراهيم بن هاشم عن أحمد بن أبي نصر البزنطي قال: قلت لأبي جعفر محمد ابن علي الثاني عليهما السلام ان قوما من مخالفيكم يزعمون أن أباك صلوات الله عليه إنما سماه المأمون الرضا لما رضيه لولاية عهده، فقال، كذبوا والله وفجروا بل الله تعالى سماه الرضا لأنه كان \" ع \" رضى الله تعالى ذكره في سمائه ورضى لرسوله والأئمة بعده عليهم السلام في أرضه قال: فقلت له ألم يكن كل واحد من آبائك الماضين عليهم السلام رضى الله تعالى ولرسوله والأئمة بعده؟ فقال بلى، فقلت له فلم سمى أباك \" ع \" من بينهم الرضا؟ قال لأنه رضى به المخالفون من أعدائه، كما رضى الله الموافقون من أوليائه ولم يكن ذلك لاحد من آبائه عليهم السلام، فلذلك سمي من بينهم الرضا عليه السلام."
+    },
+    {
+      "id": "v1-c173-h1",
+      "chapterId": "v1-c173",
+      "number": 1,
+      "globalNumber": 411,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا الحسين بن إبراهيم بن ناتانة قال: حدثنا علي بن إبراهيم، عن أبيه إبراهيم بن هاشم، عن أبي الصلت الهروي قال: إن المأمون قال للرضا علي بن موسى \" ع \" يا بن رسول الله قد عرفت فضلك وعلمك وزهدك وورعك وعبادتك وأراك أحق بالخلافة منى، فقال الرضا \" ع \" بالعبودية لله عز وجل أفتخر، وبالزهد في الدنيا أرجو النجاة من شر الدنيا، وبالورع عن المحارم أرجو الفوز بالمغانم وبالتواضع في الدنيا أرجو الرفعة عند الله تعالى، فقال له المأمون: انى قد رأيت أن أعزك نفسي عن الخلافة واجعلها لك وأبايعك! فقال له الرضا إن كانت هذه الخلافة لك وجعلها الله لك فلا يجوز لك أن تخلع لباسا ألبسكه الله وتجعله لغيرك وإن كانت الخلافة ليست لك فلا يجوز لك تجعل لي ما ليس لك فقال له المأمون يا بن رسول الله لابد لك من قبول هذا الامر فقال لست أفعل ذلك طايعا ابدا فما زال يجهد به أياما حتى يئس من قبوله له فإن لم تقبل الخلافة ولم تحب مبايعتي لك فكن ولى عهدي لتكون لك الخلافة بعدى فقال الرضا \" ع \" والله لقد حدثني أبي عن آبائه عن أمير المؤمنين عن رسول الله صلى الله عليه وآله انى اخرج من الدنيا قبلك مقتولا بالسم مظلوما تبكى على ملائكة السماء وملائكة الأرض وادفن في أرض غربة إلى جنب هارون الرشيد فبكى المأمون ثم قال له يا بن رسول الله ومن الذي يقتلك أو يقدر على الإساءة إليك وانا حي قال الرضا \" ع \" اما انى لو أشاء ان أقول من الذي يقتلني لقلت فقال المأمون يا بن رسول الله إنما تريد بقولك هذا التخفيف عن نفسك ودفع هذا الامر عنك ليقول الناس انك زاهد في الدنيا فقال الرضا \" ع \" والله ما كذبت منذ خلقني ربى تعالى وما زهدت في الدنيا للدنيا وانى لا علم ما تريد قال المأمون وما أريد قال الأمان على الصدق قال لك الأمان قال تريد بذلك أن يقول الناس ان علي بن موسى الرضا لم يزهد في الدنيا بل زهدت الدنيا فيه الا ترون كيف قبل ولاية العهد طمعا في الخلافة فغضب المأمون ثم قال إنك تتلقاني ابدا بما أكرهه وقد آمنت سطوتي فبالله أقسم لئن قبلت ولاية العهد وإلا أجبرتك على ذلك فان فعلت وإلا ضربت عنقك فقال الرضا \" ع \" قد نهاني الله عز وجل ان القى بيدي إلى التهلكة فإن كان الامر على هذا فافعل ما بدا لك وانا أقبل ذلك على أن لا أولى أحدا ولا أعزل أحدا ولا انقض رسما ولا سنة وأكون في الامر بعيدا مشيرا فرضى منه بذلك وجعله ولى عهده على كراهة منه \" ع \" لذلك."
+    },
+    {
+      "id": "v1-c173-h2",
+      "chapterId": "v1-c173",
+      "number": 2,
+      "globalNumber": 412,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر رضي الله عنه قال حدثنا جعفر بن محمد ابن مسعود، عن أبيه قال حدثنا محمد بن نصير، عن الحسن بن موسى قال روى أصحابنا عن الرضا \" ع \" أنه قال له رجل أصلحك الله كيف صرت إلى ما صرت إليه من المأمون فكان أنكر ذلك عليه فقال له أبو الحسن \" ع \" يا هذا إنما أفضل النبي أو الوصي؟ فقال لا بل النبي قال فأيما أفضل مسلم أو مشرك؟ قال لا بل مسلم قال فان العزيز عزيز مصر كان مشركا وكان يوسف \" ع \" نبيا وان المأمون مسلم وانا وصى ويوسف سأل العزيز ان يوليه حين قال اجعلني على خزائن الأرض انى حفيظ عليم والمأمون أجبرني ما أنا فيه وقال \" ع \" في قوله تعالى (اجعلني على خزائن الأرض انى حفيظ عليم) قال حافظ لما في يدي عالم بكل لسان."
+    },
+    {
+      "id": "v1-c173-h3",
+      "chapterId": "v1-c173",
+      "number": 3,
+      "globalNumber": 413,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن زياد الهمداني رحمه الله قال حدثنا علي بن إبراهيم بن هاشم عن أبيه عن الريان بن الصلت قال دخلت على علي موسى بن الرضا \" ع \" فقلت له يا بن رسول الله ان الناس يقولون انك قبلت ولاية العهد مع اظهارك الزهد في الدنيا فقال \" ع \" قد علم الله كراهتي لذلك فلما خيرت بين قبول ذلك وبين القتل اخترت القبول على القتل ويحهم أما علموا ان يوسف \" ع \" كان نبيا رسولا فلما دفعته الضرورة إلى تولى خزائن العزيز قال له اجعلني على خزائن الأرض انى حفيظ عليم ودفعتني الضرورة إلى قبول ذلك على اكراه وإجبار بعد الاشراف على الهلاك على انى ما دخلت في هذا الامر إلا دخول خارج منه فإلى الله المشتكى وهو المستعان."
+    },
+    {
+      "id": "v1-c174-h1",
+      "chapterId": "v1-c174",
+      "number": 1,
+      "globalNumber": 414,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبو الطيب الحسين بن أحمد بن محمد اللؤلؤي قال: حدثنا علي ابن محمد بن ماجيلويه قال حدثنا أحمد بن محمد بن خالد البرقي قال أخبرنا الريان ابن شبيب خال المعتصم أخو ماردة ان المأمون لما أراد أن يأخذ البيعة لنفسه بإمرة المؤمنين ولأبي الحسن علي بن موسى الرضا \" ع \" بولاية العهد وللفضل بن سهل بالوزارة أمر بثلاث كراسي تنصب لهم فلما قعدوا عليها اذن للناس فدخلوا يبايعون فكانوا يصفقون بايمانهم على ايمان الثلاثة من أعلى الابهام إلى أعلى الخنصر ويخرجون حتى بايع آخر الناس فتى من الأنصار فصفق بيمينه من الخنصر إلى أعلى الابهام فتبسم أبو الحسن \" ع \" ثم قال: كل من بايعنا بايع بفسخ البيعة غير هذا الفتى فإنه بايعنا بعقدها فقال المأمون وما فسخ البيعة من عقدها قال أبو الحسن عليه السلام عقد البيعة هو من أعلى الخنصر إلى أعلى الابهام وفسخها من أعلى الابهام إلى أعلى الخنصر قال فماج الناس في ذلك وأمر المأمون بإعادة الناس إلى البيعة على ما وصفه أبو الحسن \" ع \" وقال: الناس كيف يستحق الإمامة من لا يعرف عقد البيعة ان من علم لاولى بها ممن لا يعلم، قال: فحمله ذلك على ما فعله من سمه."
+    },
+    {
+      "id": "v1-c174-h2",
+      "chapterId": "v1-c174",
+      "number": 2,
+      "globalNumber": 415,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا الحسين بن إبراهيم بن هشام المؤدب وعلي بن عبد الله الوراق وأحمد بن زياد بن جعفر الهمداني رضي الله عنهم قالوا: حدثنا علي بن إبراهيم بن هاشم، عن أبيه عن محمد بن سنان قال: كنت عند مولاي الرضا \" ع \" بخراسان وكان المأمون يقعده على يمينه إذا قعد للناس يوم الاثنين ويوم الخميس فرفع إلى المأمون ان رجلا من الصوفية سرق فامر باحضاره فلما نظر إليه وجده متقشفا بين عينيه اثر السجود فقال سواة لهذه الآثار الجميلة وهذا الفعل القبيح تنسب إلى السرقة مع ما أرى من جميع آثارك وظاهرك قال: فقال ذلك اضطرارا لا اختيارا حين منعتني حقي من الخمس والفئ قال المأمون: وأي حق لك في الخمس والفي؟ قال إن الله تعالى قسم الخمس ستة أقسام فقال: (واعلموا إنما غنمتم من شئ فان لله خمسة وللرسول ولذي القربى واليتامى والمساكين وابن السبيل ان كنتم آمنتم بالله وما أنزلنا على عبدنا يوم الفرقان يوم التقى الجمعان) وقسم الفئ على ستة أسهم فقال الله تعالى: (ما أفاء الله على رسوله من أهل القرى فلله وللرسول ولذي القربى واليتامى والمساكين وابن السبيل كيلا يكون دولة بين الأغنياء منكم) فمنعتني حقي وانا ابن السبيل منقطع بي ومسكين لا ارجع إلى شئ ومن حملة القرآن فقال المأمون: أعطل حدا من حدود الله وحكما من أحكامه في السارق من أجل أساطير هذه؟ فقال الصوفي إبدأ بنفسك فطهرها ثم طهر غيرك وأقم حد الله عليها، فالتفت المأمون إلى أبى الحسن \" ع \" فقال: ما يقول؟ فقال إنه يقول سرقت فسرق، فغضب المأمون غضبا شديدا ثم قال للصوفي والله لأقطعنك فقال الصوفي أتقطعني وأنت عبد لي فقال: المأمون ويلك ومن أين صرت عبدا؟ لك قال لان أمك اشتريت من مال المسلمين فأنت عبد لمن في المشرق والمغرب حتى يعتقوك وأنا لم أعتقك ثم بلعت الخمس بعد ذلك فلا أعطيت آل الرسول حقا ولا أعطيتني ونظرائي حقا، وأخرى ان الخبيث لا يطهر خبيثا إنما يطهره طاهر، ومن في جنبه الحد فلا يقيم الحدود على غيره حتى يبدأ بنفسه أما سمعت الله تعالى يقول: (أتأمرون الناس بالبر وتنسون أنفسكم وأنتم تتلون الكتاب أفلا تعقلون) فالتفت المأمون إلى أبى الحسن \" ع \" فقال ما ترى في أمره؟ فقال \" ع \": قل فلله الحجة البالغة وهي التي تبلغ الجاهل فيعلمها بجهله كما يعلمها العالم بعلمه والدنيا والآخرة قايمتان بالحجة وقد احتج الرجل بالقرآن فأمر المأمون عند ذلك باطلاق الصوفي واحتجب عن الناس واشتغل بابى الحسن \" ع \" حتى سمه فقتله وقتل الفضل بن سهل وجماعة من الشيعة."
+    },
+    {
+      "id": "v1-c177-h1",
+      "chapterId": "v1-c177",
+      "number": 1,
+      "globalNumber": 416,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن إبراهيم بن إسحاق الطالقاني رضي الله عنه قال كنت عند الشيخ أبى القاسم الحسين بن روح قدس الله روحه مع جماعة فيهم علي بن عيسى القصرى فقام إليه رجل فقال له: أريد أسألك عن شئ فقال له: سل عما بدا لك فقال الرجل أخبرني عن الحسين بن علي عليهما السلام أهو ولى الله؟ قال: نعم قال أخبرني عن قاتله لعنه الله أهو عدو الله؟ قال: نعم، قال الرجل: فهل يجوز أن يسلط الله عدوه على وليه فقال له أبو القاسم قدس الله روحه أفهم عنى ما أقول لك اعلم أن الله تعالى لا يخاطب الناس بشهادة العيان ولا يشافههم بالكلام ولكنه عز وجل بعث إليهم رسولا من أجناسهم وأصنافهم بشرا مثلهم فلو بعث إليهم رسلا من غير صنفهم وصورهم لنفروا عنهم ولم يقبلوا منهم فلما جاؤوهم وكانوا من جنسهم يأكلون الطعام ويمشون في الأسواق قالوا لهم أنتم مثلنا فلا نقبل منكم حتى تأتون بشئ نعجز أن نأتي بمثله فنعلم انكم مخصوصون دوننا بما لا نقدر عليه فجعل الله تعالى لهم المعجزات التي يعجز الخلق عنها فمنهم من جاء بالطوفان بعد الانذار والاعذار فغرق جميع من طغى وتمرد ومنهم من القى في النار فكانت عليه بردا وسلاما ومنهم من أخرج من الحجر الصلد ناقة وأجرى في ضرعها لبنا ومنهم من فلق له البحر وفجر له من الحجر العيون وجعل له العصا اليابسة ثعبانا فتلقف ما يأفكون ومنهم من أبرء الأكمه والأبرص وأحيى الموتى بإذن الله تعالى وأنبأهم بما يأكلون وما يدخرون في بيوتهم ومنهم من انشق له القمر وكلمته البهائم مثل البعير والذئب وغير ذلك فلما أتوا بمثل ذلك وعجز الخلق من أممهم عن أن يأتوا بمثله كان من تقدير الله تعالى ولطفه بعباده وحكمته ان جعل أنبيائه مع هذه المعجزات في حال غالبين، وفي أخرى مغلوبين، وفي حال قاهرين، وفي حال مقهورين، ولو جعلهم عز وجل في جميع أحوالهم غالبين وقاهرين ولم يبتلهم ولم يمتحنهم لأتخذهم الناس آلهة من دون الله تعالى ولما عرف فضل صبرهم على البلاء والمحن والاختيار ولكنه عز وجل جعل أحوالهم في ذلك كأحوال غيرهم ليكونوا في حال المحنة والبلوى صابرين وفي حال العافية والظهور على الأعداء شاكرين ويكونوا في جميع أحوالهم متواضعين غير شامخين ولا متجبرين، وليعلم العباد أن لهم عليهم السلام إلها هو خالقهم ومدبرهم فيعبدوه ويطيعوا رسله وتكون حجة الله تعالى ثابتة على من تجاوز الحد فيهم وادعى لهم الربوبية أو عاند وخالف وعصى وجحد بما أتت به الأنبياء والرسل وليهلك من هلك عن بينة ويحيى من حيى عن بينة. قال محمد بن إبراهيم بن إسحاق رضي الله عنه: فعدت إلى الشيخ أبى القاسم الحسين بن روح قدس الله روحه من الغد وانا قول في نفسي أتراه ذكر ما ذكر لنا يوم أمس من عند نفسه فابتدأني فقال لي يا محمد بن إبراهيم لان أخر من السماء فتخطفني الطير أو تهوى بي الريح في مكان سحيق أحب إلي من أن أقول في دين الله تعالى ذكره برأيي ومن عند نفسي بل ذلك عن الأصل ومسموع عن الحجة صلوات الله وسلامه عليه."
+    },
+    {
+      "id": "v1-c179-h1",
+      "chapterId": "v1-c179",
+      "number": 1,
+      "globalNumber": 417,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه رضي الله عنه، عن أبيه، عن أبيه أحمد بن أبي عبد الله البرقي عن محمد بن أبي عمير عن أبان وغيره عن أبي عبد الله \" ع \" قال: قال رسول الله صلى الله عليه وآله لابد للغلام من غيبة فقيل له ولم يا رسول الله قال: يخاف القتل."
+    },
+    {
+      "id": "v1-c179-h2",
+      "chapterId": "v1-c179",
+      "number": 2,
+      "globalNumber": 418,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن محمد بن يحيى العطار عن أبيه عن محمد بن أحمد بن يحيى عن أحمد بن الحسين بن عمر بن محمد بن عبد الله عن مروان الأنباري قال: خرج من أبى جعفر \" ع \" ان الله إذا كره لنا جوار قوم نزعنا من بين أظهرهم."
+    },
+    {
+      "id": "v1-c179-h3",
+      "chapterId": "v1-c179",
+      "number": 3,
+      "globalNumber": 419,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا عبد الله بن جعفر، عن أحمد بن هلال، عن عبد الرحمان بن أبي نجران عن فضالة بن أيوب عن سدير قال: سمعت أبا عبد الله \" ع \" يقول: إن في القائم سنة من يوسف قلت كأنك تذكر خبره أو غيبته قال لي وما تنكر من هذه الأمة أشباه الخنازير ان اخوة يوسف كانوا أسباطا أولاد أنبياء تاجروا بيوسف وباعوه وخاطبوه وهم اخوته وهو أخوهم فلم يعرفوه حتى قال لهم يوسف: انا يوسف فما تنكر هذه الأمة الملعونة أن يكون الله عز وجل في وقت من الأوقات يريد أن يستر حجته لقد كان يوسف أحب إليه من ملك مصر وكان بينه وبين والده مسيرة ثمانية عشر يوما فلو أراد الله عز وجل ان يعرف مكانه لقدر على ذلك والله لقد سار يعقوب وولده عند البشارة تسعة أيام من بدوهم إلى مصر فما تنكر هذه الأمة أن يكون الله ان يفعل بحجته ما فعل بيوسف وأن يكون يسير في أسواقهم ويطأ بسطهم وهم لا يعرفونه حتى يأذن الله عز وجل ان يعرفهم نفسه كما أذن ليوسف حين قال: هل علمتم ما فعلتم بيوسف وأخيه إذ أنتم جاهلون قالوا: إنك لانت يوسف، قال: أنا يوسف وهذا أخي. وقد أخرجت الاخبار التي رويتها في هذا المعنى في كتاب (الغيبة). 4 - أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن الحسن بن عيسى بن محمد بن علي بن جعفر، عن جده محمد بن علي بن جعفر، عن أخيه موسى بن جعفر \" ع \" قال: إذا فقد الخامس من ولد السابع فالله الله في أديانكم لا يزيلكم أحد عنها، يا بنى انه لابد لصاحب هذا الامر من غيبته حتى يرجع عن هذا الامر من كان يقول به إنما هي محنة من الله عز وجل امتحن بها خلقه ولو علم آباءكم وأجدادكم دينا أصح من هذا لاتبعوه، فقلت يا سيدي من الخامس من ولد السابع؟ قال يا بني عقولكم تصغر عن هذا، وأحلامكم تضيق عن حمله، ولكن ان تعيشوا فسوف تدركوه."
+    },
+    {
+      "id": "v1-c179-h4",
+      "chapterId": "v1-c179",
+      "number": 5,
+      "globalNumber": 420,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا محمد بن أحمد العلوي، عن أبي هاشم الجعفري قال: سمعت أبا الحسن العسكري \" ع \" يقول: الخلف بن بعدي الحسن ابني فكيف لكم بالخلف من بعد الخلف قلت: ولم؟ جعلني الله فداك فقال لأنكم لا ترون شخصه ولا يحل لكم ذكره باسمه، قلت فكيف نذكره فقال: قولوا الحجة من آل محمد صلوات الله وسلامه عليه."
+    },
+    {
+      "id": "v1-c179-h5",
+      "chapterId": "v1-c179",
+      "number": 6,
+      "globalNumber": 421,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن إبراهيم بن إسحاق رضي الله عنه قال: حدثنا أحمد بن محمد الهمداني قال: حدثنا علي بن الحسن بن علي بن فضال، عن أبيه عن أبي الحسن علي ابن موسى الرضا \" ع \" أنه قال كأني بالشيعة عند فقدهم الثالث من ولدي يطلبون المرعى فلا يجدونه، قلت له: ولم ذلك يا بن رسول الله؟ قال: لان إمامهم يغيب عنهم فقلت ولم؟ قال: لئلا يكون في عنقه لاحد حجة إذا قام بالسيف."
+    },
+    {
+      "id": "v1-c179-h6",
+      "chapterId": "v1-c179",
+      "number": 7,
+      "globalNumber": 422,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر العلوي رضي الله عنه قال: حدثنا جعفر بن مسعود وحيدر بن محمد السمرقندي جميعا قالا: حدثنا محمد بن مسعود قال: حدثنا جبرئيل بن أحمد عن موسى بن جعفر البغدادي قال: حدثني الحسن بن محمد الصيرفي، عن حنان بن سدير، عن أبيه عن أخيه عبد الله \" ع \" قال: قال: إن للقايم منا غيبة يطول أمدها فقلت له ولم ذاك يا بن رسول الله؟ قال: إن الله عز وجل أبى إلا أن يجرى فيه سنن الأنبياء عليهم السلام في غيباتهم وانه لا بد له يا سدير من استيفاء مدد غيباتهم قال الله عز وجل (لتركبن طبقا عن طبق) أي سننا على سنن من كان قبلكم."
+    },
+    {
+      "id": "v1-c179-h7",
+      "chapterId": "v1-c179",
+      "number": 8,
+      "globalNumber": 423,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا عبد الواحد بن محمد بن عبدوس النيسابوري العطار رحمه الله قال: حدثنا علي بن محمد بن قتيبة النيسابوري قال: حدثنا حمدان بن سليمان النيسابوري قال: حدثنا أحمد بن عبد الله بن جعفر المدايني، عن عبد الله بن الفضل الهاشمي قال: سمعت الصادق جعفر بن محمد \" ع \" يقول: إن لصاحب هذا الامر غيبة لابد منها يرتاب فيها كل مبطل فقلت له ولم جعلت فداك؟ قال لأمر لم يؤذن لنا في كشفه لكم قلت فما وجه الحكمة في غيبته؟ قال وجه الحكمة في غيبته، وجه الحكمة في غيبات من تقدمه من حجج الله تعالى ذكره ان وجه الحكمة في ذلك لا ينكشف إلا بعد ظهوره، كما لا ينكشف وجه الحكمة لما أتاه الخضر \" ع \" من خرق السفينة، وقتل الغلام، وإقامة الجدار لموسى \" ع \" إلا وقت افتراقهما يا بن الفضل: ان هذا الامر أمر من أمر الله وسر من سر الله وغيب من غيب الله ومتى علمنا أنه عز وجل حكيم صدقنا بان أفعاله كلها حكمة وإن كان وجهها غير منكشف لنا."
+    },
+    {
+      "id": "v1-c179-h8",
+      "chapterId": "v1-c179",
+      "number": 9,
+      "globalNumber": 424,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا عبد الواحد بن محمد بن عبدوس النيسابوري العطار رحمه الله قال: حدثنا علي بن محمد بن قتيبة، عن حمدان بن سليمان عن محمد بن الحسين عن ابن محبوب عن علي بن رياب عن زرارة قال سمعت أبا جعفر \" ع \" يقول إن للقايم غيبة قبل ظهوره قلت ولم؟ قال يخاف وأومى بيده إلى بطنه قال زرارة يعنى القتل. وقد أخرجت ما رويته من الاخبار في هذا المعنى في كتاب (كمال الدين وتمام النعمة) في إثبات الغيبة وكشف الحيرة."
+    },
+    {
+      "id": "v1-c180-h1",
+      "chapterId": "v1-c180",
+      "number": 1,
+      "globalNumber": 425,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن هارون الفامي رضي الله عنه قال: حدثنا محمد بن عبد الله ابن جعفر الحميري قال: حدثني أبي عن هارون بن مسلم عن مسعدة بن صدقة، عن الصادق جعفر بن محمد، عن أبيه عن آبائه عليهم السلام ان رسول الله صلى الله عليه وآله قال: إن الله عز وجل إذا رأى أهل قرية قد أسرفوا في المعاصي وفيها ثلاث نفر من المؤمنين ناداهم جل جلاله وتقدست أسماؤه يا أهل معصيتي لولا فيكم من المؤمنين المتحابين بجلالي العامرين بصلاتهم ارضى ومساجدي والمستغفرين بالاسحار خوفا منى لانزلت بكم عذابي ثم لا أبالي."
+    },
+    {
+      "id": "v1-c181-h1",
+      "chapterId": "v1-c181",
+      "number": 1,
+      "globalNumber": 426,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أخبرني أبو الهيثم عبد الله محمد قال: أخبرنا محمد بن علي بن يزيد الصايغ قال: حدثنا سعيد بن منصور قال: حدثنا سفيان عن الزهري عن سعيد بن المسيب عن أبي هريرة قال: قال رسول الله صلى الله عليه وآله إذا اشتد الحر فابردوا بالصلاة فان الحر من فيح جهنم واشتكت النار إلى ربها فان لها في النفسين نفسا في الشتاء ونفسا في الصيف، فشدة ما تجدون من الحر من فيحها، وما تجدون من البرد من زمهريرها. قال مصنف هذا الكتاب، معنى قوله: فابردوا بالصلاة أي عجلوا بها وهو مأخوذ من البريد، وتصديق ذلك ما روى أنه ما من صلاة يحضر وقتها إلا نادى ملك قوموا إلى نيرانكم التي أوقدتموها على ظهوركم فاطفئوها بصلاتكم."
+    },
+    {
+      "id": "v1-c182-h1",
+      "chapterId": "v1-c182",
+      "number": 1,
+      "globalNumber": 427,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا إبراهيم بن مهزيار، عن أخيه علي عن حماد بن عيسى عن إبراهيم بن عمر باسناده يرفعه إلى علي بن أبي طالب \" ع \" انه كان يقول: إن أفضل ما توسل به المتوسلون الايمان بالله ورسوله والجهاد في سبيل الله وكلمة الاخلاص فإنها الفطرة وتمام الصلاة فإنها الملة وايتاء الزكاة فإنها من فرايض الله وصوم رمضان فإنه جنة من عذابه وحج البيت فإنه منفاة للفقر ومدحضة للذنب وصلة الرحم فإنه مثراة للمال ومنساة للأجل وصدقة السر فإنها تطفى الخطيئة وتطفئ غضب الرب وصنايع المعروف فإنها تدفع ميتة السوء وتقى مصارع الهوان ألا فتصدقوا فان الله مع من تصدق وجانبوا الكذب فان الكذب مجانب الايمان ألا ان الصادق على شفا منجاة وكرامة ألا وان الكاذبين على شفا مخزاة وهلكة ألا وقولوا خيرا تعرفوا به واعلموا به تكونوا من أهله وأدوا الأمانة إلى من إئتمنكم عليها وصلوا أرحام من قطعكم وعودوا بالفضل على من سألكم."
+    },
+    {
+      "id": "v1-c182-h2",
+      "chapterId": "v1-c182",
+      "number": 2,
+      "globalNumber": 428,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن موسى بن المتوكل رضي الله عنه قال: حدثنا علي بن الحسين السعد آبادي عن أحمد بن عبد الله البرقي عن إسماعيل بن مهران، عن أحمد بن محمد بن جابر عن زينب بنت على قالت: قالت فاطمة عليها السلام في خطبتها: (لله فيكم عهد قدمه إليكم، وبقية استخلفها عليكم كتاب الله بينة بصائره وآي منكشفة سرايره، وبرهان متجلية ظواهره، مديم للبرية استماعه، وقايد إلى الرضوان اتباعه، ومؤد إلى النجاة أشياعه فيه تبيان حجج الله المنيرة ومحارمه المحرمة، وفضائله المدونة، وجمله الكافية، ورخصه الموهوبة وشرايعه المكتوبة وبيناته الجلية، ففرض الايمان تطهيرا من الشرك، والصلاة تنزيها عن الكبر والزكاة زيادة في الرزق والصيام تثبيتا للاخلاص، والحج تسنية للدين، والعدل تسكينا للقلوب والطاعة نظاما للملة، والإمامة لما من الفرقة، والجهاد عزا للاسلام والصبر معونة على الاستيجاب، والامر بالمعروف مصلحة للعامة، وبر الوالدين وقاية عن السخط وصلة الأرحام منماة للعدد والقصاص حقنا للدماء والوفاء للنذر تعرضا للمغفرة، وتوفيه المكائيل والموازين تغييرا للبخسة، واجتناب قذف المحصنات حجبا عن اللعنة، ومجانبة السرقة إيجابا للعفة واكل أموال اليتامى إجارة من الظلم، والعدل في الاحكام ايناسا للرعية. وحرم الله عز وجل الشرك إخلاصا للربوبية فاتقوا الله حق تقاته فيما أمركم به وانتهوا عما نهاكم عنه)."
+    },
+    {
+      "id": "v1-c182-h3",
+      "chapterId": "v1-c182",
+      "number": 3,
+      "globalNumber": 429,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أخبرني علي بن حاتم قال: حدثنا محمد بن أسلم قال: حدثني عبد الجليل الباقلاني قال: حدثني الحسن بن موسى الخشاب قال حدثني عبد الله بن محمد العلوي عن رجال من أهل بيته عن زينب بنت علي، عن فاطمة عليها السلام بمثله."
+    },
+    {
+      "id": "v1-c182-h4",
+      "chapterId": "v1-c182",
+      "number": 4,
+      "globalNumber": 430,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "وأخبرني علي بن حاتم أيضا قال حدثني محمد بن أبي عمير قال: حدثني محمد بن عمارة قال: حدثني محمد بن إبراهيم المصري قال: حدثني هارون بن يحيى الناشب قال: حدثنا عبيد الله بن موسى العبسي عن عبيد الله بن موسى العمري عن حفص الأحمر، عن زيد بن علي عن عمته زينب بنت علي، عن فاطمة عليها السلام بمثله، وزاد بعضهم على بعض في اللفظ."
+    },
+    {
+      "id": "v1-c182-h5",
+      "chapterId": "v1-c182",
+      "number": 5,
+      "globalNumber": 431,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "وأخبرني علي بن حاتم قال: حدثنا أحمد بن علي العبدي قال: حدثنا الحسن بن إبراهيم الهاشمي، قال إسحاق بن إبراهيم الديري قال حدثنا عبد الرزاق ابن همام عن معمر عن قتادة عن أنس بن مالك قال: قال رسول الله صلى الله عليه وآله جاءني جبرئيل فقال لي يا أحمد الاسلام عشرة أسهم وقد خاب من لا سهم له فيها أولها شهادة ان لا إله إلا الله وهي الكعبة. والثانية الصلاة وهي الطهر. والثالثة الزكاة وهي الفطرة. والرابعة الصوم وهي الجنة. والخامسة الحج وهي الشريعة. والسادسة الجهاد وهو العز. والسابعة الامر بالمعروف وهو الوفاء. والثامنة النهى عن المنكر وهي الحجة. والتاسعة الجماعة وهي الألفة. والعاشرة الطاعة وهي العصمة. قال حبيبي جبرئيل ان مثل الدين كمثل شجرة ثابتة، الايمان أصلها والصلاة عروقها، والزكاة ماؤها والصوم سعفها وحسن الخلق ورقها، والكف عن المحارم ثمرها فلا تكمل شجرة إلا بالثمر كذلك الايمان لا يكمل إلا بالكف عن المحارم."
+    },
+    {
+      "id": "v1-c182-h6",
+      "chapterId": "v1-c182",
+      "number": 6,
+      "globalNumber": 432,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد رحمه الله: قال حدثنا محمد بن يعقوب عن علي بن محمد عن إسحاق بن إسماعيل النيسابوري ان العالم كتب إليه يعنى الحسن بن علي \" ع \" ان الله تعالى بمنه ورحمته لما فرض عليكم الفرائض لم يفرض ذلك عليكم لحاجة منه إليه بل رحمة منه إليكم لا إله إلا هو ليميز الخبيث من الطيب وليبتلي ما في صدوركم وليمحص ما في قلوبكم ولتتسابقوا إلى رحمته، ولتتفاضل منازلكم في جنته ففوض عليكم الحج والعمرة وإيقام الصلاة وإيتاء الزكاة والصوم والولاية وجعل لكم بابا لتفتحوا به أبواب الفرايض، ومفتاحا إلى سبيله، ولولا محمد صلى الله عليه وآله والأوصياء من ولده كنتم حيارى كالبهائم لا تعرفون فرضا من الفرايض وهل تدخل قرية إلا من بابها، فلما من الله عليكم بإقامة الأولياء بعد نبيكم صلى الله عليه وآله قال الله عز وجل (اليوم أكملت لكم دينكم وأتممت عليكم نعمتي ورضيت لكم الإسلام دينا) وفرض عليكم لأوليائه حقوقا فأمركم بأدائها إليهم ليحل لكم ما وراء ظهوركم من أزواجكم وأموالكم ومأكلكم ومشربكم ويعرفكم بذلك البركة والنماء والثروة وليعلم من يطيعه منكم بالغيب وقال الله تبارك وتعالى (قل لا أسئلكم عليه اجرا إلا المودة في القربى) فاعلموا ان من يبخل فإنما يبخل على نفسه ان الله هو الغني وأنتم الفقراء إليه لا إله إلا هو فاعملوا من بعد ما شئتم فسيرى الله عملكم ورسوله والمؤمنون ثم تردون إلى عالم الغيب والشهادة فينبئكم بما كنتم تعملون والعاقبة للمتقين والحمد لله رب العالمين."
+    },
+    {
+      "id": "v1-c182-h7",
+      "chapterId": "v1-c182",
+      "number": 7,
+      "globalNumber": 433,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه رحمه الله عن عمه محمد بن أبي القاسم عن يحيى بن علي الكوفي عن محمد بن سنان عن صباح المدايني عن المفضل بن عمر أن أبا عبد الله \" ع \" كتب إليه كتابا فيه ان الله تعالى لم يثبت نبيا قط يدعو إلى معرفة الله ليس معها طاعة في أمر ولانهى وإنما يقبل الله من العباد العمل بالفرايض التي فرضها الله على حدودها مع معرفة من دعا إليه ومن أطاع حرم الحرام ظاهره وباطنه وصلى وصام وحج واعتمر وعظم حرمات الله كلها ولم يدع منها شيئا وعمل بالبر كله ومكارم الأخلاق كلها و تجنب سيئها، ومن زعم أنه يحل الحلال ويحرم الحرام بغير معرفة النبي صلى الله عليه وآله لم يحل الله حلالا ولم يحرم له حراما وان من صلى وزكى وحج واعتمر وفعل كله بغير معرفة من افترض الله عليه طاعته فلم يفعل شيئا من ذلك لم يصل ولم يصم ولم يزك ولم يحج ولم يعتمر ولم يغتسل من الجنابة ولم يتطهر ولم يحرم لله وليس له صلاة وان ركع وان سجد ولا له زكاة ولا حج وإنما ذلك كله يكون بمعرفة رجل من الله تعالى على خلقته بطاعته وأمر بالأخذ عنه فمن عرفه واخذ عنه أطاع الله ومن زعم أن ذلك إنما هي المعرفة وانه إذا عرف اكتفى بغير طاعة فقد كذب واشرك وإنما قيل اعرف واعمل ما شئت من الخير فإنه لا يقبل منك ذلك بغير معرفة فإذا عرفت فاعمل لنفسك ما شئت من الطاعة قل أو كثر فإنه مقبول منك."
+    },
+    {
+      "id": "v1-c182-h8",
+      "chapterId": "v1-c182",
+      "number": 8,
+      "globalNumber": 434,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه عن عمه محمد بن أبي القاسم عن أحمد بن أبى عبد الله عن أبي الحسن علي بن الحسين البرقي عن عبد الله بن جبلة عن معاوية ابن عمار عن الحسن بن عبد الله عن آبائه عن جده الحسن بن علي بن أبي طالب صلى الله عليه وآله قال جاء نفر من اليهود إلى رسول الله صلى الله عليه وآله فسأله اعلمهم فقال له أخبرني عن تفسير سبحان الله والحمد لله ولا إله إلا الله والله أكبر فقال النبي صلى الله عليه وآله علم الله عز وجل ان بني آدم يكذبون على الله عز وجل فقال سبحان الله براءة مما يقولون، وأما قوله الحمد لله فإنه علم أن العباد لا يؤدون شكر نعمته فحمد نفسه قبل ان يحمده العباد وهو أول كلام لولا ذلك لما أنعم الله تعالى على أحد بنعمته وقوله لا إله إلا الله - يعني وحدانيته - لا يقبل الأعمال إلا بها وهي كلمة التقوى يثقل الله بها الموازين يوم القيامة وأما قوله الله أكبر فهي كلمة أعلى الكلمات وأحبها إلى الله عز وجل يعنى انه ليس شئ أكبر منه ولا تصح الصلاة إلا بها لكرامته على الله عز وجل وهو الاسم الأعز الأكرم، قال اليهودي صدقت يا محمد فما جزاء قائلها قال: إذا قال العبد سبحان الله سبح معه ما دون العرش فيعطى قايلها عشر أمثالها وإذا قال الحمد لله أنعم الله عليه بنعم الدنيا موصولا بنعم الآخرة وهي الكلمة التي يقولها أهل الجنة إذا دخلوها وينقطع الكلام الذي يقولونه في الدنيا ما خلا الحمد لله وذلك قوله تعالى (دعواهم فيها سبحانك اللهم وتحيتهم فيها سلام وآخر دعواهم ان الحمد لله رب العالمين) وأما قوله لا إلا إلا الله فثمنها الجنة وذلك قول الله تعالى هل جزاء الاحسان إلا الاحسان قال هل جزاء من قال لا إله إلا الله إلا الجنة، فقال اليهودي صدقت يا محمد."
+    },
+    {
+      "id": "v1-c182-h9",
+      "chapterId": "v1-c182",
+      "number": 9,
+      "globalNumber": 435,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثني عبد الواحد بن محمد بن عبدوس النيسابوري العطار قال حدثني أبو الحسن علي بن محمد بن قتيبة النيسابوري قال قال أبو محمد الفضل بن شاذان النيسابوري ان سأل سائل فقال أخبرني هل يجوز ان يكلف الحكيم عبده فعلا من الأفاعيل لغير علة ولا معنى؟ قيل له لا يجوز ذلك لأنه حكيم غير عابث ولا جاهل. فان قال قائل: فأخبرني لم كلف الخلق؟ قيل لعلل فان قال فأخبرني عن تلك العلل معروفة موجودة هي أم غير معروفة ولا موجودة؟ قيل بل هي معروفة موجودة عند أهلها فان قال قائل أتعرفونها أنتم أم لا تعرفونها؟ قيل لهم منها ما نعرفه ومنها مالا نعرفه فان قال قائل فما أول الفرايض قيل الاقرار بالله وبرسوله وحجته وبما جاء من عند الله فأن قال قائل لم أمر الخلق بالاقرار بالله وبرسوله وحجته وبما جاء من عند الله قيل لعلل كثيرة منها ان من لم يقر بالله لم يتجنب معاصيه ولم ينته عن ارتكاب الكبائر ولم يراقب أحدا فيما يشتهى ويستلذ من الفساد والظلم وإذا فعل الناس هذه الأشياء وارتكب كل انسان ما يشتهى ويهواه من غير مراقبة لاحد كان في ذلك فساد الخلق أجمعين ووثوب بعضهم على بعض فغصبوا الفروج والأموال وأباحوا الدماء والسبي وقتل بعضهم بعضا من غير حق ولا جرم فيكون في ذلك خراب الدنيا وهلاك الخلق وفساد الحرث والنسل ومنها ان الله عز وجل حكيم ولا يكون الحكيم ولا يوصف بالحكمة الا الذي يحظر الفساد ويأمر بالصلاح ويزجر عن الظلم وينهى عن الفواحش ولا يكون حظر الفساد والامر بالصلاح والنهى عن الفواحش الا بعد الاقرار بالله ومعرفة الامر والناهي فلو ترك الناس بغير اقرار بالله ولا معرفة لم يثبت أمر بصلاح ولا نهى عن فساد إذ لا آمر ولا ناهى ومنها انا قد وجدنا الخلق قد يفسدون بأمور باطنة مستورة عن الخلق فلولا الاقرار بالله وخشيته بالغيب لم يكن أحد إذا خلا بشهوته وإرادته يراقب أحدا في ترك معصية وانتهاك حرمة وارتكاب كبير إذا كان فعله ذلك مستورا عن الخلق بغير مراقب لاحد فكان يكون في ذلك هلاك الخلق أجمعين فلم يكن قوام الخلق وصلاحهم إلا بالاقرار منهم بعليم خبير يعلم السر وأخفى آمر بالصلاح ناه عن الفساد ولا يخفى عليه خافية ليكون في ذلك انزجار لهم يخلون به من أنواع الفساد فان قال قائل: فلم وجب عليكم معرفة الرسل والاقرار بهم والاذعان لهم بالطاعة؟ قيل له لأنه لما لم يكتف في خلقهم وقواهم ما يثبتون به لمباشرة الصانع تعالى حتى يكلمهم ويشافههم لضعفهم وعجزهم وكان الصانع متعاليا عن أن يرى ويباشر وكان ضعفهم وعجزهم عن ادراكه ظاهرا لم يكن يدلهم من رسول بينه وبينهم معصوم يؤدى إليهم أمره ونهيه وأدبه ويفقهم على ما يكون به اجتلاب منافعهم ودفع مضارهم إذ لم يكن في خلقهم ما يعرفون به ما يحتاجون إليه من منافعهم ومضارهم فلو لم يجب عليهم معرفته وطاعته لم يكن لهم في مجئ الرسول منفعة ولا سد حاجة ولكان يكون اتيانه عبثا لغير منفعة ولاصلاح وليس هذا من صفة الحكيم الذي اتقن كل شئ. فان قال قائل: ولم جعل أولي الأمر وأمر بطاعتهم؟ قيل لعلل كثيرة. منها: ان الخلق لما وقفوا على حد محدود وأمروا ان لا يتعدوا تلك الحدود لما فيه من فسادهم لم يكن يثبت ذلك ولا يقوم إلا بأن يجعل عليهم فيها أمينا يأخذهم بالوقت عندما أبيح لهم ويمنعهم من التعدي على ما حظر عليهم لأنه لو لم يكن ذلك لكان أحد لا يترك لذته ومنفعته لفساد غيره فجعل عليهم قيم يمنعهم من الفساد ويقيم فيهم الحدود والاحكام ومنها انا لا نجد فرقة من الفرق ولا ملة من الملل بقوا وعاشوا إلا بقيم ورئيس لما لا بدلهم منه في أمر الدين والدنيا فلم يجز في حكمه الحكيم ان يترك الخلق مما يعلم أنه لابد لهم من ولا قوام لهم إلا به فيقاتلون به عدوهم ويقسمون به فيئهم ويقيمون به جماعتهم ويمنع ظالمهم من مظلومهم. ومنها: انه لو لم يجعل لهم إماما قيما أمينا حافظا مستودعا لدرست الملة وذهب الدين وغيرت السنن والاحكام ولزاد فيه المبتدعون ونقص منه الملحدون وشبهوا ذلك على المسلمين إذ قد وجدنا الخلق منقوصين محتاجين غير كاملين مع اختلافهم واختلاف أهوائهم وتشتت حالاتهم فلو لم يجعل فيها قيما حافظا لما جاء به الرسول الأول لفسدوا على نحو ما بيناه وغيرت الشرايع والسنن والاحكام والايمان وكان في ذلك فساد الخلق أجمعين، فان قيل فلم لا يجوز أن يكون في الأرض إمامان في وقت واحد أو أكثر من ذلك قيل لعلل منا ان الواحد لا يختلف فعله وتدبيره، والاثنين لا يتفق فعلهما وتدبيرهما وذلك إنا لم نجد اثنين إلا مختلفي الهمم والإرادة فإذا كانا اثنين ثم اختلفت هممهما وارادتهما وكانا كلاهما مفترضي الطاعة لم يكن أحدهما أولى بالطاعة من صاحبه فكان يكون في ذلك اختلاف الخلق والتشاجر والفساد ثم لا يكون أحد مطيعا لأحدهما إلا وهو عاص للآخر فتعم المعصية أهل الأرض ثم لا يكون لهم مع ذلك السبيل إلى الطاعة والايمان ويكونون إنما أتوا في ذلك من قبل الصانع والذي وضع لهم باب الاختلاف وسبب التشاجر إذ أمرهم باتباع المختلفين. ومنها: انه لو كان أمامين لكان لكل من الخصمين ان يدعو إلى غير الذي يدعو إليه الآخر في الحكومة ثم لا يكون أحدهما أولى بان يتبع صاحبه من الآخر فتبطل الحقوق والاحكام والحدود. ومنها: انه لا يكون واحد من الحجتين أولى بالنظر والحكم والامر والنهى من الآخر فإذا كان هذا كذلك وجب عليهم ان يبتدؤا الكلام وليس لأحدهما ان يسبق صاحبه بشئ إذا كانا في الإمامة شرعا واحدا فان جاز لأحدهما السكوت جاز للاخر مثل ذلك، وإذا جاز لهما السكوت بطلت الحقوق والاحكام وعطلت الحدود وصار الناس كأنهم لا إمام لهم فان قيل لا يجوز أن يكون الامام من غير جنس الرسول قيل لعلل. منها: انه كان الامام مفترض الطاعة لم يكن بد من دلالة تدل عليه ويتميز بها من غيره، وهي القرابة المشهورة والوصية الظاهرة، ليعرف من غيره ويهتدى إليه بعينه. ومنها: انه لو جاز في غير جنس الرسول لكان قد فضل من ليس برسول على الرسول إذ جعل أولاد الرسول أتباعا لأولاد أعدائه كأبى جهل وابن أبي معيط لأنه قد يجوز بزعمه انه ينتقل ذلك في أولادهم إذا كانوا مؤمنين فيصير أولاد الرسول تابعين وأولاد أعداء الله وأعداء رسوله متبوعين فكان الرسول أولى بهذه الفضيلة من غيره وأحق. ومنها: ان الخلق إذا أقروا للرسول بالرسالة وأذعنوا له بالطاعة لم يتكبر أحد منهم عن أن يتبع ولده ويطيع ذريته ولم يتعاظم ذلك في أنفس الناس وإذا كان في غير جنس الرسول كان كل واحد منهم في نفسه أولى به من غيره ودخلهم من ذلك الكبر ولم تسخ أنفسهم بالطاعة لمن هو عندهم دونهم فكان يكون في ذلك داعية لهم إلى الفساد والنفاق والاختلاف. فان قال قائل: فلم يوجب عليهم الاقرار والمعرفة بان الله واحد أحد قيل لعلل. منها انه لو لم يجب ذلك عليهم لجاز لهم ان يتوهموا مدبرين أو أكثر من ذلك، وإذا جاز ذلك لم يهتدوا إلى الصانع لهم من غيره لان كل انسان منهم لا يدرى لعله إنما يعبد غير الذي خلقه ويطيع غير الذي أمره فلا يكونوا على حقيقة من صانعهم وخالفهم ولا يثبت عندهم أمر آمر ولانهى ناه إذ لا يعرف الآمر بعينه ولا الناهي من غيره. ومنها انه لو جاز أن يكون اثنين لم يكن أحد الشريكين أولى بان يعبد ويطاع من الآخر وفي إجازة ان يطاع الشريك إجازة ان لا يطاع وفي ان لا يطاع الله الكفر بالله وبجميع كتبه ورسله واثبات كل باطل وترك كل حق وتحليل كل حرام وتحريم كل حلال والدخول في كل معصية والخروج من كل طاعة وإباحة كل فساد وابطال كل حق. ومنها: انه لو جاز أن يكون أكثر من واحد لجاز لإبليس ان يدعى انه ذلك الآخر حتى يضاد الله في جميع حكمه ويصرف العباد إلى نفسه فيكون في ذلك أعظم الكفر وأشد النفاق. فان قال قائل: فلم وجب عليهم الاقرار بالله بأنه ليس كمثله شئ قيل لعلل: منها: لان يكونوا قاصدين نحوه بالعبادة والطاعة دون غيره غير مشبه عليهم ربهم وصانعهم ورازقهم. ومنها: انهم لو لم يعلموا انه ليس كمثله شئ لم يدروا لعل ربهم وصانعهم هذه الأصنام التي نصبها لهم آباؤهم والشمس والقمر والنيران إذا كان جائزا أن يكون مشبها وكان يكون في ذلك الفساد وترك طاعاته كلها وارتكاب معاصيه كلها على قدر ما يتناهى إليهم من أخبار هذه الأرباب وأمرها ونهيها. ومنها انه لو لم يجب عليهم ان يعرفوا انه ليس كمثله شئ لجاز عندهم ان يجرى عليه ما يجرى على المخلوقين من العجز والجهل والتغير والزوال والفناء والكذب والاعتداء ومن جازت عليه هذه الأشياء لم يؤمن فناؤه ولم يوثق بعدله ولم يحقق قوله وأمره ونهيه ووعده ووعيده وثوابه وعقابه وفي ذلك فساد الخلق وإبطال الربوبية. فان قال قائل: لم أمر الله العباد ونهاهم؟ قيل لأنه لا يكون بقاؤهم وصلاحهم إلا بالامر والنهى والمنع عن الفساد والتغاصب. فان قال قائل: لم تعبدهم قيل لئلا يكونوا ناسين لذكره ولا تاركين لأدبه ولا لاهين عن أمره ونهيه إذا كان فيه صلاحهم وفسادهم وقوامهم فلو تركوا بغير تعبد لطال عليهم الأمد وقست قلوبهم. وان قيل: فلم أمروا بالصلاة؟ قيل لان في الصلاة الاقرار بالربوبية وهو صلاح عام لان فيه خلع الأنداد والقيام بين يدي الجبار بالذل والاستكانة والخضوع والاعتراف والطلب في الإقالة من سالف الذنوب ووضع الجبهة على الأرض كل يوم ليكن ذاكر الله غير ناس له يكون خاشعا وجلا متذللا طالبا راغبا مع الطلب للدين والدنيا بالزيادة مع ما فيه من الانزجار عن الفساد جدا وصار ذلك عليه في كل يوم وليلة لئلا ينسى العبد مدبره وخالقه فيبطر ويطغى وليكون في ذكر خالقه والقيام بين يدي ربه زاجرا له عن المعاصي، وحاجزا ومانعا عن أنواع الفساد. فان قال قائل: فلم أمر بالوضوء وبدء به؟ قيل لأنه يكون العبد طاهرا إذا قام بين يدي الجبار عند مناجاته إياه مطيعا له فيما أمره نفيا من الأدناس والنجاسة مع ما فيه من ذهاب الكسل وطرد النعاس وتزكية الفؤاد للقيام بين يدي الجبار. فان قال قائل: فلم وجب ذلك على الوجه واليدين ومسح الرأس والرجلين؟ قيل لان العبد إذا قام بين يدي الجبار قايما ينكشف من جوارحه ويظهر ما وجب فيه الوضوء، وذلك أنه بوجهه يستقبل ويسجد ويخضع، وبيده يسأل ويرغب ويرهب ويتبتل، وبرأسه يستقبل في ركوعه وسجوده، وبرجليه يقوم ويقعد. فان قيل: فلم وجب الغسل على الوجه واليدين والمسح على الرأس والرجلين ولم يجعل غسلا كله ولا مسحا كله؟ قيل لعلل شتى. منها: ان العبادة إنما هي الركوع والسجود، وإنما يكون الركوع والسجود بالوجه واليدين لا بالرأس والرجلين. ومنها: ان الخلق لا يطيقون في كل وقت غسل الرأس والرجلين ويشتد ذلك عليهم في البرد والسفر والمرض والليل والنهار، وغسل الوجه واليدين أخف من غسل الرأس والرجلين، وإنما وضعت الفرايض على قدر أقل الناس طاقة من أهل الصحة ثم عم فيها القوي والضعيف، ومنها ان الرأس والرجلين ليس هما في كل وقت باديين وظاهرين كالوجه واليدين لموضع العمامة والخفين وغير ذلك. فان قال قائل: فلم وجب الوضوء مما خرج من الطرفين خاصة ومن النوم دون ساير الأشياء؟ قيل: لان الطرفين هما طريق النجاسة وليس للانسان طريق تصيبه النجاسة من نفسه إلا منهما فأمروا بالطهارة عندما تصيبهم تلك النجاسة من أنفسهم وأما النوم: فان النائم إذا غلب عليه النوم يفتح كل شئ منه واسترخى فكان أغلب الأشياء كله فيما يخرج منه، فوجب عليه الوضوء بهذه العلة. فان قال قائل: فلم لم يؤمروا بالغسل من هذه النجاسة كما أمروا بالغسل من الجنابة، قيل لان هذا شئ دايم غير ممكن للخلق الاغتسال منه كلما يصيب ذلك (ولا يكلف الله نفسا إلا وسعها) والجنابة ليست هي أمرا دايما إنما هي شهوة يصيبها إذا أراد ويمكنه تعجيلها وتأخيرها للأيام الثلاثة والأقل والأكثر وليس ذلك هكذا. فان قال قائل: فلم أمروا بالغسل من الجنابة ولم يؤمروا بالغسل من الخلاء وهو أنجس من الجنابة وأقذر؟ قيل من أجل ان الجنابة من نفس الإنسان وهو شئ يخرج من جميع جسده والخلاء ليس هو من نفس الإنسان إنما هو غذاء يدخل من باب ويخرج من باب. فان قال قائل: فلم صار الاستنجاء بالماء فرضا؟ قيل لأنه لا يجوز للعبد أن يقوم بين يدي الجبار وشئ من ثيابه وجسده نجس. (قال مصنف هذا الكتاب) غلط الفضل وذلك لان الاستنجاء به ليس بفرض وإنما هو سنة رجعنا إلى كلام الفضل. فان قال قائل: فأخبرني عن الاذان لم أمروا؟ قيل لعلل كثيرة. منها: أن يكون تذكيرا للساهي وتنبيها للغافل وتعريفا لمن جهل الوقت واشتغل عنه وداعيا إلى عبادة الخالق مرغبا فيها مقرا له بالتوحيد مجاهرا بالايمان معلنا بالاسلام مؤذنا لمن يتساهى وإنما يقولون مؤذن لأنه المؤذن بالصلاة. فان قيل: فلم بدء التكبير قبل التسبيح والتهليل والتحميد؟ قيل لأنه أراد أن يبدأ بذكره واسمه لان أسم الله في التكبير في أول الحرف وفي التسبيح والتحميد والتهليل أسم الله في آخر الحرف فبدأ بالحرف الذي أسم الله في أوله لا في آخره. فان قيل: فلم جعل مثنى مثنى؟ قيل لان يكون مكررا في آذان المستمعين مؤكدا عليهم ان سهى أحد عن الأول لم يسه عن الثاني، ولان الصلاة ركعتان ركعتان فكذلك جعل الآذان مثنى مثنى. فان قال قائل: فلم جعل التكبير في أول الآذان أربعا؟ قيل لان أول الآذان إنما بيده غفلة وليس قبله كلام ينبه المستمع له فجعل الأولين تنبيها للمستمعين لما بعده في الآذان. فان قال قائل: فلم جعل بعد التكبيرين الشهادتين؟ قيل لان اكمال الايمان هو التوحيد والاقرار لله بالوحدانية والثاني الاقرار للرسول بالرسالة لان طاعتهما ومعرفتهما مقرونتان ولان أصل الايمان إنما هو الشهادة فجعلت الشهادتين شهادتين كما جعل ساير الحقوق شهادتين فإذ أقر لله بالوحدانية وأقر للرسول بالرسالة فقد أقر بجملة الايمان لان أصل الايمان إنما هو الاقرار بالله ورسوله. فان قال قائل: فلم جعل بعد الشهادتين الدعاء إلى الصلاة؟ قيل لان الاذان إنما وضع لموضع الصلاة وإنما هو نداء إلى الصلاة فجعل النداء إلى الصلاة في وسط الاذان فقدم قبلها أربعا التكبيرتين والشهادتين وأخر بعدها أربعا يدعو إلى الفلاح حثا على البر والصلاة ثم دعا إلى خير العمل مرغبا فيها وفي عملها وفي أدائها، ثم نادى بالتكبير والتهليل ليتم بعدها أربعا كما أتم قبلها أربعا وليختم كلامه بذكر الله وتحميده كما فتحة بذكره وتحميده. فان قال قائل: فلم جعل آخرها التهليل اسم الله في آخر الحرف منه فأحب الله ان يختم الكلام باسمه كما فتحه باسمه. فان قيل: فلم يجعل بدل التهليل التسبيح والتحميد واسم الله في آخر الحرف من هذين الحرفين؟ قيل لان التهليل إقرار له بالتوحيد وخلع الأنداد من دون الله وهو أول الايمان وأعظم من التسبيح والتحميد. فان قال: قائل: فلم بدأ في الاستفتاح والركوع والسجود والقيام والقعود بالتكبير؟ قيل للعلة التي ذكرناها في الاذان. فان قال: فلم جعل الدعاء في الركعة الأولى قبل القراءة ولم جعل في الركعة الثانية القنوت بعد القراءة؟ قيل لأنه أحب ان يفتح قيامه لربه وعباداته بالتحميد والتقديس والرغبة والرهبة ويختمه بمثل ذلك وليكون في القيام عند القنوت بعض الطول فأحرى ان يدرك المدرك الركوع فلا يفوته الركعتان في الجماعة. فان قال: فلم أمروا بالقراءة في الصلاة؟ قيل لان لا يكون القرآن مهجورا مضيعا بل يكون محفوظا مدروسا فلا يضمحل ولا يجهل. فان قال: فلم بدء بالحمد في كل قراءة دون ساير السور؟ قيل لأنه ليس شئ من القرآن والكلام جمع فيه من جوامع الخير والحكمة ما جمع في سورة (الحمد) وذلك قوله عز وجل (الحمد لله) إنما هو أداء لما أوجب على خلقه من الشكر لما وفق عبده للخير (رب العالمين) تمجيدا له وتحميدا وإقرارا بأنه هو الخالق المالك لا غير (الرحمن الرحيم) استعطاف وذكر لربه ونعمائه على جميع خلقه (مالك يوم الدين) اقرار له بالبعث والحساب والمجازاة وايجاب له ملك الآخرة كما أوجب له ملك الدنيا (إياك نعبد) رغبة وتقربا إلى الله واخلاصا بالعمل له دون غيره (وإياك نستعين) استزاده من توفيقه وعبادته واستدامة لما أنعم عليه ونصره (اهدنا الصراط المستقيم) استرشاد لأدبه ومعتصما بحبله واستزاده في المعرفة بربه وبعظمته وكبريائه (صراط الذين أنعمت عليهم) توكيدا في السؤال والرغبة وذكر لما قد تقدم من نعمه على أوليائه ورغبة في مثل تلك النعم (غير المغضوب عليهم) استعاذة من أن يكون من المعاندين الكافرين المستخفين به وبامره ونهيه (ولا الضالين) اعتصاما من أن يكون من الذين ضلوا عن سبيله من غير معرفة وهم يحسبون انهم يحسنون صنعا فقد اجتمع فيه من جوامع الخير والحكمة في أمر الآخرة والدنيا مالا يجمعه شئ من الأشياء. فان قال: فلم جعل التسبيح والركوع والسجود؟ قيل لعلل. منها: أن يكون العبد مع خضوعه وخشوعه وتعبده وتورعه واستكانته وتذلله وتواضعه وتقربه إلى ربه مقدسا له ممجدا مسجا معظما شاكرا لخالقه ورازقه وليستعمل التسبيح والتحميد كما استعمل التكبير والتهليل وليشغل قلبه وذهنه بذكر الله ولم يذهب به الكفر والأماني غير الله. فان قال: فلم جعل أصل الصلاة ركعتين ركعتين ولم زيد على بعضها ركعة وعلى بعضها ركعتان ولم يزد على بعضها شئ؟ قيل لان أصل الصلاة إنما هي ركعة واحدة لان أصل العدد واحد فإذا نقصت من واحد فليست هي صلاة فعلم الله عز وجل ان العباد لا يؤدون تلك الراكعة الواحدة التي لا صلاة أقل منها بكمالها وتمامها والاقبال عليها فقرن إليها ركعة أخرى ليتم بالثانية ما نقص من الأولى ففرض الله أصل الصلاة ركعتين، ثم علم رسول الله (ص) ان العباد لا يؤدون هاتين الركعتين بتمام ما أمروا به وبكمالها فضم إلى الظهر والعصر والعشاء الآخرة ركعتين ركعتين ليكون فيها تمام الركعتين الأوليين ثم علم أن صلاة المغرب يكون شغل الناس في وقتها أكثر للانصراف إلى الافطار والاكل والوضوء والتهيئة للمبيت فزاد فيها ركعة واحدة لتكون أخف عليهم ولان تصير ركعات الصلاة في اليوم والليلة فردا ثم ترك الغداة على حالها لان الاشتغال في وقتها أكثر والمبادرة إلى الحوايج فيها أعم ولان القلوب فيها أخلى من الكفر لقلة معاملات الناس بالليل وقلة الاخذ والاعطاء فالانسان فيها أقبل على صلاته منه في غيرها من الصلوات لان الفكر أقل لعدم العمل من الليل. فان قال: فلم جعل في الاستفتاح سبع تكبيرات؟ قيل لان الفرض منها واحد وسايرها سنة وإنما جعل ذلك لان التكبير في الصلاة الأولى التي هي الأصل كله سبع تكبيرات تكبيرة استفتاح وتكبيرة الركوع وتكبيرتي السجود وتكبيرة أيضا في الركوع وتكبيرتين للسجود فإذا كبر الانسان في أول صلاته سبع تكبيرات فقد علم اجزاء التكبير كله فإنه سهى في شئ منها أو تركها لم يدخل عليه نفس في صلاته، كما قال أبو جعفر وأبو عبد الله \" ع \": من كبر أول صلاته سبع تكبيرات أجزئه وتجزى تكبيرة واحدة ثم إن لم يكبر في شئ من صلاته اجزائه عند ذلك، وإنما عنى بذلك إذا تركها ساهيا أو ناسيا. (قال مصنف هذا الكتاب) غلط الفضل ان تكبيرة الافتتاح فريضة وإنما هي سنة واجبة، رجعنا إلى كلام الفضل. فان قال: فلم جعل ركعة وسجدتين؟ قيل لان الركوع من فعل القيام والسجود من فعل القعود وصلاة القاعد على النصف من صلاة القايم فضوعف السجود ليستوي بالركوع فلا يكون بينهما تفاوت لان الصلاة إنما هي ركوع وسجود. فان قال قائل: فلم جعل التشهد بعد الركعتين؟ لأنه كما قدم قبل الركوع والسجود من الآذن والدعاء والقراءة فكذلك أيضا اخر بعدها التشهد والتحميد والدعاء. فان قال: فلم جعل التسليم تحليل الصلاة ولم يجعل بدلها تكبيرا أو تسبيحا أو ضربا آخر؟ قيل لأنه لما كان في الدخول في الصلاة تحريم الكلام للمخلوقين والتوجه إلى الخالق كان تحليلها كلام المخلوقين والانتقال عنها وإنما بدء المخلوقين في الكلام أولا بالتسليم. فان قال: فلم جعل القراءة في الركعتين الأوليين والتسبيح في الآخريين؟ قيل للفرق بين ما فرضه الله تعالى من عنده وما فرضه من عند رسوله. فان قال: فلم جعلت الجماعة؟ قيل لان لا يكون الاخلاص والتوحيد والاسلام والعبادة لله لا ظاهرا مكشوفا مشهودا لان في اظهاره حجة على أهل الشرق والغرب لله عز وجل وحده وليكون المنافق والمستخف مؤديا لما أقربه بظاهر الاسلام والمراقبة، ولان تكون شهادات الناس بالاسلام من بعضهم لبعض جائزة ممكنة مع ما فيه من المساعدة على البر والتقوى والزجر عن كثير من معاصي الله عز وجل. فان قال: فلم جعل الجهر في بعض الصلوات ولا يجهر في بعض؟ قيل لان الصلوات التي يجهر فيها إنما هي صلوات تصلى في أوقات مظلمة فوجب ان يجهر فيها لان يمر المار فيعلم ان هاهنا جماعة فان أراد أن يصلى صلى لأنه ان لم ير جماعة تصلى سمع وعلم ذلك من جهة السماع والصلاتان اللتان لا يجهر فيهما فإنما هما صلاة تكون بالنهار وفي أوقات مضيئة فهي تعلم من جهة الرؤية فلا يحتاج فيها إلى السماع. فان قال: فلم جعلت الصلوات في هذه الأوقات ولم تقدم ولم تؤخر؟ قيل لان الأوقات المشهورة المعلومة التي تعم أهل الأرض فيعرفها الجاهل والعالم أربعة غروب الشمس مشهور معروف فوجب عندها المغرب وسقوط الشفق مشهور فوجب عنده عشاء الآخرة وطلوع الفجر مشهور فوجب عنده الغداة وزوال الشمس وايفاء الفيئ مشهور معلوم فوجب عنده الظهر ولم يكن للعصر وقت معلوم مشهور مثل هذه الأوقات الأربعة فجعل وقتها الفراغ من الصلاة التي قبلها إلى أن يصير الظل من كل شئ أربعة اضعافه. وعلة أخرى: ان الله عز وجل أحب ان يبدء الناس في كل عمل أولا بطاعة وعبادة فأمرهم أول النهار ان يبدءوا بعبادته ثم ينتشروا فيما أحبوا من مؤنة دنياهم فأوجب صلاة الفجر عليهم فإذا كان نصف النهار وتركوا ما كانوا فيه من الشغل وهو وقت يضع الناس فيه ثيابهم ويستريحون ويشتغلون بطعامهم وقيلولتهم فأمرهم ان يبدءوا بذكره وعبادته فأوجب عليهم الظهر ثم يتفرغوا لما أحبوا من ذلك فإذا قضوا ظهرهم وأرادوا الانتشار في العمل لآخر النهار بدءوا أيضا بعبادته ثم صاروا إلى ما أحبوا من ذلك فأوجب عليهم العصر ثم ينتشرون فيما شاؤوا من مؤنة دنياهم فإذا جاء الليل ووضعوا زينتهم وعادوا إلى أوطانهم بدؤا أولا لعبادة ربهم ثم يتفرغون لما أحبوا من ذلك فأوجب عليهم المغرب فإذا جاء وقت النوم وفرغوا مما كانوا به مشتغلين أحب ان يبدؤا أولا بعبادته وطاعته ثم يصيرون إلى ما شاؤوا ان يصيروا إليه من ذلك فيكونوا قد بدؤا في كل عمل بطاعته وعبادته فأوجب عليهم العتمة فإذا فعلوا ذلك لم ينسوه ولم يغفلوا عنه ولم تقس قلوبهم ولم تقل رغبتهم. فان قال: فلم إذا لم يكن للعصر وقت مشهر مثل تلك الأوقات أوجبها بين الظهر والمغرب ولم يوجبها بين العتمة والغداة أو بين الغداة والظهر؟ قيل لأنه ليس وقت على الناس أخف ولا أيسر ولا أحرى ان يعم فيه الضعيف والقوى بهذه الصلاة من هذا الوقت وذلك أن الناس عامتهم يشتغلون في أول النهار بالتجارات والمعاملات والذهاب في الحوايج وإقامة الأسواق فأراد أن لا يشغلهم عن طلب معاشهم ومصلحة دنياهم وليس يقدر الخلق كلهم على قيام الليل ولا يشتغلون به ولا ينتبهون لوقته لو كان واجبا ولا يمكنهم ذلك فخفف الله عنهم ولم يجعلها في أشد الأوقات عليهم ولكن جعلها في أخف الأوقات عليهم كما قال الله تعالى: (يريد الله بكم اليسر ولا يريد بكم العسر). فان قال: فلم يرفع اليدين في التكبير قيل لان رفع اليدين ضرب من الابتهال والتبتل والتضرع فأحب الله عز وجل أن يكون في وقت ذكره متبتلا متضرعا مبتهلا ولان في وقت رفع اليدين أحضار النية وإقبال على ما قال وقصد لان الفرض من الذكر إنما هو الاستفتاح وكل سنة فإنها تؤدى على جهة الفرض فلما إن كان في الاستفتاح الذي هو الفرض رفع اليدين أحب ان يؤدوا السنة على جهة ما يؤدى الفرض. فان قال: فلم جعل صلاة السنة أربعة وثلاثين ركعا؟ قيل لان الفريضة سبع عشرة ركعة فجعلت السنة مثلي الفريضة كمالا للفريضة. فان قال: فلم جعل صلاة السنة في أوقات مختلفة ولم تجعل في وقت واحد؟ قيل لان أفضل الأوقات ثلاثة عند زوال الشمس وبعد الغروب وبالاسحار فأوجب ان يصلى له في هذه الأوقات الثلاثة لأنه إذا فرقت السنة في أوقات شتى كان أداؤها أيسر وأخف من أن تجمع كلها في وقت. فان قال: فلم صارت صلاة الجمعة إذا كانت مع الامام ركعتين وإذا كانت بغير أمام ركعتين وركعتين قيل: لعلل شتى منها: ان الناس يتخطون إلى الجمعة من بعد، فأحب الله ان يخفف عنهم لموضع التعب الذي صاروا إليه. ومنها: ان الامام يحبسهم للخطبة وهم منتظرون للصلاة، ومن انتظر الصلاة فهو في الصلاة في حكم التمام. ومنها: ان الصلاة مع الامام أتم وأكمل، لعلمه وفقهه وفضله وعدله. ومنها: ان الجمعة عيد وصلاة العيد ركعتين ولم تقصر لمكان الخطبتين. فان قال: فلم جعلت الخطبة؟ قيل لان الجمعة مشهد عام فأراد أن يكون للامام سبب إلى موعظتهم وترغيبهم في الطاعة وترهيبهم من المعصية وفعلهم وتوفيقهم على ما أرادوا من مصلحة دينهم ودنياهم ويخبرهم بما ورد عليهم من الآفات ومن الأحوال التي لهم فيها المضرة والمنفعة، ولا يكون الصائر في الصلاة منفصلا وليس بفاعل غيره ممن يؤم الناس في غير يوم الجمعة. فان قال: فلم جعلت خطبتان؟ قيل: لان تكون واحدة للثناء والتمجيد والتقديس لله عز وجل، والأخرى للحوايج والاعذار والانذار والدعاء ولما يريد أن يعلمهم من أمره ونهيه ما فيه الصلاح والفساد. فان قيل: فلم جعلت الخطبة في يوم الجمعة في أول الصلاة وجعلت في العيدين بعد الصلاة؟ قيل: لان الجمعة أمر دايم وتكون في الشهر مرارا وفي السنة كثيرا وإذا كثر ذلك على الناس ملوا وتركوا ولم يقيموا عليه وتفرقوا عنه فجعلت قبل الصلاة ليحتبسوا على الصلاة ولا يتفرقوا ولا يذهبوا وأما العيدين فإنما هو في السنة مرتين وهو أعظم من الجمعة والزحام فيه أكثر والناس فيه أرغب فان تفرق بعض الناس بقي عامتهم وليس هو بكثير فيملوا ويسخفوا به. قال مصنف هذا الكتاب: جاء هذا الخبر هكذا والخطبتان في الجمعة والعيدين من بعد الصلاة لأنهما بمنزلة الركعتين الأخروين وان أول من قدم الخطبتين عثمان لأنه أحدث ما أحدث لم يكن الناس ليقفوا على خطبته ويقولون ما نصنع بمواعظه، وقد أحدث ما أحدث فقدم الخطبتين لتقف الناس انتظار الصلاة. فان قال فلم وجبت الجمعة على من يكون على فرسخين لا أكثر من ذلك؟ قيل لان ما يقصر فيه الصلاة بريد ان ذاهبا أو بريد ذاهبا وجايئا، والبريد أربعة فراسخ، فوجبت الجمعة على من هو على نصف البريد الذي يجب فيه التقصير وذلك أنه يجئ فرسخين ويذهب فرسخين فذلك أربعة فراسخ وهو نصف طريق المسافر. فان قال: فلم زيد في صلاة السنة يوم الجمعة أربعة ركعات قيل تعظيما لذلك اليوم وتفرقه بينه وبين سائر الأيام. فان قيل فلم قصرت الصلاة في السفر؟ قيل لان الصلاة المفروضة أولا إنما هي عشر ركعات والسبع إنما زيدت فيها بعد، فخفف الله عز وجل تلك الزيادة لموضع سفره وتعبه ونصبه واشتغاله بأمر نفسه وظعنه وإقامته، لئلا يشتغل عما لابد له من معيشته رحمة من الله وتعطفا عليه، إلا صلاة المغرب فإنها لم تقصر لأنها صلاة مقصورة في الأصل. فان قال: فلم وجب التقصير في فراسخ لا أقل من ذلك ولا أكثر؟ قيل : لان ثمانية فراسخ مسيرة يوم للعامة والقوافل والأثقال، فوجب التقصير في مسيرة يوم. فان قال: فلم وجب التقصير في مسيرة يوم؟ قيل: لأنه لو لم يجب في مسيرة يوم لما وجب في مسيرة الف سنة، وذلك أن كل يوم يكون بعد هذا اليوم فإنما هو نظير هذا اليوم، فلو لم يجب في هذا اليوم لما وجب في نظيره إذا كان نظيره مثله ولا فرق بينهما. فان قال: قد يختلف المسير، وذلك أن سير البقر إنما هو أربعة فراسخ وسير الفرس عشرين فرسخا، فلم جعلت أنت مسيرة يوم ثمانية فراسخ؟ قيل لان ثمانية فراسخ هو سير الجمال والقوافل وهو الغالب على المسير وهو أعظم السير الذي يسيره الجمالون والمكارون. فان قال: فلم ترك في السفر تطوع النهار ولم يترك تطوع الليل؟ قيل: كل صلاة لا تقصر فيها فلا تقصر في تطوعها، وذلك أن المغرب لا يقصر فيها فلا يقصر فيما بعدها من التطوع، وكذلك الغداة لا يقصر فيها ولا فيما قبلها من التطوع. فان قال: فما بال العتمة مقصورة وليس تترك ركعتاها؟ قيل: إن تلك الركعتين ليستا هي من الخمسين وإنما هي الزيادة في الخمسين تطوعا ليتم بها بدل ركعة من الفريضة ركعتين من التطوع. فان قيل: فلم وجب على المسافر والمريض ان يصليا صلاة الليل في أول الليل؟ قيل: لاشتغاله وضعفه ليحرز صلاته، فيستريح المريض في وقت راحته، ويشتغل المسافر باشتغاله وارتحاله وسفره. فان قيل: فلم أمروا بالصلاة على الميت؟ قيل ليشفعوا له ويدعوا له بالمغفرة لأنه لم يكن في وقت من الأوقات أحوج إلى الشفاعة فيه والطلبة والدعاء والاستغفار من تلك الساعة. فان قال: فلم جعلت خمس تكبيرات دون ان تصير أربعا أو ستا؟ قيل إنما الخمس أخذت من الخمس الصلوات في اليوم والليلة، وذلك أنه ليس في الصلاة تكبيرة مفروضة إلا تكبيرة الافتتاح، فجمعت التكبيرات المفروضات في اليوم والليلة، فجعلت صلاة على الميت. فان قال: فلم لم يكن فيها ركوع ولا سجود؟ قيل لأنه لم يكن يريد بهذه الصلاة التذلل والخضوع، إنما أريد بها الشفاعة لهذا العبد الذي قد تخلى عما خلف واحتاج إلى ما قدم. فان قيل: فلم أمر بغسل الميت؟ قيل: لأنه إذا مات كان الغالب عليه النجاسة والآفة والأذى، فأحب أن يكون طاهرا إذا باشر أهل الطهارة الملائكة الذين يلونه، ويماسونه فيما بينهم نظيفا موجها به إلى الله عز وجل. وقد روى عن بعض الأئمة عليهم السلام أنه قال: ليس من ميت يموت إلا خرجت منه الجنابة، فلذلك وجب الغسل. فان قيل: فلم أمر أن يكفن الميت؟ قيل لان يلقى ربه طاهر الجسد، ولئلا تبدو عورته لمن يحمله أو يدفنه، ولئلا يظهر الناس على بعض حاله وقبح منظره ولئلا يقسو القلب من كثرة النظر إلى مثل ذلك العاهة والفساد، ولان يكون أطيب لا نفس الاحياء، ولئلا يبغضه حميم فيلقى ذكره ومودته، ولا يحفظه فيما خلف وأوصاه وأمره به وأحب. فان قيل: فلم أمر بدفنه؟ قيل: لئلا يظهر الناس على فساد جسده وقبح منظره وتغير ريحه، ولا يتأذى به الاحياء بريحه وبما يدخل عليه من الآفة والدانس والفساد وليكون مستورا عن الأولياء والأعداء فلا يشمت عدو ولا يحزن صديق. فان قيل: فلم أمر من يغسله بالغسل؟ قيل لعلة الطهارة مما أصابه من نضح الميت لان الميت إذا خرج منه الروح بقي منه أكثر آفته، ولئلا يلهج الناس به وبمماسته، إذ قد غلبت علة النجاسة والآفة. فان قيل: فلم لا يجب الغسل على من مس شيئا من الأموات من غير الانسان كالطير والبهائم والسباع وغير ذلك؟ قيل لأن هذه الأشياء كلها ملبسة ريشا وصوفا وشعر أو وبرا، وهذا كله زكى ولا يموت، وإنما يماس منه الشئ الذي هو زكى من الحي والميت الذي قد ألبسه وعلاه. فان قيل: فلم جوزتم الصلاة على الميت بغير وضوء؟ قيل لأنه ليس فيها ركوع ولا سجود، وإنما هي دعاء ومسألة وقد يجوز ان تدعو الله عز وجل وتسأله على أي حال كنت وإنما يجب الوضوء في الصلاة التي فيها ركوع وسجود. فان قيل: فلم جوزتم الصلاة عليه قبل المغرب وبعد الفجر؟ قيل لأن هذه الصلاة إنما تجب في وقت الحضور والعلة وليست هي موقتة كسائر الصلوات، وإنما هي صلاة تجب في وقت حدوث الحدث ليس للانسان فيه اختيار، وإنما هو حق يؤدى وجايز ان تؤدى الحقوق في أي وقت كان، إذا لم يكن الحق موقتا. فان قيل: فلم جعلت للكسوف صلاة؟ قيل: لأنه آية من آيات الله لا يدرى لرحمة ظهرت أم لعذاب؟ فأحب النبي صلى الله عليه وآله ان يفزع أمته لخالقها وراحمها عند ذلك ليصرف عنهم شرها ويقيهم مكروهها كما صرف عن قوم يونس حين تضرعوا إلى الله عز وجل. فان قيل: فلم جعلت عشر ركعات؟ قيل: إن الصلاة التي نزل فرضها من السماء أولا في اليوم والليلة فإنما هي عشر ركعات، فجمعت تلك الركعات هاهنا وإنما جعل فيها السجود لأنه لا يكون صلاة فيها ركوع إلا و فيها سجود، ولان يختموا صلاتهم أيضا بالسجود والخضوع والخشوع وإنما جعلت أربع سجدات لان كل صلاة نقص سجودها من أربع سجدات لا تكون صلاة، لان أقل الغرض من السجود في الصلاة لا يكون إلا على أربع سجدات. فان قيل: فلم يجعل بدل الركوع سجودا؟ قيل لان الصلاة قايما أفضل من قاعدا ولا القايم يرى الكسوف والانجلاء والساجد لا يرى. فان قيل: فلم غيرت عن أصل الصلاة التي قد افترضها الله عز وجل؟ قيل: لأنها صلاة لعلة تغير أمر من الأمور وهو الكسوف فلما تغيرت العلة تغير المعلول. فان قيل: فلم جعل يوم الفطر العيد؟ قيل: لان يكون للمسلمين مجمعا يجتمعون فيه ويبرزون لله تعالى فيحمدونه على ما من عليهم فيكون يوم عيد ويوم اجتماع ويوم فطر ويوم زكاة ويوم رغبة ويوم تضرع ولأنه أول يوم من السنة يحل فيه الأكل والشرب لان أول شهور السنة عند أهل الحق شهر رمضان فأحب الله تعالى أن يكون لهم في ذلك اليوم مجمع يحمدونه فيه ويقدسونه. فان قيل: فلم جعل التكبير فيها أكثر منه في غيرها من الصلاة؟ قيل: لان التكبير إنما هو تعظيم لله وتحميد على ما هدى وعافى كما قال الله عز وجل (ولتكبروا الله على ما هديكم ولعلكم تشكرون). فان قيل: فلم جعل اثنتا عشرة تكبيرة فيها؟ قيل لأنه يكون في الركعتين اثنتا عشرة تكبيرة، فلذلك جعل فيها اثنتا عشرة تكبيرة. فان قيل: فلم جعل في الأولى سبع، وخمس في الثانية ولم يسو بينهما؟ قيل: لان السنة في صلاة الفريضة ان يستفتح بسبع تكبيرات فلذلك بدأ هاهنا بسبع تكبيرات وجعل في الثانية خمس تكبيرات، لان التحريم من التكبير في اليوم والليلة خمس تكبيرات، وليكون التكبير في الركعتين جميعا وترا وترا. فان قيل: فلم أمروا بالصوم؟ قيل: لكي يعرفوا ألم الجوع والعطش ويستدلوا على فقر الآخرة، وليكون الصايم خاشعا ذليلا مستكينا مأجورا محتسبا عارفا صابرا على ما أصابه من الجوع والعطش، فيستوجب الثواب مع ما فيه من الامساك عن الشهوات، وليكون ذلك واعظالهم في العاجل ورايضا لهم على أداء ما كلفهم ودليلا لهم في الاجر، وليعرفوا شدة مبلغ ذلك على أهل الفقر والمسكنة في الدنيا، فيؤدوا إليهم ما فرض الله لهم في أموالهم. فان قيل: فلم جعل الصوم في شهر رمضان خاصة دون سائر الشهور؟ قيل: لان شهر رمضان هو الشهر الذي انزل الله فيه القرآن، وفيه فرق الله بين أهل الحق والباطل كما قال الله تعالى (شهر رمضان الذي انزل فيه القرآن هدى للناس وبينات من الهدى والفرقان) وفيه نبئ محمد وفيه ليلة القدر التي هي خير من الف شهر، وفيها يفرق كل أمر حكيم وهو رأس السنة، ويقدر فيها ما يكون في السنة من خير أو شر أو مضرة أو منفعة أو رزق أو أجل، ولذلك سميت ليلة القدر. فان قيل: فلم أمروا بصوم شهر رمضان لا أقل من ذلك ولا أكثر؟ قيل لأنه قوة العباد الذي يعم فيه القوى والضعيف، وإنما أوجب الله الفرايض على أغلب الأشياء وأعم القوى ثم رخص لأهل الضعف، وإنما أوجب الله ورغب أهل القوة في الفضل، ولو كانوا يصلحون على أقل من ذلك لنقصهم، ولو احتاجوا إلى أكثر من ذلك لزادهم. فان قيل: فلم إذا حاضت المرأة لا تصوم ولا تصلى؟ قيل: لأنها في حد نجاسة فأحب أن لا تتعبد إلا طاهرة، ولأنه لاصوم لمن لا صلاة له. فان قيل: فلم صارت تقضى الصيام ولا تقضى الصلاة؟ قيل: لعلل شتى فمنها ان الصيام لا يمنعها من خدمة نفسها وخدمة زوجها واصلاح بيتها والقيام بأمورها والاشتغال بمرمة معيشتها، والصلاة تمنعها من ذلك كله، لان الصلاة تكون في اليوم والليلة مرارا فلا تقوى على ذلك والصوم ليس كذلك. ومنها: ان الصلاة فيها عناء وتعب واشتغال الأركان وليس في الصوم شئ من ذلك إنما هو ترك الطعام والشراب، وليس منه اشتغال الأركان. ومنها: انه ليس من وقت يجئ إلا ويجب عليها فيه صلاة جديدة في يومها وليلتها، وليس الصوم كذلك، لأنه ليس كلما حدث عليها يوم وجب عليها الصوم وكلما حدث وقت الصلاة وجبت عليها الصلاة. فان قيل: فلم إذا مرض الرجل أو سافر في شهر رمضان فلم يخرج من سفره أولم يفق من مرضه حتى يدخل عليه شهر رمضان آخر وجب عليه الفداء للأول وسقط القضاء، وإذا أفاق بينهما أو أقام ولم يقضه وجب عليه القضاء والفداء؟ قيل: لان ذلك الصوم إنما وجب عليه في تلك السنة في هذا الشهر فاما الذي لم يفق فإنه لما مر عليه السنة كلها وقد غلب الله عليه، فلم يجعل له السبيل إلى أدائها سقط عنه، وكذلك كل ما غلب الله عليه مثل المغمى عليه الذي يغمى عليه في يوم وليلة فلا يجب عليه قضاء الصلوات كما قال الصادق \" ع \" كلما غلب الله على العبد فهو أعذر له لأنه دخل الشهر وهو مريض فلم يجب عليه الصوم في شهره ولا سنته للمرض الذي كان فيه ووجب عليه الفداء لآنه بمنزلة من وجب عليه الصوم فلم يستطيع أداؤه فوجب عليه الفداء، كما قال الله عز وجل (فصيام شهرين متتابعين فلم لم يستطع فاطعام ستين مسكينا) وكما قال: (ففدية من صيام أو صدقة) فأقام الصدقة مقام الصيام إذا عسر عليه. فان قيل: فان يستطيع إذ ذاك فهو الأن يستطيع؟ لأنه لما دخل عليه شهر رمضان آخر وجب عليه الفداء للماضي، لأنه كان بمنزلة من وجب عليه صوم في كفارة فلم يستطعه فوجب عليه الفداء وإذا وجب عليه الفداء سقط الصوم والصوم ساقط والفداء لازم، فان أفاق فيما بينهما ولم يصمه وجب عليه الفداء لتضييعه والصوم لاستطاعته. فان قيل: فلم جعل صوم السنة؟ قيل ليكمل به صوم الفرض. فان قيل: فلم جعل في كل شهر ثلاثة أيام في كل عشرة يوما قيل: لان الله تعالى يقول من جاء بالحسنة فله عشر أمثالها فمن صام في كل عشرة يوما واحدا فكأنما صام الدهر كله كما قال سلمان الفارسي رحمة الله عليه: صوم ثلاثة أيام في الشهر صوم الدهر كله فمن وجد شيئا غير الدهر فليصمه. فان قيل: فلم جعل أول خميس في العشر الأول وآخر خميس في العشر الاخر وأربعاء في العشر الأوسط؟ قيل: اما الخميس فإنه قال الصادق \" ع \" يعرض كل خميس اعمال العباد على الله عز وجل فأحب ان يعرض عمل العبد على الله وهو صائم. فان قيل: فلم جعل آخر خميس؟ قيل: لأنه إذا عرض عمل العبد ثلاثة أيام والعبد صايم كان أشرف وأفضل من أن يعرض عمل يومين وهو صايم، وإنما جعل الأربعاء في العشر الأوسط لان الصادق \" ع \" أخبرنا بان الله تعالى خلق النار في ذلك اليوم وفيه أهلك الله القرون الأولى وهو يوم نحس مستمر، فأحب ان يدفع العبد عن نفسه نحس ذلك اليوم بصومه. فان قيل: فلم وجب في الكفارة على من لم يجد تحرير رقبة الصيام دون الحج والصلاة وغيرهما من الأنواع؟ قيل لان الصلاة والحج وساير الفرايض مانعة للانسان من التقلب في أمر دنياه ومصلحة معيشته مع تلك العلل التي ذكرناها في الحايض التي تقضى الصوم ولا تقضى الصلاة. فان قيل: فلم وجب عليه صوم شهرين متتابعين دون أن يجب عليه شهر واحد أو ثلاثة أشهر؟ قيل لان الفرض الذي فرضه الله تعالى على الخلق هو شهر واحد فضوعف هذا الشهر في الكفارة توكيدا وتغليظا عليه. فان قيل: فلم جعلت متتابعين؟ قيل لئلا يهون عليه الأداء فيستخف به لأنه إذا قضى متفرقا هان عليه القضاء واستخف بالايمان. فان قيل: فلم أمر بالحج؟ قيل لعلة الوفادة إلى الله عز وجل وطلب الزيادة والخروج من كل ما اقترف العبد تائبا مما مضى مستأنفا لما يستقبل مع ما فيه من إخراج الأموال وتعب الأبدان والاشتغال عن الأهل وحظر النفس عن اللذات شاخصا في الحر والبرد، ثابتا عليه ذلك دايما، مع الخضوع والاستكانة والتذلل مع ما في ذلك لجميع الخلق من المنافع كل ذلك لطلب الرغبة إلى الله والرهبة منه وترك قساوة القلب وخساسة الأنفس ونسيان الذكر و انقطاع الرجاء والأمل وتجديد الحقوق وحظر عن الفساد مع ما في ذلك من المنافع لجميع من في شرق الأرض وغربها ومن في البر والبحر ممن يحج وممن لم يحج من بين تاجر وجالب، وبايع، ومشتري، وكاسب، ومسكين، ومكار وفقير وقضاء حوايج أهل الأطراف في المواضع الممكن لهم الاجتماع فيه، مع ما فيه من التفقه ونقل أخبار الأئمة عليهم السلام إلى كل صقع وناحية كما قال الله عز وجل: (فلولا نفر من كل فرقة منهم طائفة ليتفقهوا في الدين ولينذروا قومهم إذا رجعوا إليهم لعلهم يحذرون وليشهدوا منافع لهم). فان قيل: فلم أمروا بحجة واحدة لا أكثر من ذلك؟ قيل لان الله تبارك وتعالى وضع الفرايض على أدنى القوم قوة كما قال الله عز وجل فما استيسر من الهدى يعنى شاة ليسع القوى والضعيف وكذلك سائر الفرايض إنما وضعت على أدنى القوم قوة فكان من تلك الفرايض الحج المفروض واحدا ثم رغب بعد أهل القوة بقدر طاقتهم. فان قيل: فلم أمروا بالتمتع في الحج قيل ذلك تخفيف من ربكم ورحمة لان يسلم الناس في إحرامهم ولا يطول ذلك عليهم فيدخل عليهم الفساد وأن يكون الحج والعمرة واجبين جميعا فلا تعطل العمرة وتبطل ولا يكون الحج مفردا من العمرة ويكون بينهما فصل وتمييز وان لا يكون الطواف بالبيت محظورا لان المحرم إذا طاف بالبيت قد أحل إلا لعلة، فلولا التمتع لم يكن للحاج ان يطوف لأنه إن طاف أحل وفسد احرامه ويخرج منه قبل أداء الحج، ولان يجب على الناس الهدي والكفارة فيذبحون وينحرون ويتقربون إلى الله جل جلاله فلا تبطل هراقة الدماء والصدقة على المسلمين. فان قيل: فلم جعل وقتها عشر ذي الحجة ولم يقدم ولم يؤخر؟ قيل قد يجوز أن يكون لما أوجب الله عز وجل ان يعبد بهذه العبادة وضع البيت والمواضع في أيام التشريق فكان أول ما حجت لله الملائكة وطافت به في هذا الوقت فجعله سنة ووقتا إلى يوم القيامة فاما النبيون: آدم، ونوح وإبراهيم، وموسى وعيسى ومحمد صلوات الله عليهم وغيرهم من الأنبياء عليهم السلام إنما حجوا في هذا الوقت فجعلت سنة في أولادهم إلى يوم الدين. فان قيل: فلم أمروا بالاحرام؟ قيل لان يخشعوا قبل دخولهم حرم الله وأمنه ولئلا يلهوا ويشتغلوا بشئ من أمور الدنيا وزينتها ولذاتها ويكونوا صابرين فيما هم فيه قاصدين نحوه مقبلين عليه بكليتهم مع ما فيه من التعظيم لله عز وجل ولبيته والتذلل لأنفسهم عند قصدهم إلى الله تعالى ووفادتهم إليه راجين ثوابه راهبين من عقابه ماضين نحوه مقبلين إليه بالذل والاستكانة والخضوع. وصلى الله على محمد وآله أجمعين. حدثنا عبد الواحد بن محمد بن عبدوس النيسابوري العطار قال: حدثنا علي ابن محمد بن قتيبة النيسابوري قال: قلت للفضل بن شاذان لما سمعت منه هذه العلل أخبرني عن هذه العلل التي ذكرتها عن الاستنباط والاستخراج وهي من نتائج العقل أوهى مما سمعته ورويته؟ فقال لي ما كنت أعلم مراد الله بما فرض ولا مراد رسول الله صلى الله عليه وآله بما شرع وسن ولا أعلل ذلك من ذات نفسي بل سمعنا من مولاي أبى الحسن علي بن موسى الرضا \" ع \" مرة بعد مرة والشئ بعد الشئ فجمعتها فقلت فأحدث بها عنك عن الرضا \" ع \"؟ فقال نعم."
+    },
+    {
+      "id": "v1-c183-h1",
+      "chapterId": "v1-c183",
+      "number": 1,
+      "globalNumber": 436,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن إبراهيم بن هاشم عن النوفلي عن السكوني عن جعفر بن محمد عن أبيه عليهما السلام قال سألته عن الغائط فقال تصغيرا لابن آدم لكيلا يتكبر وهو يحمل غائطه معه."
+    },
+    {
+      "id": "v1-c183-h2",
+      "chapterId": "v1-c183",
+      "number": 2,
+      "globalNumber": 437,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن محمد رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي عن سهل بن زياد الآدمي عن عبد العظيم بن عبد الله الحسنى قال كتبت إلى أبى جعفر محمد بن علي بن موسى \" ع \" أسأله عن علة الغائط ونتنه قال إن الله عز وجل خلق آدم \" ع \" وكان جسده طيبا وبقى أربعين سنة ملقى تمر به الملائكة فتقول لأمر ما خلقت وكان إبليس يدخل من فيه ويخرج من دبره فلذلك صارما في آدم منتنا خبيثا غير طيب."
+    },
+    {
+      "id": "v1-c184-h1",
+      "chapterId": "v1-c184",
+      "number": 1,
+      "globalNumber": 438,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رحمه قال: حدثنا أحمد بن إدريس، عن محمد ابن أحمد بن يحيى، عن إبراهيم بن هاشم عن أبي جعفر عن داود الجمال عن العيص ابن أبي مهينة قال: شهدت أبا عبد الله \" ع \" وسأله عمرو بن عبيد فقال ما بال الرجل إذا أراد ان يقضى حاجة إنما ينظر إلى سفله وما يخرج منه ثم فقال إنه ليس أحد يريد ذلك إلا وكل الله عز وجل به ملكا يأخذ بعنقه ليريه ما يخرج منه أحلال أو حرام."
+    },
+    {
+      "id": "v1-c184-h2",
+      "chapterId": "v1-c184",
+      "number": 2,
+      "globalNumber": 439,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أيوب بن نوح عن محمد بن أبي عمير عن غير واحد عن أبي عبد الله \" ع \" عن أبيه عن جده عليهم السلام قال أمير المؤمنين \" ع \" عجبت لابن آدم أوله نطفة وآخره جيفة وهو قايم بينهما وعاء للغائط، ثم يتكبر 3 - حدثنا محمد بن علي ماجيلويه، عن عمه محمد بن أبي القاسم، عن محمد بن علي الكوفي عن محمد بن عن المفضل بن عمر عن أبي عبد الله \" ع \" قال وقع بين سلمان وبين رجل كلام فقال له من أنت وما أنت؟ فقال سلمان: اما أولاى وأوليك فنطفة قذرة وأما اخراى واخراك فجيفة منتنة فإذا كان يوم القيامة ونصبت الموازين فمن خف ميزانه فهو الليثم ومن ثقل ميزانه فهو الكريم."
+    },
+    {
+      "id": "v1-c184-h3",
+      "chapterId": "v1-c184",
+      "number": 4,
+      "globalNumber": 440,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن أحمد بن محمد عن صالح ابن السندي عن جعفر بن بشير عن صالح الحذاء عن أبي أسامة قال كنت عند أبي عبد الله \" ع \" فسأله رجل من المغيرية عن شئ من السنن فقال ما من شئ من عرفها وأنكرها من أنكرها، قال: فما السنة في دخول الخلاء؟ قال تذكر الله وتتعوذ من الشيطان وإذا فرغت قلت الحمد لله على ما أخرج منى من الأذى في يسر وعافية، قال الرجل: فالانسان يكون على تلك الحال ولا يصبر حتى ينظر إلى ما يخرج منه، فقال إنه ليس في الأرض آدمي إلا ومعه ملكان موكلان به فإذا كان على تلك الحال ثنيا رقبته ثم قالا يا بن آدم انظر إلى ما كنت تكدح له في الدنيا إلى ما هو صاير."
+    },
+    {
+      "id": "v1-c185-h1",
+      "chapterId": "v1-c185",
+      "number": 1,
+      "globalNumber": 441,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال حدثنا أحمد بن محمد بن عيسى عن الحسن بن محبوب عن مالك بن عيينة عن حبيب السجستاني قال: سألت أبا جعفر \" ع \" عن قوله عز وجل: (ثم دنى فتدلى فكان قاب قوسين أو أدنى فأوحى إلى عبده ما أوحى) فقال لي يا حبيب لا تقرأ هكذا اقرأ: (ثم دنا فتدانا فكان قاب قوسين في القرب أو أدنى فأوحى الله إلى عبده - يعنى رسول الله ما أوحى) يا حبيب ان رسول الله صلى الله عليه وآله لما فتح مكة أتعب نفسه في عبادة الله تعالى والشكر لنعمه في الطواف بالبيت، وكان علي صلى الله عليه معه قال: فلما غشيهم الليل انطلقا إلى الصفا والمروة يريدان السعي، قال: فلما هبطا من الصفا إلى المروة وصارا في الوادي دون العلم الذي رأيت غشيهما من السماء نور فأضاءت جبال مكة وخشعت أبصارهما قال ففزعا لذلك فزعا شديدا قال فمضى رسول الله صلى الله عليه وآله حتى ارتفع عن الوادي وتبعه علي \" ع \" فرفع رسول الله صلى الله عليه وآله رأسه إلى السماء فإذا هو برمانتين على رأسه، قال فتناولهما رسول الله صلى الله عليه وآله فأوحى الله عز وجل إلى محمد يا محمد انها من قطف الجنة فلا تأكل منهما إلا أنت ووصيك علي بن أبي طالب قال فأكل رسول الله صلى الله عليه وآله إحديهما واكل علي \" ع \" الأخرى ثم أوحى الله عز وجل إلى محمد صلى الله عليه وآله ما أوحى، قال أبو جعفر \" ع \": يا حبيب ولقد رآه نزلة أخرى عند سدرة المنتهى عندها جنة المأوى - يعنى عندها وافى به جبرئيل حين صعد إلى السماء، قال فلما انتهى إلى محل السدرة وقف جبرئيل دونها وقال يا محمد ان هذا موقفي الذي وضعني الله عز وجل فيه ولن أقدر على أن أتقدمه ولكن امض أنت أمامك إلى السدرة فقف عندها، قال فتقدم رسول الله صلى الله عليه وآله إلى السدرة وتخلف جبرئيل \" ع \"، قال أبو جعفر \" ع \" إنما سميت سدرة المنتهى لان اعمال أهل الأرض تصعد بها الملائكة الحفظة إلى محل السدرة والحفظة الكرام البررة دون السدرة يكتبون ما ترفع إليهم الملائكة من اعمال العباد في الأرض قال فينتهون بها إلى محل السدرة، قال فنظر رسول الله صلى الله عليه وآله فرأى أغصانها تحت العرش وحوله قال فتجلى بمحمد صلى الله عليه نور الجبار عز وجل فلما غشى محمدا النور شخص ببصره وارتعدت فرائصه قال فشد الله تعالى لمحمد قلبه وقوى له بصره حتى رأى من آيات ربه ما رأى وذلك قول الله عز وجل ولقدر رآه نزلة أخرى عند سدرة المنتهى عندها جنة المأوى، قال يعنى الموافاة فرأى محمد صلى الله عليه وآله ما رأى ببصره من آيات ربه الكبرى - يعنى أكبر الآيات. قال أبو جعفر \" ع \": وان غلظ السدرة بمسيرة مائة عام من أيام الدنيا وان الورقة منها تغطي أهل الدنيا وان لله تعالى ملائكة وكلهم بنبات الأرض من الشجر والنخل فليس من شجرة ولا نخلة إلا ومعها ملك من الله تعالى يحفظها وما كان فيها ولولا أن معها من يمنعها لاكلها السباع وهوام الأرض إذا كان فيها ثمرها، قال: وإنما نهى رسول صلى الله عليه وآله ان يضرب أحد من المسلمين خلاه تحت شجرة أو نخلة قد أثمرت لمكان الملائكة الموكلين بها، قال: ولذلك يكون للشجرة والنخل أنسا إذا كان فيه حمله لان الملائكة تحضره."
+    },
+    {
+      "id": "v1-c186-h1",
+      "chapterId": "v1-c186",
+      "number": 1,
+      "globalNumber": 442,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن رحمه الله قال: حدثنا محمد بن يحيى العطاري عن محمد ابن احمد، عن علي بن إسماعيل، عن صفوان، عن عبد الله بن مسكان، عن أبي عبد الله \" ع \" قال: كان رسول الله صلى الله عليه وآله أشد الناس توقيا عن البول كان إذا أراد البول يعمد إلى مكان مرتفع أو مكان من الأمكنة يكون فيه التراب الكثير كراهة ان ينضح عليه البول."
+    },
+    {
+      "id": "v1-c187-h1",
+      "chapterId": "v1-c187",
+      "number": 1,
+      "globalNumber": 443,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن الفضل بن عامر، عن موسى بن القاسم البلخي، عمن ذكره، عن محمد بن مسلم قال: سمعت أبا جعفر \" ع \" يقول طول الجلوس على الخلاء يورث البواسير."
+    },
+    {
+      "id": "v1-c188-h1",
+      "chapterId": "v1-c188",
+      "number": 1,
+      "globalNumber": 444,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا محمد بن يحيى العطار قال حدثنا محمد بن أحمد قال حدثنا أبو إسحاق إبراهيم بن إسحاق عن عبد الله بن حماد عن إبراهيم بن عبد الحميد عن شهاب بن عبد ربه عن أبي عبد الله قال: كان أمير المؤمنين إذا توضأ لم يدع أحدا يصب عليه الماء، قال: لا أحب أشرك في صلاتي أحدا."
+    },
+    {
+      "id": "v1-c189-h1",
+      "chapterId": "v1-c189",
+      "number": 1,
+      "globalNumber": 445,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن بعقوب بن يزيد عن حماد ابن عيسى عن حريز بن عبد الله عن زرارة ومحمد بن مسلم عن أبي جعفر \" ع \" قال: إنما الوضوء حد من حدود الله ليعلم الله من يطيعه ومن يعصيه، وان المؤمن لا ينجسه شئ وإنما يكفيه مثل الدهن."
+    },
+    {
+      "id": "v1-c189-h2",
+      "chapterId": "v1-c189",
+      "number": 2,
+      "globalNumber": 446,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا علي بن إبراهيم عن أبيه عن النوفلي عن السكوني عن أبي عبد الله \" ع \" قال: من تعدى في الوضوء كان كناقصه."
+    },
+    {
+      "id": "v1-c190-h1",
+      "chapterId": "v1-c190",
+      "number": 1,
+      "globalNumber": 447,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله، عن يعقوب بن يزيد عن حماد، عن حريز، عن زرارة قال: قلت لأبي جعفر \" ع \" إلا تخبرني من أين علمت وقلت إن المسح ببعض الرأس وبعض الرجلين؟ فضحك ثم قال: يا زرارة قاله رسول الله \" ص \" ونزل به الكتاب من الله لان الله عز وجل يقول: فاغسلوا وجوهكم فعرفنا ان الوجه كله ينبغي له ان يغسل ثم قال وأيديكم إلى المرافق ثم فصل بين الكلامين فقال وامسحوا برؤوسكم فعرفنا حين قال برؤوسكم ان المسح ببعض الرأس لمكان الباء ثم وصل الرجلين بالرأس كما وصل اليدين بالوجه فقال وأرجلكم إلى الكعبين فعرفنا حين وصلها بالرأس ان المسح على بعضها ثم فسر ذلك رسول صلى الله عليه وآله للناس فضيعوه ثم قال: فلم تجدوا ماء فتيمموا صعيدا طيبا فامسحوا بوجوهكم فلما وضع عمن لم يجد الماء أثبت مكان الغسل مسحا لأنه قال بوجوهكم، ثم وصل بها وأيديكم ثم قال منه - أي من ذلك التيمم - لأنه علم أن ذلك أجمع لم يجر على الوجه لأنه يعلق من ذلك الصعيد ببعض الكف ولا يعلق ببعضها ثم قال ما يريد الله ليجعل عليكم في الدين من حرج، والحرج الضيق."
+    },
+    {
+      "id": "v1-c191-h1",
+      "chapterId": "v1-c191",
+      "number": 1,
+      "globalNumber": 448,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن موسى بن المتوكل رحمه الله قال: حدثنا علي بن الحسين السعد آبادي، عن أحمد بن أبي عبد الله، عن أبيه عن فضالة عن الحسن بن أبي العلاء عن أبي عبد الله \" ع \" قال: جاء نفر من اليهود إلى رسول الله صلى الله عليه وآله فسألوه عن مسائل فكان فيما سألوه أخبرنا يا محمد لأي علة توضأ هذه الجوارح الأربع وهي أنظف المواضع في الجسد، فقال النبي صلى الله عليه وآله لما ان وسوس الشيطان إلى آدم دنا من الشجرة ونظر إليها ذهب ماء وجهه ثم قام ومشى إليها وهي أول قدم مشت إلى الخطيئة ثم تناول بيده منها مما عليها فاكل فطار الحلى والحلل عن جسده فوضع آدم يده على رأسه وبكى فلما تاب الله عليه فرض عليه وعلى ذريته غسل هذه الجوارح الأربع وأمره بغسل الوجه لما نظر إلى الشجرة وأمره بغسل اليدين إلى الموفقين لما تناول منها وأمره بمسح الرأس لما وضع يده على أم رأسه وأمره بمسح القدمين لما مشى بهما إلى الخطيئة."
+    },
+    {
+      "id": "v1-c191-h2",
+      "chapterId": "v1-c191",
+      "number": 2,
+      "globalNumber": 449,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه، عن عمه محمد بن أبي القاسم عن محمد بن علي الكوفي، عن محمد بن سنان ان أبا الحسن الرضا \" ع \" كتب إليه في جواب كتابه ان علة الوضوء التي من أجلها صار غسل الوجه والذراعين ومسح الرأس والرجلين فلقيامه بين يدي الله تعالى واستقباله إياه بجوارحه الظاهرة وملاقاته بها الكرام الكاتبين فغسل الوجه للسجود والخضوع وغسل اليدين ليقلبهما ويرغب بهما ويرهب ويتبتل ومسح الرأس والقدمين لأنهما ظاهران مكشوفان مستقبل بهما في كل حالاته وليس فيها من الخضوع والتبتل ما في الوجه والذراعين."
+    },
+    {
+      "id": "v1-c192-h1",
+      "chapterId": "v1-c192",
+      "number": 1,
+      "globalNumber": 450,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن قال: حدثنا محمد بن الحسن الصفار عن العباس ابن معروف عن أبي همام عن محمد بن سعيد بن غزوان عن السكوني عن ابن جريج عن عطاء عن ابن عباس قال: قال رسول الله صلى الله عليه وآله افتحوا عيونكم عند الوضوء لعلها لا ترى نار جهنم. ## | باب 193 - العلة التي من أجلها يستحب صفق الوجه بالماء في الوضوء)"
+    },
+    {
+      "id": "v1-c192-h2",
+      "chapterId": "v1-c192",
+      "number": 1,
+      "globalNumber": 451,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله عن معاوية بن حكيم عن ابن المغيرة عن رجل عن أبي عبد الله عليه السلام قال: إذا توضأ الرجل فليلصق وجهه بالماء فإنه إن كان ناعسا فزع واستيقظ وإن كان البرد فلم يجد البرد."
+    },
+    {
+      "id": "v1-c194-h1",
+      "chapterId": "v1-c194",
+      "number": 1,
+      "globalNumber": 452,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبى رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا محمد بن عيسى عن درست عن إبراهيم بن عبد الحميد عن أبي الحسن عليه السلام قال: دخل رسول الله صلى الله عليه وآله على عائشة وقد وضعت قمقمتها في الشمس فقال: يا حميراء ما هذا؟ قالت اغسل رأسي وجسدي قال لا تعود فإنه يورث البرص."
+    },
+    {
+      "id": "v1-c194-h2",
+      "chapterId": "v1-c194",
+      "number": 2,
+      "globalNumber": 453,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن بن أحمد بن الوليد رضي الله عنه قال: حدثنا محمد بن الحسن الصفار عن إبراهيم بن هاشم عن النوفلي عن السكوني عن جعفر ابن محمد عن أبيه عن آبائه عليهم السلام قال: قال رسول الله صلى الله عليه وآله الماء الذي تسخنه الشمس لا تتوضؤا به ولا تغسلوا به ولا تعجنوا به فإنه يورث البرص."
+    },
+    {
+      "id": "v1-c195-h1",
+      "chapterId": "v1-c195",
+      "number": 1,
+      "globalNumber": 454,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه، عن عمه، عن محمد بن علي الكوفي عن محمد ابن سنان: ان الرضا \" ع \" كتب إليه فيما كتبه من جواب مسائله علة غسل الجنابة للنظافة وتطهير الانسان نفسه مما أصابه من اذاه وتطهير سائر جسده لان الجنابة خارجة من كل جسده فلذلك وجب عليه تطهير جسده كله وعلة التخفيف في البول والغائط لأنه أكثر وأدوم من الجنابة فرضى فيه بالوضوء لكثرته ومشقته ومجيئه بغير إرادة منه ولا شهوة والجنابة لا تكون إلا بالاستلذاذ منهم والاكراه لأنفسهم"
+    },
+    {
+      "id": "v1-c195-h2",
+      "chapterId": "v1-c195",
+      "number": 2,
+      "globalNumber": 455,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه، عن عمه عن أحمد بن أبي عبد الله عن أبي الحسن علي بن الحسن البرقي، عن عبد الله بن جبلة، عن معاوية بن عمار عن الحسن بن عبد الله، عن آبائه عن جده الحسن بن علي بن أبي طالب عليه السلام قال: جاء نفر من اليهودي إلى رسول الله صلى الله عليه وآله فسأله أعلمهم عن مسائل فكان فيما سأله أن قال: لأي شئ أمر الله بالاغتسال من الجنابة ولم يأمر من الغائط والبول؟ فقال رسول الله صلى الله عليه وآله ان آدم لما اكل من الشجرة دب ذلك في عروقه وشعره وبشره فإذا جامع الرجل أهله خرج الماء من كل عرق وشعرة في جسده فأوجب الله عز وجل على ذريته الاغتسال من الجنابة إلى يوم القيامة والبول يخرج من فضلة الشراب الذي يشربه الانسان والغائط يخرج من فضلة الطعام الذي يأكله الانسان فأوجب عليهم في ذلك الوضوء، قال اليهودي: صدقت يا محمد. (باب ## | 196 - العلة التي من أجلها إذا استيقظ الرجل من نومه لم يجز) (له أن يدخل يده في الاناء قبل أن يغسلها)"
+    },
+    {
+      "id": "v1-c195-h3",
+      "chapterId": "v1-c195",
+      "number": 1,
+      "globalNumber": 456,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن قال: حدثنا الحسين بن الحسن بن أبان، عن الحسين بن سعيد، عن محمد بن سنان عن ابن مسكان عن أبي بصير عن عبد الكريم ابن عتبة قال: سألته عن الرجل يستيقظ من نومه ولم يبل يدخل يده في الاناء قبل ان يغسلها؟ قال: لا، لأنه لا يدري أين باتت يده فيغسلها."
+    },
+    {
+      "id": "v1-c197-h1",
+      "chapterId": "v1-c197",
+      "number": 1,
+      "globalNumber": 457,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي ومحمد بن الحسن بن أحمد بن الوليد رضي الله عنهما قالا: حدثنا محمد بن يحيى العطار عن الحسين بن الحسن بن أبان عن محمد بن أورمة عن أحمد بن محمد بن أبي نصر البزنطي وعبد الرحمن بن أبي نجران عن مثنى الحناط عن منصور بن حازم عن سعيد بن أحمد عن ابن عباس قال: قال رسول الله صلى الله عليه وآله توضؤا بما يخرج ولا تتوضؤا مما يدخل فإنه يدخل طيبا ويخرج خبيثا."
+    },
+    {
+      "id": "v1-c198-h1",
+      "chapterId": "v1-c198",
+      "number": 1,
+      "globalNumber": 458,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن بن أحمد بن الوليد رضي الله عنه قال حدثنا محمد بن الحسن الصفار عن أحمد بن أبي عبد الله البرقي عن أبيه، عن القاسم بن محمد وغيره عن صفوان بن مهران الجمال عن أبي نميرة قال: قال أبو عبد الله عليه السلام الوضوء قبل الطعام وبعده يذهبان الفقر قال: قلت يذهبان الفقر؟ قال يذهبان الفقر."
+    },
+    {
+      "id": "v1-c199-h1",
+      "chapterId": "v1-c199",
+      "number": 1,
+      "globalNumber": 459,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا علي بن موسى بن جعفر ابن أبي جعفر الكميداني، عن أحمد بن محمد بن عيسى، عن عبد العزيز، عن الرضا \" ع \" قال: إنما يغسل بالأشنان خارج الفم فاما داخل الفم فلا يقبل الغمر."
+    },
+    {
+      "id": "v1-c200-h1",
+      "chapterId": "v1-c200",
+      "number": 1,
+      "globalNumber": 460,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله عن أحمد بن محمد بن عيسى عن محمد بن أبي عمير، عن حماد عن الحلبي، عن أبي عبد الله عليه السلام قال: لا تشرب وأنت قائم ولا تطف بقبر ولا تبل في ماء نقيع فإنه من فعل ذلك فأصابه شئ فلا يلومن إلا نفسه ومن فعل شيئا من ذلك لم يكن يفارقه إلا ما شاء الله."
     }
   ]
 }
