@@ -28,7 +28,8 @@ main{max-width:1400px;margin:auto;padding:24px 20px 60px}.notice{border:1px soli
 <section class="toolbar">
 <input id="globalSearch" class="field search" type="search" placeholder="جست‌وجو در متن عربی یا عنوان باب…" aria-label="جست‌وجوی کلی">
 <input id="chapterSearch" class="field" type="search" placeholder="یافتن باب…" aria-label="جست‌وجوی باب">
-<select id="numberFilter" class="field" aria-label="فیلتر شماره حدیث"><option value="">همه شماره‌ها</option><option value="1">حدیث شماره ۱ در باب</option></select>
+<select id="numberFilter" class="field" aria-label="فیلتر شماره حدیث"><option value="">همه شماره‌ها</option></select>
+<button id="importButton" class="btn">ورود فایل JSON</button><input id="importFile" type="file" accept=".json,application/json" hidden>
 <button id="clear" class="btn">پاک‌کردن فیلترها</button>
 </section>
 <div class="layout">
@@ -44,6 +45,10 @@ const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
 function citation(h,c){return 'علل الشرائع، باب '+c.title+'، حدیث '+fa(h.number)+'، حدیث '+fa(h.globalNumber)+' (شماره کلی کتاب).'}
 function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function render(){
+ const previousNumber=$('numberFilter').value;
+ const nums=[...new Set(db.hadiths.map(h=>String(h.number)))].sort((a,b)=>Number(a)-Number(b));
+ $('numberFilter').innerHTML='<option value="">همه شماره‌ها</option>'+nums.map(n=>'<option value="'+safe(n)+'">حدیث شماره '+fa(n)+' در باب</option>').join('');
+ if(nums.includes(previousNumber))$('numberFilter').value=previousNumber;
  const q=$('globalSearch').value.trim().toLocaleLowerCase(),cq=$('chapterSearch').value.trim().toLocaleLowerCase(),num=$('numberFilter').value;
  const chapters=db.chapters.filter(c=>(!cq||c.title.toLocaleLowerCase().includes(cq))&&(!q||c.title.toLocaleLowerCase().includes(q)||db.hadiths.some(h=>h.chapterId===c.id&&(h.arabic||'').toLocaleLowerCase().includes(q))));
  $('chapterCount').textContent=fa(db.chapters.length)+' باب';
@@ -58,6 +63,19 @@ function render(){
 }
 ['globalSearch','chapterSearch','numberFilter'].forEach(id=>$(id).addEventListener('input',render));
 $('clear').addEventListener('click',()=>{$('globalSearch').value='';$('chapterSearch').value='';$('numberFilter').value='';selectedChapter=null;render();});
+$('importButton').addEventListener('click',()=>$('importFile').click());
+$('importFile').addEventListener('change',async e=>{
+ const file=e.target.files?.[0];if(!file)return;
+ try{
+  const candidate=JSON.parse(await file.text());
+  if(!Array.isArray(candidate.chapters)||!Array.isArray(candidate.hadiths))throw Error('ساختار فایل باید شامل آرایه‌های chapters و hadiths باشد.');
+  const chapterIds=new Set(candidate.chapters.map(c=>c.id));
+  for(const h of candidate.hadiths){if(!chapterIds.has(h.chapterId)||!h.id||!Number.isInteger(h.number)||!Number.isInteger(h.globalNumber)||!h.arabic)throw Error('یکی از احادیث ناقص است یا شماره/باب معتبر ندارد.');}
+  db=candidate;selectedChapter=null;render();
+  alert('فایل در همین نشست بارگذاری شد. برای انتشار دائمی، آن را در data/hadiths.json ثبت کنید.');
+ }catch(err){alert('فایل پذیرفته نشد: '+err.message);}
+ finally{e.target.value='';}
+});
 fetch('./data/hadiths.json').then(r=>{if(!r.ok)throw Error('data unavailable');return r.json()}).then(data=>{db=data;render();}).catch(()=>{ $('hadiths').innerHTML='<div class="empty">بارگذاری پایگاه داده انجام نشد. فایل data/hadiths.json را بررسی کنید.</div>';});
 </script>
 </body></html>
