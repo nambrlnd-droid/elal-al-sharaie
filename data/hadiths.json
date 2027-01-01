@@ -5,9 +5,9 @@
     "edition": "منشورات المكتبة الحيدرية، نجف، ۱۳۸۵ق ـ ۱۹۶۶م",
     "status": "partial-transcription",
     "source": "https://alhawzaonline.com/almaktaba-almakroaa/book/140-hadith/0020-ill%20shrae3/01/01.pdf",
-    "note": "ترتیب و شماره مسلسل از ابتدای متن همین نسخه محاسبه شده است؛ داده‌های واردشده هنوز تمام کتاب را پوشش نمی‌دهند. Chapters 7-9 transcribed from the OpenITI text reproduced by Babel Madina; collation against scan remains pending. Chapters 10-12 transcribed from OpenITI/Babel Madina chapter pages; author commentary in chapter 10 is not counted as a separate hadith. Chapters 13-17 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapter 18 is a single long textual report/disputation as indexed by the source. Chapters 22-26 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending.",
+    "note": "ترتیب و شماره مسلسل از ابتدای متن همین نسخه محاسبه شده است؛ داده‌های واردشده هنوز تمام کتاب را پوشش نمی‌دهند. Chapters 7-9 transcribed from the OpenITI text reproduced by Babel Madina; collation against scan remains pending. Chapters 10-12 transcribed from OpenITI/Babel Madina chapter pages; author commentary in chapter 10 is not counted as a separate hadith. Chapters 13-17 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapter 18 is a single long textual report/disputation as indexed by the source. Chapters 22-26 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 27-37, 39-40, and 42 transcribed from OpenITI/Babel Madina chapter pages; chapters 38 and 41 were not added in this batch because the displayed text required further continuation checks. Collation against the print scan remains pending.",
     "additionalSource": "https://babelmadina.com/livre/ilal",
-    "additionalSourceNote": "Chapters 7-8 transcribed from OpenITI text reproduced by Babel Madina; the page attributes the text to the 1385-1966 edition and states CC BY-NC-SA 4.0. Requires collation against the print scan before marking fully verified. Chapters 13-17 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 22-26 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending."
+    "additionalSourceNote": "Chapters 7-8 transcribed from OpenITI text reproduced by Babel Madina; the page attributes the text to the 1385-1966 edition and states CC BY-NC-SA 4.0. Requires collation against the print scan before marking fully verified. Chapters 13-17 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 22-26 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. This batch adds chapters 27-37, 39-40, and 42 from OpenITI/Babel Madina. Chapters 38 and 41 were held back pending full-text review; printed-scan collation remains pending."
   },
   "chapters": [
     {
@@ -139,6 +139,76 @@
       "id": "v1-c26",
       "number": 26,
       "title": "العلة التي من أجلها سمى النجف نجف"
+    },
+    {
+      "id": "v1-c27",
+      "number": 27,
+      "title": "العلة التي من أجلها قال نوح: إنك إن تذرهم يضلوا عبادك ولا يلدوا إلا فاجرا كفارا"
+    },
+    {
+      "id": "v1-c28",
+      "number": 28,
+      "title": "العلة التي من أجلها صار في الناس السودان والترك والسقالبة ويأجوج ومأجوج"
+    },
+    {
+      "id": "v1-c29",
+      "number": 29,
+      "title": "العلة التي من أجلها أحب الله عز وجل لأنبيائه عليهم السلام الحرث والرعي"
+    },
+    {
+      "id": "v1-c30",
+      "number": 30,
+      "title": "العلة التي من أجلها سميت الريح التي أهلك الله بها عادا الريح العقيم، والعلة التي من أجلها كثر الرمل في بلاد عاد، والعلة التي من أجلها لا ترى في ذلك الرمل جبل، والعلة التي من أجلها سميت عاد إرم ذات العماد"
+    },
+    {
+      "id": "v1-c31",
+      "number": 31,
+      "title": "العلة التي من أجلها سمى إبراهيم ع إبراهيم"
+    },
+    {
+      "id": "v1-c32",
+      "number": 32,
+      "title": "العلة التي من أجلها اتخذ الله عز وجل إبراهيم خليلا"
+    },
+    {
+      "id": "v1-c33",
+      "number": 33,
+      "title": "العلة التي من أجلها قال الله عز وجل: وإبراهيم الذي وفى"
+    },
+    {
+      "id": "v1-c34",
+      "number": 34,
+      "title": "العلة التي من أجلها دفن إسماعيل أمه في الحجر"
+    },
+    {
+      "id": "v1-c35",
+      "number": 35,
+      "title": "العلة التي من أجلها سمى الأفراس جيادا"
+    },
+    {
+      "id": "v1-c36",
+      "number": 36,
+      "title": "العلة التي من أجلها تمنى إبراهيم الموت بعد كراهته له"
+    },
+    {
+      "id": "v1-c37",
+      "number": 37,
+      "title": "العلة التي من أجلها سمى ذو القرنين ذا القرنين"
+    },
+    {
+      "id": "v1-c39",
+      "number": 39,
+      "title": "العلة التي من أجلها سمى يعقوب يعقوب، والعلة التي من أجلها سمى إسرائيل عليه السلام"
+    },
+    {
+      "id": "v1-c40",
+      "number": 40,
+      "title": "العلة التي من أجلها يبتلى النبيون والمؤمنون"
+    },
+    {
+      "id": "v1-c42",
+      "number": 42,
+      "title": "العلة التي من أجلها قال إخوة يوسف ليوسف عليه السلام إن يسرق فقد سرق أخ له من قبل"
     }
   ],
   "hadiths": [
@@ -501,6 +571,198 @@
       "globalNumber": 45,
       "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
       "arabic": "حدثنا علي بن أحمد بن محمد رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي، عن موسى بن عمران النخعي، عن عمه الحسن بن يزيد النوفلي عن علي بن أبي حمزة، عن أبي نعيم، عن أبي عبد الله عليه السلام قال: إن النجف كان جبلا وهو الذي قال ابن نوح: (سآوي إلى جبل يعصني من الماء) ولم يكن على وجه الأرض جبل أعظم منه، فأوحى الله عز وجل إليه يا جبل أيعتصم بك مني فتقطع قطعا قطعا إلى بلاد الشام، وصار رملا دقيقا، وصار بعد ذلك بحرا عظيما وكان يسمى ذلك البحر بحر (ني) ثم (جف) بعد ذلك فقيل ني جف فسمي بنجف ثم صار الناس بعد ذلك يسمونه نجف لأنه كان أخف على ألسنتهم."
+    },
+    {
+      "id": "v1-c27-h1",
+      "chapterId": "v1-c27",
+      "number": 1,
+      "globalNumber": 46,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن بن أحمد بن الوليد رضي الله عنه قال: حدثنا محمد بن الحسن الصفار، عن أحمد بن محمد بن عيسى، عن محمد بن إسماعيل، عن حنان بن سدير، عن أبيه قال: قلت لأبي جعفر عليه السلام، أرأيت نوحا \" ع \" حين دعا على قومه فقال: (رب لا تذر على الأرض من الكافرين ديارا، إنك إن تذرهم يضلوا عبادك ولا يلدوا إلا فاجرا كفارا) قال عليه السلام: علم أنه لا ينجب من بينهم أحد، قال قلت وكيف علم ذلك؟ قال أوحى الله إليه انه لا يؤمن من قومك إلا من قد آمن، فعند هذا دعا عليهم بهذا الدعاء."
+    },
+    {
+      "id": "v1-c28-h1",
+      "chapterId": "v1-c28",
+      "number": 1,
+      "globalNumber": 47,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن محمد رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي قال: حدثنا سهل بن زياد الآدمي قال: حدثنا عبد العظيم بن عبد الله الحسني قال: سمعت علي بن محمد العسكري عليه السلام يقول: عاش نوح عليه السلام ألفين وخمسمائة سنة، وكان يوما في السفينة نائما، فهبت ريح فكشفت عن عورته فضحك حام ويافث، فزجرهما سام عليه السلام ونهاهما عن الضحك، وكان كلما غطى سام شيئا تكشفه الريح كشفه حام ويافث فانتبه نوح عليه السلام فرآهم وهم يضحكون فقال ما هذا؟ فأخبره سام بما كان، فرفع نوح عليه السلام يده إلى السماء يدعو ويقول: اللهم غير ماء صلب حام، حتى لا يولد له إلا السودان، اللهم غير ماء صلب يافث فغير الله ماء صلبهما، فجميع السودان حيث كانوا من حام، وجميع الترك والسقالبة ويأجوج ومأجوج والصين من يافث حيث كانوا، وجميع البيض سواهم من سام، وقال نوح \" ع \" لحام ويافث: جعل الله ذريتكما خولا لذرية سام إلى يوم القيامة، لأنه بربي وعققتماني، فلا زالت سمة عقوقكما لي في ذريتكما ظاهرة وسمة البر بي في ذرية سام ظاهرة ما بقيت الدنيا."
+    },
+    {
+      "id": "v1-c29-h1",
+      "chapterId": "v1-c29",
+      "number": 1,
+      "globalNumber": 48,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله عن محمد بن الحسين بن أبي الخطاب، عن محمد بن سنان، عن محمد بن عطية قال: سمعت أبا عبد الله \" ع \" يقول: إن الله عز وجل أحب لأنبيائه عليهم السلام من الأعمال الحرث والرعي، لئلا يكرهوا شيئا من قطر السماء."
+    },
+    {
+      "id": "v1-c29-h2",
+      "chapterId": "v1-c29",
+      "number": 2,
+      "globalNumber": 49,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله، عن أحمد بن محمد بن عيسى، عن الحسن بن علي بن فضال، عن مروان بن مسلم، عن عقبة، عن أبي عبد الله عليه السلام قال: ما بعث الله نبيا قط حتى يسترعيه الغنم، يعلمه بذلك رعية الناس."
+    },
+    {
+      "id": "v1-c30-h1",
+      "chapterId": "v1-c30",
+      "number": 1,
+      "globalNumber": 50,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أخبرنا أبو عبد الله محمد بن شاذان بن أحمد بن عثمان البراوذي قال: حدثنا أبو علي محمد بن الحارث بن سفيان الحافظ السمرقندي قال: حدثنا صالح بن سعيد الترمذي، عن عبد المنعم بن إدريس، عن أبيه، عن وهب بن منبه أن الريح العقيم تحت هذه الأرض التي نحن عليها، قد زمت بسبعين ألف زمام من حديد، قد وكل بكل زمام، سبعون ألف ملك، فلما سلطها الله عز وجل على عاد، استأذنت خزنة الريح ربها عز وجل أن يخرج منها في مثل منخري الثور، ولو أذن الله عز وجل لها ما تركت شيئا على ظهر الأرض إلا أحرقته فأوحى الله عز وجل إلى خزنة الريح، أن اخرجوا منها مثل ثقب الخاتم فأهلكوا بها، وبها ينسف الله عز وجل الجبال نسفا، والتلال والآكام والمدائن والقصور يوم القيامة، وذلك قوله عز وجل: (يسألونك عن الجبال فقل ينسفها ربي نسفا فيذرها قاعا صفصفا، لا ترى فيها عوجا ولا أمتا) والقاع الذي لا نبات فيه، والصفصف الذي لا عوج فيه، والأمت المرتفع، وإنما سميت العقيم لأنها تلقحت بالعذاب وتعقمت عن الرحمة كتعقم الرجل إذا كان عقيما لا يولد له، وطحنت تلك القصور والمدائن والمصانع، حتى عاد ذلك كله رملا رقيقا تسفيه الريح، فذلك قوله عز وجل: (ما تذر من شيء أتت عليه إلا جعلته كالرميم)."
+    },
+    {
+      "id": "v1-c31-h1",
+      "chapterId": "v1-c31",
+      "number": 1,
+      "globalNumber": 51,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "سميت بعض المشايخ من أهل العلم يقول: إنه سمى إبراهيم إبراهيم لأنه هم فبر، وقد قيل: إنه هم بالآخرة وبرى من الدنيا."
+    },
+    {
+      "id": "v1-c32-h1",
+      "chapterId": "v1-c32",
+      "number": 1,
+      "globalNumber": 52,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن موسى بن المتوكل رضي الله عنه قال: حدثنا علي بن الحسين السعد آبادي، عن أحمد بن أبي عبد الله البرقي، عن أبيه عن ابن أبي عمير، عمن ذكره قال: قلت لأبي عبد الله \" ع \" لم اتخذ الله عز وجل إبراهيم خليلا؟ قال: لكثرة سجوده على الأرض."
+    },
+    {
+      "id": "v1-c32-h2",
+      "chapterId": "v1-c32",
+      "number": 2,
+      "globalNumber": 53,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن زياد بن جعفر الهمداني رضي الله عنه قال: حدثنا علي ابن إبراهيم بن هاشم، عن أبيه، عن علي بن معبد، عن الحسين بن خالد، عن أبي الحسن الرضا \" ع \" قال: سمعت أبي عبد الله \" ع \" يحدث عن أبيه عليه السلام أنه قال: اتخذ الله عز وجل إبراهيم خليلا لأنه لم يرد أحدا ولم يسأل أحدا غير الله عز وجل."
+    },
+    {
+      "id": "v1-c32-h3",
+      "chapterId": "v1-c32",
+      "number": 3,
+      "globalNumber": 54,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن محمد الشيباني رضي الله عنه قال: حدثنا محمد بن أحمد الأسدي الكوفي، عن سهل بن زياد الآدمي، عن عبد العظيم بن عبد الله الحسني قال سمعت علي بن محمد العسكري \" ع \" يقول: إنما اتخذ الله عز وجل إبراهيم خليلا، لكثرة صلاته على محمد وأهل بيته صلوات الله عليهم."
+    },
+    {
+      "id": "v1-c32-h4",
+      "chapterId": "v1-c32",
+      "number": 4,
+      "globalNumber": 55,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبو الحسن محمد بن عمرو بن علي البصري قال: حدثنا أبو أحمد محمد بن إبراهيم بن خارج الأصم البستي بها في مسجد طيبة قال: حدثنا أبو الحسن محمد بن عبد الله بن الجنيد قال: حدثنا أبو بكر عمرو بن سعيد قال: حدثنا علي ابن زاهر قال: حدثنا حريز، عن الأعمش، عن عطية العوفي، عن جابر بن عبد الله الأنصاري قال: سمعت رسول الله صلى الله عليه وآله يقول: ما اتخذ الله إبراهيم خليلا، إلا لإطعامه الطعام، وصلاته بالليل والناس نيام."
+    },
+    {
+      "id": "v1-c32-h5",
+      "chapterId": "v1-c32",
+      "number": 5,
+      "globalNumber": 56,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله، عن يعقوب بن يزيد، عن محمد بن أبي عمير، عن أبان بن عثمان، عن محمد بن مروان عمن رواه عن أبي جعفر عليه السلام قال: لما اتخذ الله إبراهيم خليلا، أتاه ببشارة الخلة ملك الموت في صورة شاب أبيض عليه ثوبان أبيضان يقطر رأسه ماء ودهنا فدخل إبراهيم عليه السلام الدار فاستقبله خارجا من الدار، وكان إبراهيم رجلا غيورا وكان إذ خرج في حاجة أغلق بابه وأخذ مفتاحه، فخرج ذات يوم في حاجة وأغلق بابه، ثم رجع ففتح بابه فإذا هو برجل قائم كأحسن ما يكون من الرجال فأخذته الغيرة وقال له: يا عبد الله ما أدخلك داري؟ فقال: ربها أدخلنيها فقال إبراهيم ربها أحق بها مني، فمن أنت؟ قال: أنا ملك الموت! قال ففزع إبراهيم وقال جئتني لتسلبني روحي؟ فقال: لا، ولكن اتخذ الله عز وجل عبدا خليلا فجئت ببشارته، فقال إبراهيم فمن هذا العبد لعلي أخدمه حتى أموت؟ قال: أنت هو، قال: فدخل على سارة فقال: إن الله اتخذني خليلا."
+    },
+    {
+      "id": "v1-c33-h1",
+      "chapterId": "v1-c33",
+      "number": 1,
+      "globalNumber": 57,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبي رحمه الله قال: حدثنا سعد بن عبد الله، عن يعقوب بن يزيد، عن محمد بن أبي عمير، عن حفص بن البختري، عن أبي عبد الله عليه السلام: في قول الله عز وجل: (وإبراهيم الذي وفى) قال: إنه يقول إذا أصبح وأمسى، أصبحت وربى محمود، أصبحت لا أشرك بالله شيئا، ولا أدعو مع الله إلها آخر ولا أتخذ من دونه وليا، فسمى بذلك عبدا شكورا."
+    },
+    {
+      "id": "v1-c34-h1",
+      "chapterId": "v1-c34",
+      "number": 1,
+      "globalNumber": 58,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن الحسن الصفار، عن العباس بن معروف، عن علي بن مهزيار عن الحسن بن سعيد، عن علي بن النعمان، عن سيف بن عميرة، عن أبي بكر الحضرمي عن أبي عبد الله \" ع \" قال: إن إسماعيل دفن أمه في الحجر، وجعله عاليا، وجعل عليها حائطا لئلا يوطأ قبرها."
+    },
+    {
+      "id": "v1-c35-h1",
+      "chapterId": "v1-c35",
+      "number": 1,
+      "globalNumber": 59,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن علي ماجيلويه، عن عمه محمد بن أبي القاسم، عن أحمد أبي عبد الله، عن البزنطي، عن أبان بن عثمان، عمن ذكره، عن مجاهد، عن ابن عباس قال: كانت الخيل العراب وحوشا بأرض العرب، فلما رفع إبراهيم وإسماعيل القواعد من البيت، قال: إني قد أعطيتك كنزا لم أعطه أحدا كان قبلك قال: فخرج إبراهيم وإسماعيل حتى صعدوا جيادا، فقالا ألا هلا ألا هلم فلم يبق في أرض العرب فرس إلا أتاه وتذلل له وأعطت بنواصيها، وإنما سميت جيادا لهذا، فما زالت الخيل بعد تدعو الله أن يحببها إلى أربابها، فلم تزل الخيل حتى اتخذها سليمان، فلما ألهته، أمر بها أن تمسح أعناقها، وسوقها حتى بقي أربعون فرسا."
+    },
+    {
+      "id": "v1-c36-h1",
+      "chapterId": "v1-c36",
+      "number": 1,
+      "globalNumber": 60,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبي رحمه الله قال: حدثنا سعد بن عبد الله قال: حدثنا أحمد بن محمد بن عيسى، عن أحمد بن أبي نصر، عن أبان بن عثمان، عن أبي بصير، عن أبي جعفر وأبي عبد الله عليهما السلام قال: إن إبراهيم لما قضى مناسكه رجع إلى الشام فهلك، وكان سبب هلاكه أن ملك الموت أتاه ليقبضه، فكره إبراهيم الموت فرجع ملك الموت إلى ربه عز وجل فقال: إن إبراهيم كره الموت، فقال: دع إبراهيم فإنه يحب أن يعبدني."
+    },
+    {
+      "id": "v1-c37-h1",
+      "chapterId": "v1-c37",
+      "number": 1,
+      "globalNumber": 61,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أبي رحمه الله قال: حدثني محمد بن يحيى العطار، عن الحسين بن الحسن بن أبان عن محمد بن أرومة قال: حدثني القاسم بن عروة، عن بريد العجلي عن الأصبغ بن نباتة قال: قام ابن الكواء إلى علي عليه السلام وهو على المنبر فقال: يا أمير المؤمنين أخبرني عن ذي القرنين، أنبيا كان أم ملكا؟ وأخبرني عن قرنه أمن ذهب كان أم من فضة؟ فقال له: لم يكن نبيا ولا ملكا، ولم يكن قرناه من ذهب ولا فضة ولكنه كان عبدا أحب الله فأحبه الله ونصح لله فنصحه الله، وإنما سمي ذا القرنين لأنه دعا قومه إلى الله عز وجل فضربوه على قرنه فغاب عنهم حينا ثم عاد إليهم فضرب على قرنه الآخر، وفيكم مثله."
+    },
+    {
+      "id": "v1-c39-h1",
+      "chapterId": "v1-c39",
+      "number": 1,
+      "globalNumber": 62,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن الحسين القطان قال: حدثنا الحسن بن علي السكري قال حدثنا محمد بن زكريا الجوهري، قال حدثنا جعفر بن محمد بن عمارة، عن أبيه عن أبي عبد الله \" ع \" قال: كان يعقوب وعيص توأمين، فولد عيص ثم ولد يعقوب فسمي يعقوب لأنه خرج بعقب أخيه عيص، ويعقوب هو إسرائيل ومعنى إسرائيل عبد الله، لأن إسرا هو عبد، وإيل هو الله عز وجل."
+    },
+    {
+      "id": "v1-c39-h2",
+      "chapterId": "v1-c39",
+      "number": 2,
+      "globalNumber": 63,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "وروي في خبر آخر أن إسرا هو القوة، وإيل هو الله عز وجل، فمعنى إسرائيل: قوة الله عز وجل."
+    },
+    {
+      "id": "v1-c39-h3",
+      "chapterId": "v1-c39",
+      "number": 3,
+      "globalNumber": 64,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبو محمد عبد الله بن حامد قال: أخبرنا أبو صالح خلف بن محمد بن إسماعيل الخيام البخاري ببخارا فيما قرأت عليه فأقر به، قال حدثنا أبو عبد الله محمد بن علي بن حمزة الأنصاري قال: حدثنا عبد الرحمن بن إبراهيم الدمشقي دحيم قال حدثنا بشر بن بكر النفيسي عن أبي بكر بن أبي مريم، عن سعيد بن عمرو الأنصاري، عن أبيه، عن كعب الأحبار في حديث طويل يقول فيه: إنما سمي إسرائيل إسرائيل الله، لأن يعقوب كان يخدم بيت المقدس، وكان أول من يدخل وآخر من يخرج، وكان يسرج القناديل، وكان إذا كان بالغداة رآها مطفأة، قال فبات ليلة في مسجد بيت المقدس فإذا بجني يطفئها فأخذه فأسره إلى سارية في المسجد فلما أصبحوا رأوه أسيرا، وكان اسم الجني (إيل) فسمي إسرائيل لذلك والحديث طويل أخذنا منه موضع الحاجة وقد أخرجته بتمامه بطوله في كتاب النبوة."
+    },
+    {
+      "id": "v1-c40-h1",
+      "chapterId": "v1-c40",
+      "number": 1,
+      "globalNumber": 65,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا علي بن الحسين السعد آبادي، عن أحمد بن أبي عبد الله البرقي، عن الحسن بن محبوب، عن سماعة بن مهران، عن أبي عبد الله \" ع \" قال: إن في كتاب علي عليه السلام أن أشد الناس بلاء النبيون ثم الوصيون ثم الأمثل فالأمثل، وإنما يبتلى المؤمن على قدر أعماله الحسنة فمن صح دينه وصح عمله اشتد بلاؤه وذلك أن الله عز وجل لم يجعل الدنيا ثوابا لمؤمن ولا عقوبة لكافر، ومن سخف دينه وضعف عمله قل بلاؤه، والبلاء أسرع إلى المؤمن المتقي من المطر إلى قرار الأرض."
+    },
+    {
+      "id": "v1-c40-h2",
+      "chapterId": "v1-c40",
+      "number": 2,
+      "globalNumber": 66,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا محمد بن موسى بن المتوكل رضي الله عنه قال: حدثنا عبد الله بن جعفر الحميري، عن أحمد بن محمد بن خالد، عن أبي عبد الله الجاموراني عن الحسن بن أبي حمزة، عن أبيه، عن أبي عبد الله \" ع \" قال: لو أن مؤمنا كان في قلة جبل لبعث الله عز وجل إليه من يؤذيه ليأجره على ذلك."
+    },
+    {
+      "id": "v1-c40-h3",
+      "chapterId": "v1-c40",
+      "number": 3,
+      "globalNumber": 67,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا حمزة بن محمد بن أحمد العلوي رضي الله عنه قال: أخبرنا أحمد بن محمد الكوفي قال: حدثنا عبيد الله بن حمدون قال: حدثنا الحسين بن نصير قال حدثنا خالد، عن حصين، عن يحيى بن عبد الله بن الحسن، عن أبيه، عن علي بن الحسين، عن أبيه عليهما السلام قال: قال رسول الله صلى الله عليه وآله: ما زلت أنا ومن كان قبلي من النبيين والمؤمنين مبتلين بمن يؤذينا، ولو كان المؤمن على رأس جبل لقيض الله عز وجل له من يؤذيه ليأجره على ذلك."
+    },
+    {
+      "id": "v1-c42-h1",
+      "chapterId": "v1-c42",
+      "number": 1,
+      "globalNumber": 68,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر العلوي رضي الله عنه قال: حدثنا جعفر بن محمد مسعود، عن أبيه قال: حدثنا أحمد بن عبيد الله العلوي قال: حدثني علي بن محمد العلوي العمري قال: حدثني إسماعيل بن همام قال: قال الرضا عليه السلام في قول الله عز وجل: (قالوا إن يسرق فقد سرق أخ له من قبل، فأسرها يوسف في نفسه ولم يبدها لهم) قال: كانت لإسحاق \" ع \" منطقة يتوارثها الأنبياء الأكابر وكانت عند عمة يوسف، وكان يوسف عندها وكانت تحبه، فبعث إليها أبوه ابعثيه إلي واردده إليك، فبعثت إليه دعه عندي الليلة أشمه، ثم أرسله إليك غدوة، قال: فلما أصبحت أخذت المنطقة فربطتها في حقوه وألبسته قميصا وبعثت به إليه وقالت سرقت المنطقة فوجدت عليه، وكان إذا سرق واحد في ذلك الزمان دفع إلى صاحب السرقة فكان عبده."
+    },
+    {
+      "id": "v1-c42-h2",
+      "chapterId": "v1-c42",
+      "number": 2,
+      "globalNumber": 69,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا المظفر بن جعفر بن المظفر العلوي رضي الله عنه قال: حدثنا جعفر بن محمد بن مسعود، عن أبيه، عن عبد الله بن محمد بن خالد قال: حدثني الحسن بن علي الوشاء قال: سمعت علي بن موسى الرضا \" ع \" يقول: كانت الحكومة في بني إسرائيل إذا سرق أحد شيئا استرق به، وكان يوسف \" ع \" عند عمته وهو صغير، وكانت تحبه وكان لإسحاق \" ع \" منطقة ألبسها أباه يعقوب \" ع \" وكانت عند ابنته، وأن يعقوب طلب يوسف بأخذه من عمته فاغتمت لذلك وقالت له دعه حتى أرسله إليك فأرسلته وأخذت المنطقة فشدتها في وسطه، تحت الثياب فلما أتى يوسف أباه جاءت وقالت سرقت المنطقة، ففتشته فوجدتها في وسطه، فلذلك، قال إخوة يوسف، حيث جعل الصاع في وعاء أخيه: إن يسرق فقد سرق أخ له من قبل، فقال لهم يوسف: ما جزاء من وجدنا في رحله، قالوا: هو جزاؤه كما جرت السنة التي تجري فيهم، فبدأ بأوعيتهم قبل وعاء أخيه، ثم استخرجها من وعاء أخيه ولذلك قال إخوة يوسف (إن يسرق فقد سرق أخ له من قبل) يعنون المنطقة فأسرها يوسف في نفسه ولم يبدها لهم."
     }
   ]
 }
