@@ -5,9 +5,9 @@
     "edition": "منشورات المكتبة الحيدرية، نجف، ۱۳۸۵ق ـ ۱۹۶۶م",
     "status": "partial-transcription",
     "source": "https://alhawzaonline.com/almaktaba-almakroaa/book/140-hadith/0020-ill%20shrae3/01/01.pdf",
-    "note": "ترتیب و شماره مسلسل از ابتدای متن همین نسخه محاسبه شده است؛ داده‌های واردشده هنوز تمام کتاب را پوشش نمی‌دهند. Chapters 7-9 transcribed from the OpenITI text reproduced by Babel Madina; collation against scan remains pending. Chapters 10-12 transcribed from OpenITI/Babel Madina chapter pages; author commentary in chapter 10 is not counted as a separate hadith. Chapters 13-17 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapter 18 is a single long textual report/disputation as indexed by the source.",
+    "note": "ترتیب و شماره مسلسل از ابتدای متن همین نسخه محاسبه شده است؛ داده‌های واردشده هنوز تمام کتاب را پوشش نمی‌دهند. Chapters 7-9 transcribed from the OpenITI text reproduced by Babel Madina; collation against scan remains pending. Chapters 10-12 transcribed from OpenITI/Babel Madina chapter pages; author commentary in chapter 10 is not counted as a separate hadith. Chapters 13-17 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapter 18 is a single long textual report/disputation as indexed by the source. Chapters 22-26 transcribed from the corresponding OpenITI/Babel Madina chapter pages; collation against the print scan remains pending.",
     "additionalSource": "https://babelmadina.com/livre/ilal",
-    "additionalSourceNote": "Chapters 7-8 transcribed from OpenITI text reproduced by Babel Madina; the page attributes the text to the 1385-1966 edition and states CC BY-NC-SA 4.0. Requires collation against the print scan before marking fully verified. Chapters 13-17 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending."
+    "additionalSourceNote": "Chapters 7-8 transcribed from OpenITI text reproduced by Babel Madina; the page attributes the text to the 1385-1966 edition and states CC BY-NC-SA 4.0. Requires collation against the print scan before marking fully verified. Chapters 13-17 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 18-21 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending. Chapters 22-26 added from the OpenITI/Babel Madina chapter pages; collation against the print scan remains pending."
   },
   "chapters": [
     {
@@ -114,6 +114,31 @@
       "id": "v1-c21",
       "number": 21,
       "title": "العلة التي من أجلها سمى نوح عبدا شكورا"
+    },
+    {
+      "id": "v1-c22",
+      "number": 22,
+      "title": "العلة التي من أجلها سمى الطوفان طوفانا، وعلة القوس"
+    },
+    {
+      "id": "v1-c23",
+      "number": 23,
+      "title": "العلة التي من أجلها أغرق الله عز وجل الدنيا كلها في زمن نوح عليه السلام"
+    },
+    {
+      "id": "v1-c24",
+      "number": 24,
+      "title": "العلة التي من أجلها سميت قرية نوح قرية الثمانين"
+    },
+    {
+      "id": "v1-c25",
+      "number": 25,
+      "title": "العلة التي من أجلها قال الله عز وجل لنوح في شأن ابنه أنه ليس من أهلك"
+    },
+    {
+      "id": "v1-c26",
+      "number": 26,
+      "title": "العلة التي من أجلها سمى النجف نجف"
     }
   ],
   "hadiths": [
@@ -436,6 +461,46 @@
       "globalNumber": 40,
       "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
       "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله، عن أحمد بن محمد بن عيسى، عن أحمد بن محمد بن أبي نصر البزنطي، عن أبان بن عثمان، عن محمد بن مسلم عن أبي جعفر عليه السلام قال: إن نوحا إنما سمي عبدا شكورا لأنه كان يقول إذا أمسى وأصبح: اللهم إني أشهدك أنه ما أمسى وأصبح بي من نعمة أو عافية في دين، أو دنيا فمنك وحدك لا شريك لك، لك الحمد ولك الشكر بها علي حتى ترضى، وبعد الرضا إلهنا."
+    },
+    {
+      "id": "v1-c22-h1",
+      "chapterId": "v1-c22",
+      "number": 1,
+      "globalNumber": 41,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "أخبرنا أبو عبد الله محمد بن شاذان بن أحمد بن عثمان البرواذي قال: حدثنا أبو علي محمد بن محمد بن الحرث بن سفيان الحافظ السمرقندي قال: حدثنا صالح بن سعيد الترمذي، عن عبد المنعم بن إدريس، عن أبيه، عن وهب بن منبه، قال: إن أهل الكتابين يقولون: ان إبليس عمر زمان الغرق كله في الجو الاعلى، يطير بين السماء والأرض بالذي أعطاه الله تبارك وتعالى من القوة، والحيلة وعمرت جنوده في ذلك الزمان، فطفوا فوق الماء. وتحولت الجن أرواحا، تهب فوق الماء، وبذلك توصف خلقتها إنها تهوى هوى الريح، وإنما سمي الطوفان طوفانا، لأن الماء طفا فوق كل شئ، فلما هبط نوح عليه السلام من السفينة أوحى الله عز وجل إليه يا نوح إنني خلقت خلقي لعبادتي، وأمر تهم بطاعتي، فقد عصوني، وعبدوا غيري، واستوجبوا بذلك غضبي فغرقتهم، وإني قد جعلت قوسي أمانا لعبادي وبلادي، وموثقا منى بيني وبين خلقي، يأمنون به إلى يوم القيامة من الغرق، ومن أوفى بعهده مني، ففرح نوح عليه السلام بذلك، وتباشر وكانت القوس فيها سهم ووتر، فنزع الله عز وجل السهم والوتر من القوس وجعلها أمانا لعباده وبلاده من الغرق"
+    },
+    {
+      "id": "v1-c23-h1",
+      "chapterId": "v1-c23",
+      "number": 1,
+      "globalNumber": 42,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن زياد بن جعفر الهمداني رضي الله عنه قال: حدثنا علي ابن إبراهيم بن هاشم، عن أبيه، عن عبد السلام بن صالح الهروي، عن الرضا عليه السلام قال: قلت له لأي علة أغرق الله عز وجل الدنيا كلها في زمن نوح \" ع \" وفيهم الأطفال ومن لا ذنب له؟ فقال ما كان فيهم الأطفال لان الله عز وجل أعقم أصلاب قوم نوح وأرحام نسائهم أربعين عاما، فانقطع نسلهم فغرقوا ولا طفل فيهم، ما كان الله تعالى ليهلك بعذابه من لا ذنب له، وأما الباقون من قوم نوح \" ع \" فأغرقوا لتكذيبهم لنبي الله نوح \" ع \" وسايرهم أغرقوا برضاهم تكذيب المكذبين، ومن غاب عن أمر فرضى به كان شاهده وأتاه."
+    },
+    {
+      "id": "v1-c24-h1",
+      "chapterId": "v1-c24",
+      "number": 1,
+      "globalNumber": 43,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أحمد بن زياد بن جعفر الهمداني رضي الله عنه قال: حدثنا علي ابن إبراهيم ابن هاشم، عن أبيه، عن عبد السلام بن صالح الهروي قال: قال الرضا عليه السلام: لما هبط نوح \" ع \" إلى الأرض كان هو وولده ومن تبعه ثمانين نفسا فبنى حيث نزل قرية فسماها قرية الثمانين، لأنهم كانوا ثمانين."
+    },
+    {
+      "id": "v1-c25-h1",
+      "chapterId": "v1-c25",
+      "number": 1,
+      "globalNumber": 44,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله، عن أحمد بن محمد بن عيسى، عن الحسن بن علي الوشا عن الرضا عليه السلام قال: سمعته يقول قال أبى عليه السلام، قال أبو عبد الله عليه السلام، ان الله عز وجل قال لنوح: (أنه ليس من أهلك) لأنه كان مخالفا له وجعل من اتبعه من أهله، قال: وسألني كيف تقرؤن هذه الآية في ابن نوح؟ فقلت تقرؤها الناس على وجهين، انه عمل غير صالح، وانه عمل غير صالح، فقال كذبوا هو ابنه، ولكن الله عز وجل نفاه عنه حين خالفه في دينه."
+    },
+    {
+      "id": "v1-c26-h1",
+      "chapterId": "v1-c26",
+      "number": 1,
+      "globalNumber": 45,
+      "verification": "transcribed-from-openiti-text; edition-attribution-listed-by-source",
+      "arabic": "حدثنا علي بن أحمد بن محمد رضي الله عنه قال: حدثنا محمد بن أبي عبد الله الكوفي، عن موسى بن عمران النخعي، عن عمه الحسن بن يزيد النوفلي عن علي بن أبي حمزة، عن أبي نعيم، عن أبي عبد الله عليه السلام قال: إن النجف كان جبلا وهو الذي قال ابن نوح: (سآوي إلى جبل يعصني من الماء) ولم يكن على وجه الأرض جبل أعظم منه، فأوحى الله عز وجل إليه يا جبل أيعتصم بك مني فتقطع قطعا قطعا إلى بلاد الشام، وصار رملا دقيقا، وصار بعد ذلك بحرا عظيما وكان يسمى ذلك البحر بحر (ني) ثم (جف) بعد ذلك فقيل ني جف فسمي بنجف ثم صار الناس بعد ذلك يسمونه نجف لأنه كان أخف على ألسنتهم."
     }
   ]
 }
